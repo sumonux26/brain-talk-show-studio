@@ -105,7 +105,7 @@
    }
   },
   "20261217094414": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Notifications leave 'attention residue'",
    "pillar": "focus",
    "created": "2026-12-17T09:44:14.288768+00:00",
@@ -199,7 +199,11 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217094414/video.mp4",
    "duration": 37.4,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4",
-   "approved_at": "2026-12-17T16:29:12.276429+00:00"
+   "approved_at": "2026-12-17T16:29:12.276429+00:00",
+   "posted": {
+    "youtube": "bW1VK7Osz1Y",
+    "facebook": "2608294686357000"
+   }
   },
   "20261217100415": {
    "stage": "done",
@@ -513,6 +517,101 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217191419/video.mp4",
    "duration": 38.9,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217191419.mp4"
+  },
+  "20261217230542": {
+   "stage": "preview",
+   "topic": "The fresh start effect (Milkman)",
+   "pillar": "habits",
+   "created": "2026-12-17T23:05:42.434543+00:00",
+   "script": {
+    "title": "How to Restart Any Habit (The Fresh Start Effect)",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "Starting a goal on a random day often fails. Here is how to restart.",
+     "top": "WANT TO RESET?",
+     "big": "PICK THE RIGHT DAY",
+     "bubble": "I will start someday",
+     "stamp": "LOW CHANCE"
+    },
+    "story": [
+     {
+      "say": "Researchers found people are way more motivated right after fresh calendar dates like Mondays.",
+      "layout": "prop",
+      "headline": "THE FRESH START",
+      "prop": "calendar",
+      "prop_label": "MONDAY",
+      "source": "Dai et al., 2014",
+      "mood": "think"
+     },
+     {
+      "say": "Gym visits jumped by thirty-three percent right at the start of a new week.",
+      "layout": "stat",
+      "headline": "GYM ATTENDANCE",
+      "big": "+33%",
+      "label": "gym visits on Mondays",
+      "source": "Dai et al., 2014"
+     }
+    ],
+    "not": {
+     "say": "Not this. Waiting for New Year's Day while your motivation slowly fades away right now.",
+     "quote": "I will start in January",
+     "prop": "clock",
+     "prop_label": "TOO LATE",
+     "result": "Momentum is lost"
+    },
+    "do": {
+     "say": "Do this. Pick the next upcoming Monday or the first day of next month.",
+     "quote": "I start this Monday",
+     "prop": "calendar",
+     "prop_label": "NEW START",
+     "result": "Instant clean slate"
+    },
+    "why": {
+     "say": "Why? Fresh dates make your brain feel like past mistakes belong to old you.",
+     "rows": [
+      {
+       "key": "Fresh dates",
+       "value": "Disconnect past failures",
+       "good": true
+      },
+      {
+       "key": "Random days",
+       "value": "Old baggage lingers",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not wait months. Use the next Monday for a clean slate.",
+     "dont": "Wait for January",
+     "do": "Start next Monday",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, what habit are you restarting this coming Monday?",
+     "small": "What habit will you restart",
+     "big": "THIS COMING MONDAY?"
+    },
+    "description": "Learn how the fresh start effect can help you rebuild good habits without waiting for January. Even a simple Monday gives your brain a psychological clean slate.\n\nStudy: Dai, Milkman, & Riis, 2014, Management Science.",
+    "tags": [
+     "habits",
+     "psychology",
+     "discipline",
+     "fresh start effect",
+     "motivation",
+     "productivity",
+     "behavioral science",
+     "self improvement"
+    ],
+    "pillar": "habits",
+    "topic": "The fresh start effect (Milkman)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217230542/video.mp4",
+   "duration": 38.3,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217230542.mp4"
   }
  },
  "used_topics": [
@@ -520,7 +619,8 @@
   "focus-notifications-leave-attention-residue",
   "family-praise-effort-not-intelligence-mueller-d",
   "money-buying-time-makes-you-happier-than-buyin",
-  "love-repair-attempts-the-small-jokes-and-touc"
+  "love-repair-attempts-the-small-jokes-and-touc",
+  "habits-the-fresh-start-effect-milkman"
  ],
  "posted": [
   {
@@ -540,14 +640,24 @@
    "at": "2026-12-17T19:14:18.479091+00:00",
    "youtube": "JdGCpjxq5VQ",
    "facebook": "4556894794558341"
+  },
+  {
+   "id": "20261217094414",
+   "topic": "Notifications leave 'attention residue'",
+   "pillar": "focus",
+   "title": "Why Quick Phone Glances Ruin Your Focus (And How to Fix It)",
+   "at": "2026-12-17T23:05:41.743983+00:00",
+   "youtube": "bW1VK7Osz1Y",
+   "facebook": "2608294686357000"
   }
  ],
  "paused": false,
- "turn": 5,
- "last_pillar": "love",
+ "turn": 6,
+ "last_pillar": "habits",
  "slots_done": [
   "2026-12-17T14",
-  "2026-12-17T19"
+  "2026-12-17T19",
+  "2026-12-17T23"
  ],
- "last_post_at": "2026-12-17T19:14:18.479074+00:00"
+ "last_post_at": "2026-12-17T23:05:41.743963+00:00"
 }
