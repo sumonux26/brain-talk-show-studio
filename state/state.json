@@ -3,10 +3,101 @@
  "tg_offset": 930008777,
  "items": {
   "20261217075042": {
-   "stage": "need_script",
+   "stage": "preview",
    "topic": "Saying specific thank-yous to your partner (Algoe gratitude research)",
    "pillar": "love",
-   "created": "2026-12-17T07:50:42.783659+00:00"
+   "created": "2026-12-17T07:50:42.783659+00:00",
+   "script": {
+    "title": "How to Say Thank You So Your Partner Feels Loved",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "A quick thank you might not help your love. Here is what works much better.",
+     "top": "STOP SAYING",
+     "big": "JUST THANK YOU",
+     "bubble": "Thanks for that!",
+     "stamp": "MISSES OUT"
+    },
+    "story": [
+     {
+      "say": "In studies, psychologist Sara Algoe noticed two different ways couples express gratitude to each other.",
+      "layout": "prop",
+      "headline": "TWO WAYS TO THANK",
+      "prop": "chat",
+      "prop_label": "GRATITUDE",
+      "source": "Algoe et al., 2016",
+      "mood": "think"
+     },
+     {
+      "say": "Focusing on your partner's kindness brings couples closer than just focusing on the gift itself.",
+      "layout": "versus",
+      "headline": "WHAT TO FOCUS ON",
+      "left": "MY OWN BENEFIT",
+      "right": "THEIR KINDNESS",
+      "left_label": "WEAK BOND",
+      "right_label": "STRONG BOND"
+     }
+    ],
+    "not": {
+     "say": "Not this. Saying thanks for the coffee feels nice, but it only mentions your own gain.",
+     "quote": "Thanks for the coffee!",
+     "prop": "cup",
+     "prop_label": "MY CUP",
+     "result": "Focuses only on you"
+    },
+    "do": {
+     "say": "Do this. Highlight their thoughtfulness, like saying how caring they were to remember your favorite drink.",
+     "quote": "You are so thoughtful!",
+     "prop": "heart",
+     "prop_label": "THEIR CARE",
+     "result": "Partner feels valued"
+    },
+    "why": {
+     "say": "Why? People feel deeply loved when their partner notices their personal care, not just favors.",
+     "rows": [
+      {
+       "key": "Praise trait",
+       "value": "Builds deep connection",
+       "good": true
+      },
+      {
+       "key": "Praise item",
+       "value": "Only notes the favor",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Praise their kind character, not just the thing they did.",
+     "dont": "Thanks for the favor",
+     "do": "You are so caring",
+     "quoted": true
+    },
+    "question": {
+     "say": "So, what kind thing did your partner do for you recently?",
+     "small": "What kind thing did they do",
+     "big": "FOR YOU RECENTLY?"
+    },
+    "description": "Learn how praising your partner's character instead of just the favor makes them feel truly appreciated. A tiny shift in how you say thank you can transform your bond. Study: Algoe, Kurtz, & Hilaire (2016), Journal of Personality and Social Psychology.",
+    "tags": [
+     "relationships",
+     "couples",
+     "gratitude",
+     "love",
+     "psychology",
+     "communication",
+     "marriage",
+     "dating",
+     "kindness"
+    ],
+    "pillar": "love",
+    "topic": "Saying specific thank-yous to your partner (Algoe gratitude research)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217075042/video.mp4",
+   "duration": 41.6,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217075042.mp4"
   }
  },
  "used_topics": [
