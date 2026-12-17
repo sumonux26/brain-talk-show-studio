@@ -1,1 +1,9 @@
-{"tg_chat": null, "tg_offset": 0, "items": {}, "used_topics": [], "posted": [], "paused": false, "turn": 0}
+{
+ "tg_chat": null,
+ "tg_offset": 0,
+ "items": {},
+ "used_topics": [],
+ "posted": [],
+ "paused": false,
+ "turn": 0
+}
