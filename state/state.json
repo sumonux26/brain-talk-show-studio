@@ -1,9 +1,19 @@
 {
- "tg_chat": null,
- "tg_offset": 0,
- "items": {},
- "used_topics": [],
+ "tg_chat": 1627057008,
+ "tg_offset": 930008777,
+ "items": {
+  "20261217075042": {
+   "stage": "need_script",
+   "topic": "Saying specific thank-yous to your partner (Algoe gratitude research)",
+   "pillar": "love",
+   "created": "2026-12-17T07:50:42.783659+00:00"
+  }
+ },
+ "used_topics": [
+  "love-saying-specific-thank-yous-to-your-partn"
+ ],
  "posted": [],
  "paused": false,
- "turn": 0
+ "turn": 1,
+ "last_pillar": "love"
 }
