@@ -1,0 +1,42 @@
+{
+ "slots_utc": [
+  14,
+  23
+ ],
+ "slot_hours": 5,
+ "queue": 2,
+ "voice": "af_heart",
+ "target_seconds": 40,
+ "rotation": [
+  "love",
+  "own",
+  "family",
+  "mmw",
+  "love",
+  "own",
+  "family",
+  "own",
+  "love",
+  "mmw"
+ ],
+ "groups": {
+  "love": [
+   "love"
+  ],
+  "family": [
+   "family",
+   "people"
+  ],
+  "own": [
+   "memory",
+   "focus",
+   "habits",
+   "stress"
+  ],
+  "mmw": [
+   "money",
+   "myth",
+   "weird"
+  ]
+ }
+}

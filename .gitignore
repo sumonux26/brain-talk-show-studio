@@ -1,0 +1,4 @@
+work/
+.kokoro/
+__pycache__/
+*.pyc
