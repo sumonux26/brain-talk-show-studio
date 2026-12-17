@@ -89,8 +89,8 @@ def make_script(st, iid, notes=None):
     it = st['items'][iid]
     try:
         ep, model = writer.write(it['pillar'], it['topic'], notes=notes, previous=it.get('script'))
-    except gemini.QuotaExhausted:
-        log('gemini quota: script later'); return
+    except gemini.QuotaExhausted as e:
+        log('gemini quota: script later |', str(e)[:400]); return
     except Exception as e:
         log('script failed:', str(e)[:300]); it['script_fail'] = it.get('script_fail', 0) + 1
         if it['script_fail'] >= 3:

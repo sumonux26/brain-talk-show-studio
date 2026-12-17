@@ -23,7 +23,7 @@ def _post(model, body, timeout=180, dead=None, patient=True):
     dead = _dead if dead is None else dead
     for attempt in range(4):
         try:
-            r = requests.post(API.format(m=model), params={'key': _key()}, json=body, timeout=timeout)
+            r = requests.post(API.format(m=model), headers={'x-goog-api-key': _key()}, json=body, timeout=timeout)
         except requests.RequestException as e:
             time.sleep(5 * (attempt + 1)); continue
         if r.status_code == 200:
