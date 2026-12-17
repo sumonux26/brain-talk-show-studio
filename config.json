@@ -1,10 +1,11 @@
 {
  "slots_utc": [
   14,
+  19,
   23
  ],
- "slot_hours": 5,
- "queue": 2,
+ "slot_hours": 4,
+ "queue": 3,
  "voice": "af_heart",
  "target_seconds": 40,
  "rotation": [
