@@ -1,4 +1,4 @@
-"""Writes one episode with Gemini (grounded in Google Search when the free quota allows) and checks it against the format."""
+"""Writes one episode with Gemini (free tier) and checks it against the format."""
 import json, re
 import gemini
 from draw import PROPS
@@ -31,8 +31,7 @@ FORMAT = """Return ONLY one JSON object (no markdown) exactly in this shape:
  "question": {"say": "must start with 'So...' max 12 words, a personal question viewers will answer in the comments",
               "small": "first part of the question, max 30 chars", "big": "last part, max 20 chars"},
  "description": "2-3 short sentences for YouTube/Facebook + 'Study: <authors, year, journal>'",
- "tags": ["8-12 lowercase tags"],
- "sources": ["1-3 URLs of the study or a reliable article about it"]
+ "tags": ["8-12 lowercase tags"]
 }
 PROPS = """ + ', '.join(PROPS)
 
@@ -88,7 +87,7 @@ def problems(ep):
     return p
 
 def write(pillar, topic, notes=None, previous=None):
-    """-> (episode dict, model). Tries a search-grounded draft first, then plain JSON mode; retries with the problems listed."""
+    """-> (episode dict, model). Retries with the problems listed until the episode fits the format."""
     nt = ''
     if notes: nt = f"Owner's change request (follow it): {notes}\nPrevious version: {json.dumps(previous, ensure_ascii=False)[:3000] if previous else ''}\n"
     base = RULES.format(pillar=PILLARS.get(pillar, pillar), topic=topic, notes=nt) + '\n' + FORMAT
@@ -96,7 +95,7 @@ def write(pillar, topic, notes=None, previous=None):
     for attempt in range(3):
         prompt = base + (f"\n\nYour last answer had these problems, fix them all:\n- " + '\n- '.join(fix) if fix else '')
         try:
-            txt, model = gemini.generate(prompt, search=(attempt == 0), json_out=(attempt > 0), temperature=0.8)
+            txt, model = gemini.generate(prompt, json_out=True, temperature=0.8)
             ep = gemini.parse_json(txt)
         except gemini.QuotaExhausted:
             raise
