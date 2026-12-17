@@ -194,14 +194,120 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217094414/video.mp4",
    "duration": 37.4,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4"
+  },
+  "20261217100415": {
+   "stage": "make",
+   "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)",
+   "pillar": "family",
+   "created": "2026-12-17T10:04:15.194479+00:00",
+   "script": {
+    "title": "Why Praising Effort Works Better Than Praising Talent",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "Telling kids they are smart can backfire. Here is what to praise instead.",
+     "top": "STOP SAYING",
+     "big": "YOU ARE SO SMART",
+     "bubble": "You're a genius!",
+     "stamp": "BACKFIRES"
+    },
+    "story": [
+     {
+      "say": "In famous studies, researchers gave children a series of simple puzzles to solve.",
+      "layout": "prop",
+      "headline": "THE PUZZLE TEST",
+      "prop": "puzzle_easy",
+      "prop_label": "PUZZLES",
+      "source": "Mueller & Dweck, 1998",
+      "mood": "think"
+     },
+     {
+      "say": "One group was praised for intelligence. The other was praised for their effort.",
+      "layout": "versus",
+      "headline": "TWO WAYS TO PRAISE",
+      "left": "You are so smart",
+      "right": "You worked hard",
+      "left_label": "TALENT",
+      "right_label": "EFFORT"
+     },
+     {
+      "say": "When tasks got harder, effort-praised kids kept trying. The talent group gave up quickly.",
+      "layout": "choice",
+      "headline": "FACING HARD TASKS",
+      "left_prop": "test",
+      "left_label": "GAVE UP",
+      "right_prop": "dumbbell",
+      "right_label": "PERSISTED"
+     }
+    ],
+    "not": {
+     "say": "Not this. Avoid praising fixed traits like intelligence or natural gift.",
+     "quote": "You are so smart!",
+     "prop": "trophy",
+     "prop_label": "TALENT",
+     "result": "Fears failure later"
+    },
+    "do": {
+     "say": "Do this. Praise the focus, strategy, and dedication they chose to put in.",
+     "quote": "Great effort on that!",
+     "prop": "star",
+     "prop_label": "EFFORT",
+     "result": "Builds resilience"
+    },
+    "why": {
+     "say": "Why? Effort is in their control. Fixed traits create fear of looking foolish.",
+     "rows": [
+      {
+       "key": "Praise Effort",
+       "value": "Builds resilience",
+       "good": true
+      },
+      {
+       "key": "Praise Smart",
+       "value": "Creates fear of failing",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Praise the hard work they do, not raw talent.",
+     "dont": "You are naturally smart",
+     "do": "Love how hard you tried",
+     "quoted": true
+    },
+    "question": {
+     "say": "So, what kind of praise did you hear most as a kid?",
+     "small": "What praise did you get",
+     "big": "TALENT OR EFFORT?"
+    },
+    "description": "Praising children for being smart can make them avoid difficult challenges. Research shows that praising effort builds lifelong resilience and grit instead. Study: Mueller, C. M., & Dweck, C. S. (1998), Journal of Personality and Social Psychology.",
+    "tags": [
+     "parenting",
+     "child psychology",
+     "growth mindset",
+     "praise effort",
+     "carol dweck",
+     "parenting tips",
+     "resilience",
+     "motivation",
+     "kids learning",
+     "family advice"
+    ],
+    "pillar": "family",
+    "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "render_fail": 1
   }
  },
  "used_topics": [
   "love-saying-specific-thank-yous-to-your-partn",
-  "focus-notifications-leave-attention-residue"
+  "focus-notifications-leave-attention-residue",
+  "family-praise-effort-not-intelligence-mueller-d"
  ],
  "posted": [],
  "paused": false,
- "turn": 2,
- "last_pillar": "focus"
+ "turn": 3,
+ "last_pillar": "family"
 }
