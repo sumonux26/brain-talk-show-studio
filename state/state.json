@@ -98,13 +98,110 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217075042/video.mp4",
    "duration": 41.6,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217075042.mp4"
+  },
+  "20261217094414": {
+   "stage": "preview",
+   "topic": "Notifications leave 'attention residue'",
+   "pillar": "focus",
+   "created": "2026-12-17T09:44:14.288768+00:00",
+   "script": {
+    "title": "Why Quick Phone Glances Ruin Your Focus (And How to Fix It)",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "Just checking a quick text ruins your deep focus. Here's what to do instead.",
+     "top": "QUICK GLANCE?",
+     "big": "FOCUS GETS RUINED",
+     "bubble": "Just one peek!",
+     "stamp": "TRAP"
+    },
+    "story": [
+     {
+      "say": "When you switch tasks quickly, your brain stays stuck on the previous thought.",
+      "layout": "prop",
+      "headline": "Attention residue",
+      "prop": "phone",
+      "prop_label": "Ping alert",
+      "source": "Leroy, 2009",
+      "mood": "shock"
+     },
+     {
+      "say": "In studies, this attention residue slows you down and increases simple mistakes on your work.",
+      "layout": "stat",
+      "headline": "Hidden brain lag",
+      "big": "LAG",
+      "label": "Brain stays half behind",
+      "source": "Leroy, 2009"
+     }
+    ],
+    "not": {
+     "say": "Not this. Leaving your phone face up on the desk while trying to study or work.",
+     "quote": "Phone beside screen",
+     "prop": "phone",
+     "prop_label": "Face up",
+     "result": "Attention stays split"
+    },
+    "do": {
+     "say": "Do this. Put your phone in another room or turn on full focus mode.",
+     "quote": "Phone out of sight",
+     "prop": "clock",
+     "prop_label": "Focus mode",
+     "result": "Brain stays in flow"
+    },
+    "why": {
+     "say": "Why? Out of sight stops your brain from quietly waiting for the next alert.",
+     "rows": [
+      {
+       "key": "Phone hidden",
+       "value": "Full mind on the work",
+       "good": true
+      },
+      {
+       "key": "Phone visible",
+       "value": "Brain waits for pings",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Hide notification pings so your full brain stays on one task.",
+     "dont": "Keeping phone in view",
+     "do": "Hiding screen away",
+     "quoted": false
+    },
+    "question": {
+     "say": "So... where do you keep your phone when you need to focus?",
+     "small": "Where do you put your phone",
+     "big": "to actually focus?"
+    },
+    "description": "Even a two-second glance at a notification leaves attention residue that damages concentration. Learn how removing visual phone triggers keeps your brain sharp. Study: Leroy, 2009, Organization Science.",
+    "tags": [
+     "focus",
+     "productivity",
+     "psychology",
+     "attention residue",
+     "phone habits",
+     "screen time",
+     "brain science",
+     "deep work",
+     "mental clarity"
+    ],
+    "pillar": "focus",
+    "topic": "Notifications leave 'attention residue'"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217094414/video.mp4",
+   "duration": 37.4,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4"
   }
  },
  "used_topics": [
-  "love-saying-specific-thank-yous-to-your-partn"
+  "love-saying-specific-thank-yous-to-your-partn",
+  "focus-notifications-leave-attention-residue"
  ],
  "posted": [],
  "paused": false,
- "turn": 1,
- "last_pillar": "love"
+ "turn": 2,
+ "last_pillar": "focus"
 }
