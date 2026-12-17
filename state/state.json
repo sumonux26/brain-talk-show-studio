@@ -196,7 +196,7 @@
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4"
   },
   "20261217100415": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)",
    "pillar": "family",
    "created": "2026-12-17T10:04:15.194479+00:00",
@@ -301,19 +301,139 @@
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217100415.mp4",
    "approved_at": "2026-12-17T14:36:22.254669+00:00",
    "posted": {
-    "youtube": "rJXDk0-X6aE"
+    "youtube": "rJXDk0-X6aE",
+    "facebook": "1168497285588185"
    },
    "post_tries": 2
+  },
+  "20261217154320": {
+   "stage": "preview",
+   "topic": "Buying time makes you happier than buying things (Whillans, 2017)",
+   "pillar": "money",
+   "created": "2026-12-17T15:43:20.156179+00:00",
+   "script": {
+    "title": "Why Buying Time Makes You Happier Than Buying Stuff",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "Buying stuff rarely brings joy. Buying time does. Here is what to do.",
+     "top": "SPENDING MONEY",
+     "big": "BUY TIME NOT STUFF",
+     "bubble": "New gadget or help?",
+     "stamp": "TIME WINS"
+    },
+    "story": [
+     {
+      "say": "In a major study, researchers gave people money to spend on two weekends.",
+      "layout": "choice",
+      "headline": "THE WEEKEND TEST",
+      "left_prop": "bag",
+      "left_label": "New stuff",
+      "right_prop": "clock",
+      "right_label": "Free time"
+     },
+     {
+      "say": "Buying material items brought a quick rush, but did not ease daily life.",
+      "layout": "versus",
+      "headline": "THINGS VS TIME",
+      "left": "More clutter",
+      "right": "Saved hours",
+      "left_label": "Material",
+      "right_label": "Time-saving"
+     },
+     {
+      "say": "Purchasing time lowered stress and lifted mood across all income levels.",
+      "layout": "prop",
+      "headline": "LESS TIME STRESS",
+      "prop": "clock",
+      "prop_label": "More peace",
+      "source": "Whillans et al., 2017",
+      "mood": "happy"
+     }
+    ],
+    "not": {
+     "say": "Not this. Hoarding small cash while spending your whole Saturday doing chores you completely hate.",
+     "quote": "I must do it all",
+     "prop": "storm",
+     "prop_label": "Burnout",
+     "result": "High weekend stress"
+    },
+    "do": {
+     "say": "Do this. Spend a few dollars to outsource a hated chore and reclaim your afternoon.",
+     "quote": "Buy back two hours",
+     "prop": "cup",
+     "prop_label": "Rest up",
+     "result": "Relaxed and happy"
+    },
+    "why": {
+     "say": "Why? Daily time pressure harms happiness, but buying time shields you from chronic stress.",
+     "rows": [
+      {
+       "key": "Saved time",
+       "value": "Less daily stress",
+       "good": true
+      },
+      {
+       "key": "More stuff",
+       "value": "Brief rush then fades",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Skip the extra gadget and spend to buy back your free hours.",
+     "dont": "Buying more clutter",
+     "do": "Buying back your time",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, what hated chore would you gladly pay to skip this week?",
+     "small": "What chore would you pay",
+     "big": "someone to skip?"
+    },
+    "description": "Wondering why buying new things rarely brings lasting joy? Research shows that spending money to save time reduces stress and boosts life satisfaction. Study: Whillans et al., 2017, Proceedings of the National Academy of Sciences.",
+    "tags": [
+     "psychology",
+     "money tips",
+     "happiness",
+     "mental health",
+     "productivity",
+     "wellbeing",
+     "behavioral science",
+     "life hacks"
+    ],
+    "pillar": "money",
+    "topic": "Buying time makes you happier than buying things (Whillans, 2017)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217154320/video.mp4",
+   "duration": 42.8,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217154320.mp4"
   }
  },
  "used_topics": [
   "love-saying-specific-thank-yous-to-your-partn",
   "focus-notifications-leave-attention-residue",
-  "family-praise-effort-not-intelligence-mueller-d"
+  "family-praise-effort-not-intelligence-mueller-d",
+  "money-buying-time-makes-you-happier-than-buyin"
  ],
- "posted": [],
+ "posted": [
+  {
+   "id": "20261217100415",
+   "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)",
+   "pillar": "family",
+   "title": "Why Telling Kids They Are Smart Backfires (And What to Do)",
+   "at": "2026-12-17T15:43:19.508129+00:00",
+   "youtube": "rJXDk0-X6aE",
+   "facebook": "1168497285588185"
+  }
+ ],
  "paused": false,
- "turn": 3,
- "last_pillar": "family",
- "slots_done": []
+ "turn": 4,
+ "last_pillar": "money",
+ "slots_done": [
+  "2026-12-17T14"
+ ],
+ "last_post_at": "2026-12-17T15:43:19.508116+00:00"
 }
