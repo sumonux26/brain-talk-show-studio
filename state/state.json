@@ -1,9 +1,9 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 930008780,
+ "tg_offset": 930008784,
  "items": {
   "20261217075042": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "Saying specific thank-yous to your partner (Algoe gratitude research)",
    "pillar": "love",
    "created": "2026-12-17T07:50:42.783659+00:00",
@@ -97,10 +97,11 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217075042/video.mp4",
    "duration": 41.6,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217075042.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217075042.mp4",
+   "approved_at": "2026-12-17T16:29:11.123808+00:00"
   },
   "20261217094414": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "Notifications leave 'attention residue'",
    "pillar": "focus",
    "created": "2026-12-17T09:44:14.288768+00:00",
@@ -193,7 +194,8 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217094414/video.mp4",
    "duration": 37.4,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4",
+   "approved_at": "2026-12-17T16:29:12.276429+00:00"
   },
   "20261217100415": {
    "stage": "done",
@@ -307,7 +309,7 @@
    "post_tries": 2
   },
   "20261217154320": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "Buying time makes you happier than buying things (Whillans, 2017)",
    "pillar": "money",
    "created": "2026-12-17T15:43:20.156179+00:00",
@@ -409,7 +411,8 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217154320/video.mp4",
    "duration": 42.8,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217154320.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217154320.mp4",
+   "approved_at": "2026-12-17T16:29:13.440980+00:00"
   }
  },
  "used_topics": [
