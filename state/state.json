@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 930008777,
+ "tg_offset": 930008780,
  "items": {
   "20261217075042": {
    "stage": "preview",
@@ -196,7 +196,7 @@
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4"
   },
   "20261217100415": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)",
    "pillar": "family",
    "created": "2026-12-17T10:04:15.194479+00:00",
@@ -298,7 +298,12 @@
    },
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217100415/video.mp4",
    "duration": 39.5,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217100415.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217100415.mp4",
+   "approved_at": "2026-12-17T14:36:22.254669+00:00",
+   "posted": {
+    "youtube": "rJXDk0-X6aE"
+   },
+   "post_tries": 1
   }
  },
  "used_topics": [
@@ -309,5 +314,6 @@
  "posted": [],
  "paused": false,
  "turn": 3,
- "last_pillar": "family"
+ "last_pillar": "family",
+ "slots_done": []
 }
