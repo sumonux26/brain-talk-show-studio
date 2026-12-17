@@ -196,12 +196,109 @@
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217094414.mp4"
   },
   "20261217100415": {
-   "stage": "need_script",
+   "stage": "preview",
    "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)",
    "pillar": "family",
    "created": "2026-12-17T10:04:15.194479+00:00",
    "script_model": "gemini-3.8-flash",
-   "render_fail": 2
+   "render_fail": 2,
+   "script": {
+    "title": "Why Telling Kids They Are Smart Backfires (And What to Do)",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "Telling kids they are smart can backfire. Here is what works instead.",
+     "top": "STOP SAYING",
+     "big": "YOU ARE SO SMART",
+     "bubble": "You are so smart!",
+     "stamp": "BACKFIRES"
+    },
+    "story": [
+     {
+      "say": "In studies, kids solved simple puzzles and received two kinds of praise.",
+      "layout": "versus",
+      "headline": "Two ways to praise",
+      "left": "You are smart",
+      "right": "You worked hard",
+      "left_label": "Intelligence",
+      "right_label": "Effort"
+     },
+     {
+      "say": "Mueller and Dweck found praising intelligence made kids fear harder challenges.",
+      "layout": "prop",
+      "headline": "Fear of failure",
+      "prop": "puzzle_hard",
+      "prop_label": "Gave up",
+      "source": "Mueller & Dweck, 1998",
+      "mood": "sad"
+     },
+     {
+      "say": "Kids praised for effort chose harder tasks and kept trying through mistakes.",
+      "layout": "prop",
+      "headline": "Growth mindset",
+      "prop": "trophy",
+      "prop_label": "Kept going",
+      "mood": "proud"
+     }
+    ],
+    "not": {
+     "say": "Not this. Avoid saying, 'You are so smart,' whenever they succeed.",
+     "quote": "You are so smart!",
+     "prop": "broken_heart",
+     "prop_label": "Anxiety",
+     "result": "Fears hard tasks"
+    },
+    "do": {
+     "say": "Do this. Say, 'I love how hard you focused on this challenge.'",
+     "quote": "You worked so hard!",
+     "prop": "dumbbell",
+     "prop_label": "Growth",
+     "result": "Builds grit and focus"
+    },
+    "why": {
+     "say": "Why? Effort is in their control, but being smart feels fragile during failure.",
+     "rows": [
+      {
+       "key": "Effort praise",
+       "value": "Fosters resilience",
+       "good": true
+      },
+      {
+       "key": "Trait praise",
+       "value": "Creates fear of failing",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Praise their effort, never their natural brainpower.",
+     "dont": "You are so smart!",
+     "do": "You worked so hard!",
+     "quoted": true
+    },
+    "question": {
+     "say": "So... what kind of praise did you hear most growing up?",
+     "small": "What praise did you hear",
+     "big": "most growing up?"
+    },
+    "description": "Praising children for being smart can accidentally make them fear failure. When you praise their effort and process instead, they build genuine resilience. Study: Mueller & Dweck, 1998, Journal of Personality and Social Psychology.",
+    "tags": [
+     "parenting tips",
+     "growth mindset",
+     "child psychology",
+     "praise kids",
+     "resilience",
+     "dweck",
+     "parenting advice",
+     "family psychology"
+    ],
+    "pillar": "family",
+    "topic": "Praise effort, not intelligence (Mueller & Dweck, 1998)"
+   },
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217100415/video.mp4",
+   "duration": 39.5,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217100415.mp4"
   }
  },
  "used_topics": [
