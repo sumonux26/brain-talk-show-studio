@@ -124,7 +124,7 @@ def make_video(st, iid):
     cap = f"🎬 {ep['title']}  ({int(total)}s · {it['pillar']})\nPost it? It goes out at the next free slot."
     say(st, '📝 Script (check it):\n\n' + writer.as_text(ep))
     rows = [[('🚀 Post', f'post:{iid}'), ('✏️ Change', f'fix:{iid}')], [('🗑 Drop', f'drop:{iid}')]]
-    try: tg.send_video(st['tg_chat'], out, cap, rows)
+    try: it['tg_msg'] = (tg.send_video(st['tg_chat'], out, cap, rows) or {}).get('message_id')
     except Exception as e:
         log('preview send failed:', str(e)[:200]); say(st, cap + (f"\n{it['video_url']}" if it.get('video_url') else ''), rows)
 
@@ -148,6 +148,7 @@ def publish_item(st, iid):
     wanted = [k for k, ok in (('youtube', publish.yt_enabled()), ('facebook', publish.fb_enabled())) if ok]
     if wanted and (all(k in res for k in wanted) or it.get('post_tries', 0) >= 2):
         it['stage'] = 'done'; st['last_post_at'] = now().isoformat()
+        tg.mark(st['tg_chat'], it.get('tg_msg'), '✅ Posted')
         st['posted'].append({'id': iid, 'topic': it['topic'], 'pillar': it['pillar'], 'title': ep['title'], 'at': now().isoformat(), **res})
         links = [f"YouTube: https://youtu.be/{res['youtube']}"] if 'youtube' in res else []
         if 'facebook' in res: links.append('Facebook ✅')
@@ -174,14 +175,19 @@ def handle(st, ev):
         parts = ev['data'].split(':'); act, iid = parts[0], parts[1] if len(parts) > 1 else None
         it = st['items'].get(iid)
         if not it or it['stage'] in ('done', 'dropped'): return
+        if act == 'post' and it['stage'] in ('approved', 'publish'):
+            tg.mark(st['tg_chat'], ev.get('msg'), f'✅ Approved · goes out {next_slot_text()}'); return
         if act == 'post' and it['stage'] == 'preview':
             it['stage'] = 'approved'; it['approved_at'] = now().isoformat()
+            it['tg_msg'] = ev.get('msg') or it.get('tg_msg'); tg.mark(st['tg_chat'], ev.get('msg'), f'✅ Approved · goes out {next_slot_text()}')
             ahead = len(open_items(st, ('approved',))) - 1
             say(st, f"👍 Approved: {it['script']['title']}\n⏰ Goes out at {next_slot_text()}" + (f" (after {ahead} other)" if ahead > 0 else '') + '.')
         elif act == 'fix':
             for v in st['items'].values(): v.pop('await_notes', None)
+            tg.mark(st['tg_chat'], ev.get('msg'), '✏️ Waiting for your changes…')
             it['await_notes'] = True; say(st, f"✏️ What should change in \"{it.get('topic')}\"? Reply with a message.")
         elif act == 'drop':
+            tg.mark(st['tg_chat'], ev.get('msg'), '🗑 Dropped')
             it['stage'] = 'dropped'; say(st, '🗑 Dropped. I will make another one.')
     else:
         txt = ev['text'].strip()
