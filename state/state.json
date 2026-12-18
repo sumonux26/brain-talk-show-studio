@@ -427,7 +427,7 @@
    }
   },
   "20261217191419": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Repair attempts: the small jokes and touches that save a fight",
    "pillar": "love",
    "created": "2026-12-17T19:14:19.041318+00:00",
@@ -522,7 +522,11 @@
    "duration": 38.9,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217191419.mp4",
    "approved_at": "2026-12-18T10:07:53.058752+00:00",
-   "tg_msg": 24
+   "tg_msg": 24,
+   "posted": {
+    "youtube": "SExdCNs4Olc",
+    "facebook": "3150434745302901"
+   }
   },
   "20261217230542": {
    "stage": "approved",
@@ -718,6 +722,104 @@
    "duration": 40.5,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218145435.mp4",
    "tg_msg": 32
+  },
+  "20261218192618": {
+   "stage": "preview",
+   "topic": "Sleep after learning locks memories in",
+   "pillar": "memory",
+   "created": "2026-12-18T19:26:18.913776+00:00",
+   "script": {
+    "title": "Why You Forget What You Learn (And the Simple Fix)",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "Pulling an all-nighter actually erases what you studied. Here is what to do instead.",
+     "top": "STUDY TRICK",
+     "big": "SLEEP TO REMEMBER",
+     "bubble": "I stayed up all night",
+     "stamp": "MISTAKE"
+    },
+    "story": [
+     {
+      "say": "In studies, people who slept right after learning remembered far more words days later.",
+      "layout": "prop",
+      "headline": "Sleep Locks It In",
+      "prop": "book",
+      "prop_label": "NEW INFO",
+      "source": "Gais et al., 2006",
+      "mood": "think"
+     },
+     {
+      "say": "Staying awake lets new daily noise crowd out what you just learned.",
+      "layout": "versus",
+      "headline": "Sleep vs Awake",
+      "left": "Fresh memory stored",
+      "right": "Interference washes it",
+      "left_label": "SLEEP GROUP",
+      "right_label": "AWAKE GROUP"
+     }
+    ],
+    "not": {
+     "say": "Not this. Do not study late and then scroll your phone for hours before bed.",
+     "quote": "One more video first",
+     "prop": "phone",
+     "prop_label": "SCROLLING",
+     "result": "Brain loses the lesson"
+    },
+    "do": {
+     "say": "Do this. Review your hardest material right before you go to sleep tonight.",
+     "quote": "Study, then sleep",
+     "prop": "bed",
+     "prop_label": "DEEP SLEEP",
+     "result": "Memory gets locked in"
+    },
+    "why": {
+     "say": "Why? During deep sleep, your brain replays new memories and saves them permanently.",
+     "rows": [
+      {
+       "key": "Sleeping",
+       "value": "Replays and saves info",
+       "good": true
+      },
+      {
+       "key": "Staying up",
+       "value": "Fades new memories fast",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not stay up late. Sleep right after you learn something new.",
+     "dont": "Stay up after studying",
+     "do": "Sleep soon after learning",
+     "quoted": false
+    },
+    "question": {
+     "say": "So... do you study better at night or in the morning?",
+     "small": "When do you usually do",
+     "big": "YOUR BEST LEARNING?"
+    },
+    "description": "Want to remember what you learn? Science shows that sleeping soon after learning helps lock memories into your brain. Study: Gais et al., 2006, PNAS.",
+    "tags": [
+     "learning",
+     "memory",
+     "psychology",
+     "studytips",
+     "sleep",
+     "brainhack",
+     "productivity",
+     "neuroscience",
+     "habits"
+    ],
+    "pillar": "memory",
+    "topic": "Sleep after learning locks memories in"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261218192618/video.mp4",
+   "duration": 36.9,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218192618.mp4",
+   "tg_msg": 35
   }
  },
  "used_topics": [
@@ -727,7 +829,8 @@
   "money-buying-time-makes-you-happier-than-buyin",
   "love-repair-attempts-the-small-jokes-and-touc",
   "habits-the-fresh-start-effect-milkman",
-  "people-people-love-compliments-more-than-you-ex"
+  "people-people-love-compliments-more-than-you-ex",
+  "memory-sleep-after-learning-locks-memories-in"
  ],
  "posted": [
   {
@@ -765,16 +868,26 @@
    "at": "2026-12-18T14:54:34.650820+00:00",
    "youtube": "UQ0kcXEa5zU",
    "facebook": "1585454966964535"
+  },
+  {
+   "id": "20261217191419",
+   "topic": "Repair attempts: the small jokes and touches that save a fight",
+   "pillar": "love",
+   "title": "How Tiny Jokes Save Relationships During an Argument",
+   "at": "2026-12-18T19:26:18.463580+00:00",
+   "youtube": "SExdCNs4Olc",
+   "facebook": "3150434745302901"
   }
  ],
  "paused": false,
- "turn": 7,
- "last_pillar": "people",
+ "turn": 8,
+ "last_pillar": "memory",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
   "2026-12-17T23",
-  "2026-12-18T14"
+  "2026-12-18T14",
+  "2026-12-18T19"
  ],
- "last_post_at": "2026-12-18T14:54:34.650799+00:00"
+ "last_post_at": "2026-12-18T19:26:17.857486+00:00"
 }
