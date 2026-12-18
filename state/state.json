@@ -529,7 +529,7 @@
    }
   },
   "20261217230542": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The fresh start effect (Milkman)",
    "pillar": "habits",
    "created": "2026-12-17T23:05:42.434543+00:00",
@@ -623,7 +623,11 @@
    "duration": 38.3,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217230542.mp4",
    "approved_at": "2026-12-18T10:07:54.432384+00:00",
-   "tg_msg": 27
+   "tg_msg": 27,
+   "posted": {
+    "youtube": "qdTymghMY-U",
+    "facebook": "2969048186796367"
+   }
   },
   "20261218145435": {
    "stage": "preview",
@@ -820,6 +824,103 @@
    "duration": 36.9,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218192618.mp4",
    "tg_msg": 35
+  },
+  "20261218230436": {
+   "stage": "preview",
+   "topic": "Soft start-up: how the first 3 minutes decide how a fight ends",
+   "pillar": "love",
+   "created": "2026-12-18T23:04:36.411872+00:00",
+   "script": {
+    "title": "How the First 3 Minutes Can Save Your Relationship",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "The first three minutes decide how an argument ends. Here is what to do instead.",
+     "top": "ARGUMENTS",
+     "big": "THE 3-MINUTE RULE",
+     "bubble": "You always do this!",
+     "stamp": "HARSH START"
+    },
+    "story": [
+     {
+      "say": "In studies, researchers watched couples argue and carefully tracked their tone right from the very start.",
+      "layout": "prop",
+      "headline": "HOW FIGHTS START",
+      "prop": "clock",
+      "prop_label": "MINUTE 3",
+      "source": "Carrère & Gottman, 1999",
+      "mood": "think"
+     },
+     {
+      "say": "A harsh opening predicted a bitter fight nearly ninety-six percent of the time.",
+      "layout": "stat",
+      "headline": "PREDICTING THE END",
+      "big": "96%",
+      "label": "matches the start",
+      "source": "Carrère & Gottman, 1999"
+     }
+    ],
+    "not": {
+     "say": "Not this. Starting with blame or insults makes your partner instantly put up their emotional defenses.",
+     "quote": "You never help out!",
+     "prop": "storm",
+     "prop_label": "BLAME",
+     "result": "partner gets defensive"
+    },
+    "do": {
+     "say": "Do this. Speak gently, share your own feelings, and describe what you need right now.",
+     "quote": "I feel tired tonight",
+     "prop": "chat",
+     "prop_label": "SOFT START",
+     "result": "partner listens closely"
+    },
+    "why": {
+     "say": "Why? A gentle tone keeps stress levels low so you both feel safe talking.",
+     "rows": [
+      {
+       "key": "Gentle start",
+       "value": "calm body, open ear",
+       "good": true
+      },
+      {
+       "key": "Harsh start",
+       "value": "high stress, shut down",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Complain about the specific issue, not about your partner as a person.",
+     "dont": "Attack their personality",
+     "do": "Share how you feel",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, how do you usually start a hard talk?",
+     "small": "How do you usually begin",
+     "big": "a hard conversation?"
+    },
+    "description": "How you begin a tough conversation often decides where it finishes. In studies, a gentle approach helped couples solve issues without toxic shouting matches. Study: Carrère, S., & Gottman, J. M. (1999). Journal of Marriage and the Family.",
+    "tags": [
+     "relationships",
+     "communication",
+     "couples",
+     "marriage",
+     "psychology",
+     "conflict resolution",
+     "dating advice",
+     "soft startup",
+     "gottman method"
+    ],
+    "pillar": "love",
+    "topic": "Soft start-up: how the first 3 minutes decide how a fight ends"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261218230436/video.mp4",
+   "duration": 41.3,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218230436.mp4",
+   "tg_msg": 41
   }
  },
  "used_topics": [
@@ -830,7 +931,8 @@
   "love-repair-attempts-the-small-jokes-and-touc",
   "habits-the-fresh-start-effect-milkman",
   "people-people-love-compliments-more-than-you-ex",
-  "memory-sleep-after-learning-locks-memories-in"
+  "memory-sleep-after-learning-locks-memories-in",
+  "love-soft-start-up-how-the-first-3-minutes-de"
  ],
  "posted": [
   {
@@ -877,17 +979,27 @@
    "at": "2026-12-18T19:26:18.463580+00:00",
    "youtube": "SExdCNs4Olc",
    "facebook": "3150434745302901"
+  },
+  {
+   "id": "20261217230542",
+   "topic": "The fresh start effect (Milkman)",
+   "pillar": "habits",
+   "title": "How to Restart Any Habit (The Fresh Start Effect)",
+   "at": "2026-12-18T23:04:35.812521+00:00",
+   "youtube": "qdTymghMY-U",
+   "facebook": "2969048186796367"
   }
  ],
  "paused": false,
- "turn": 8,
- "last_pillar": "memory",
+ "turn": 9,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
   "2026-12-17T23",
   "2026-12-18T14",
-  "2026-12-18T19"
+  "2026-12-18T19",
+  "2026-12-18T23"
  ],
- "last_post_at": "2026-12-18T19:26:17.857486+00:00"
+ "last_post_at": "2026-12-18T23:04:35.030643+00:00"
 }
