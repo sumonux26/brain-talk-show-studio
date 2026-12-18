@@ -317,7 +317,7 @@
    "post_tries": 2
   },
   "20261217154320": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Buying time makes you happier than buying things (Whillans, 2017)",
    "pillar": "money",
    "created": "2026-12-17T15:43:20.156179+00:00",
@@ -420,7 +420,11 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217154320/video.mp4",
    "duration": 42.8,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217154320.mp4",
-   "approved_at": "2026-12-17T16:29:13.440980+00:00"
+   "approved_at": "2026-12-17T16:29:13.440980+00:00",
+   "posted": {
+    "youtube": "UQ0kcXEa5zU",
+    "facebook": "1585454966964535"
+   }
   },
   "20261217191419": {
    "stage": "approved",
@@ -616,6 +620,104 @@
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217230542.mp4",
    "approved_at": "2026-12-18T10:07:54.432384+00:00",
    "tg_msg": 27
+  },
+  "20261218145435": {
+   "stage": "preview",
+   "topic": "People love compliments more than you expect (Zhao & Epley, 2021)",
+   "pillar": "people",
+   "created": "2026-12-18T14:54:35.538697+00:00",
+   "script": {
+    "title": "Why People Love Your Compliments More Than You Expect",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "People love your compliments way more than you think. Here is what actually happens.",
+     "top": "FEEL AWKWARD?",
+     "big": "SAY IT ANYWAY",
+     "bubble": "Love your shirt!",
+     "stamp": "THEY LOVE IT"
+    },
+    "story": [
+     {
+      "say": "In studies, people guessed how others would feel after receiving a genuine compliment.",
+      "layout": "prop",
+      "headline": "THE COMPLIMENT GAP",
+      "prop": "chat",
+      "prop_label": "KIND WORDS",
+      "source": "Zhao & Epley, 2021",
+      "mood": "think"
+     },
+     {
+      "say": "Receivers felt significantly happier and far less awkward than senders predicted.",
+      "layout": "versus",
+      "headline": "A HUGE SURPRISE",
+      "left": "Felt very happy",
+      "right": "Expected awkward",
+      "left_label": "RECEIVER",
+      "right_label": "GIVER"
+     }
+    ],
+    "not": {
+     "say": "Not this. You notice something nice about someone, but you keep quiet because you feel shy.",
+     "quote": "They might feel weird.",
+     "prop": "chat",
+     "prop_label": "SILENCE",
+     "result": "Warm moment lost"
+    },
+    "do": {
+     "say": "Do this. Say the kind thought out loud right away. Simple, honest words make someone's day.",
+     "quote": "You did great today!",
+     "prop": "heart",
+     "prop_label": "WARMTH",
+     "result": "Instant joy"
+    },
+    "why": {
+     "say": "Why? We worry about our clumsy delivery, but receivers only feel the genuine warmth.",
+     "rows": [
+      {
+       "key": "Receiver",
+       "value": "Focuses on warmth",
+       "good": true
+      },
+      {
+       "key": "Giver",
+       "value": "Worries over words",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not stay quiet. Send the kind thought today.",
+     "dont": "Staying silent",
+     "do": "Speak your praise",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, who is one person you can genuinely compliment right now?",
+     "small": "Who can you genuinely",
+     "big": "compliment today?"
+    },
+    "description": "Most of us underestimate the positive impact of giving compliments. Here is why you should share your kind thoughts today. Study: Zhao & Epley, 2021, Journal of Personality and Social Psychology.",
+    "tags": [
+     "psychology",
+     "compliments",
+     "social skills",
+     "kindness",
+     "communication",
+     "relationships",
+     "happiness",
+     "science of people",
+     "daily habits"
+    ],
+    "pillar": "people",
+    "topic": "People love compliments more than you expect (Zhao & Epley, 2021)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261218145435/video.mp4",
+   "duration": 40.5,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218145435.mp4",
+   "tg_msg": 32
   }
  },
  "used_topics": [
@@ -624,7 +726,8 @@
   "family-praise-effort-not-intelligence-mueller-d",
   "money-buying-time-makes-you-happier-than-buyin",
   "love-repair-attempts-the-small-jokes-and-touc",
-  "habits-the-fresh-start-effect-milkman"
+  "habits-the-fresh-start-effect-milkman",
+  "people-people-love-compliments-more-than-you-ex"
  ],
  "posted": [
   {
@@ -653,15 +756,25 @@
    "at": "2026-12-17T23:05:41.743983+00:00",
    "youtube": "bW1VK7Osz1Y",
    "facebook": "2608294686357000"
+  },
+  {
+   "id": "20261217154320",
+   "topic": "Buying time makes you happier than buying things (Whillans, 2017)",
+   "pillar": "money",
+   "title": "Why Buying Time Makes You Happier Than Buying Stuff",
+   "at": "2026-12-18T14:54:34.650820+00:00",
+   "youtube": "UQ0kcXEa5zU",
+   "facebook": "1585454966964535"
   }
  ],
  "paused": false,
- "turn": 6,
- "last_pillar": "habits",
+ "turn": 7,
+ "last_pillar": "people",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
-  "2026-12-17T23"
+  "2026-12-17T23",
+  "2026-12-18T14"
  ],
- "last_post_at": "2026-12-17T23:05:41.743963+00:00"
+ "last_post_at": "2026-12-18T14:54:34.650799+00:00"
 }
