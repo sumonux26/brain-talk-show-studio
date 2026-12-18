@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 930008784,
+ "tg_offset": 930008790,
  "items": {
   "20261217075042": {
    "stage": "done",
@@ -423,7 +423,7 @@
    "approved_at": "2026-12-17T16:29:13.440980+00:00"
   },
   "20261217191419": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "Repair attempts: the small jokes and touches that save a fight",
    "pillar": "love",
    "created": "2026-12-17T19:14:19.041318+00:00",
@@ -516,10 +516,12 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217191419/video.mp4",
    "duration": 38.9,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217191419.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217191419.mp4",
+   "approved_at": "2026-12-18T10:07:53.058752+00:00",
+   "tg_msg": 24
   },
   "20261217230542": {
-   "stage": "preview",
+   "stage": "approved",
    "topic": "The fresh start effect (Milkman)",
    "pillar": "habits",
    "created": "2026-12-17T23:05:42.434543+00:00",
@@ -611,7 +613,9 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261217230542/video.mp4",
    "duration": 38.3,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217230542.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261217230542.mp4",
+   "approved_at": "2026-12-18T10:07:54.432384+00:00",
+   "tg_msg": 27
   }
  },
  "used_topics": [
