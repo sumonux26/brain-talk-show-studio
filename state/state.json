@@ -732,7 +732,7 @@
    }
   },
   "20261218192618": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "Sleep after learning locks memories in",
    "pillar": "memory",
    "created": "2026-12-18T19:26:18.913776+00:00",
@@ -827,7 +827,11 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261218192618/video.mp4",
    "duration": 36.9,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218192618.mp4",
-   "tg_msg": 35
+   "tg_msg": 35,
+   "posted": {
+    "youtube": "ZEFzUjLLu4I",
+    "facebook": "1984376982946016"
+   }
   },
   "20261218230436": {
    "stage": "preview",
@@ -1001,6 +1005,15 @@
    "at": "2026-12-19T11:17:04.680224+00:00",
    "youtube": "6J0_2dY1ujM",
    "facebook": "1642753480512580"
+  },
+  {
+   "id": "20261218192618",
+   "topic": "Sleep after learning locks memories in",
+   "pillar": "memory",
+   "title": "Why You Forget What You Learn (And the Simple Fix)",
+   "at": "2026-12-19T11:24:38.109600+00:00",
+   "youtube": "ZEFzUjLLu4I",
+   "facebook": "1984376982946016"
   }
  ],
  "paused": false,
@@ -1014,5 +1027,5 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T11:17:03.771296+00:00"
+ "last_post_at": "2026-12-19T11:24:37.405045+00:00"
 }
