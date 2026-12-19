@@ -630,7 +630,7 @@
    }
   },
   "20261218145435": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "People love compliments more than you expect (Zhao & Epley, 2021)",
    "pillar": "people",
    "created": "2026-12-18T14:54:35.538697+00:00",
@@ -725,7 +725,11 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261218145435/video.mp4",
    "duration": 40.5,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218145435.mp4",
-   "tg_msg": 32
+   "tg_msg": 32,
+   "posted": {
+    "youtube": "6J0_2dY1ujM",
+    "facebook": "1642753480512580"
+   }
   },
   "20261218192618": {
    "stage": "preview",
@@ -988,6 +992,15 @@
    "at": "2026-12-18T23:04:35.812521+00:00",
    "youtube": "qdTymghMY-U",
    "facebook": "2969048186796367"
+  },
+  {
+   "id": "20261218145435",
+   "topic": "People love compliments more than you expect (Zhao & Epley, 2021)",
+   "pillar": "people",
+   "title": "Why People Love Your Compliments More Than You Expect",
+   "at": "2026-12-19T11:17:04.680224+00:00",
+   "youtube": "6J0_2dY1ujM",
+   "facebook": "1642753480512580"
   }
  ],
  "paused": false,
@@ -1001,5 +1014,5 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-18T23:04:35.030643+00:00"
+ "last_post_at": "2026-12-19T11:17:03.771296+00:00"
 }
