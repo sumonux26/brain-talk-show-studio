@@ -1243,7 +1243,7 @@
    }
   },
   "20261219182502": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Comparing siblings hurts both kids",
    "pillar": "family",
    "created": "2026-12-19T18:25:02.088591+00:00",
@@ -1336,7 +1336,11 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219182502/video.mp4",
    "duration": 42.6,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219182502.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219182502.mp4",
+   "posted": {
+    "youtube": "VYRXqV6BUYU",
+    "facebook": "1137190149351278"
+   }
   }
  },
  "used_topics": [
@@ -1462,6 +1466,15 @@
    "at": "2026-12-19T18:25:01.554465+00:00",
    "youtube": "7Cux9zBWgQk",
    "facebook": "4587451624733629"
+  },
+  {
+   "id": "20261219182502",
+   "topic": "Comparing siblings hurts both kids",
+   "pillar": "family",
+   "title": "Why Comparing Kids Backfires (And What to Do Instead)",
+   "at": "2026-12-19T18:34:30.045336+00:00",
+   "youtube": "VYRXqV6BUYU",
+   "facebook": "1137190149351278"
   }
  ],
  "paused": false,
@@ -1475,6 +1488,6 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T18:25:01.554447+00:00",
+ "last_post_at": "2026-12-19T18:34:30.045318+00:00",
  "fb_resched_done": true
 }
