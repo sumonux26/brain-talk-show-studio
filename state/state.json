@@ -1035,7 +1035,7 @@
    }
   },
   "20261219180456": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Take a 20-minute break when a fight gets too hot (flooding)",
    "pillar": "love",
    "created": "2026-12-19T18:04:56.333372+00:00",
@@ -1136,7 +1136,107 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219180456/video.mp4",
    "duration": 39.1,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219180456.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219180456.mp4",
+   "posted": {
+    "youtube": "fGySoJOPHKY",
+    "facebook": "1744297330360648"
+   }
+  },
+  "20261219181434": {
+   "stage": "approved",
+   "topic": "Multitasking is a myth: task switching costs time",
+   "pillar": "focus",
+   "created": "2026-12-19T18:14:34.994106+00:00",
+   "script": {
+    "title": "Why Multitasking Is a Myth and How to Truly Focus",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "You cannot actually multitask. Here is what your brain does instead.",
+     "top": "THE FOCUS MYTH",
+     "big": "MULTITASKING FAILS",
+     "bubble": "I can do both!",
+     "stamp": "SLOWS YOU"
+    },
+    "story": [
+     {
+      "say": "When you jump between tasks, your brain actually stops and restarts every single time.",
+      "layout": "prop",
+      "headline": "YOUR BRAIN HITS RESET",
+      "prop": "clock",
+      "prop_label": "LOST TIME",
+      "source": "Rubinstein et al., 2001",
+      "mood": "shock"
+     },
+     {
+      "say": "In studies, switching tasks can eat up to forty percent of your productive time.",
+      "layout": "stat",
+      "headline": "THE SWITCHING TAX",
+      "big": "40%",
+      "label": "time lost to switching",
+      "source": "Rubinstein et al., 2001"
+     }
+    ],
+    "not": {
+     "say": "Not this. Checking texts while writing an email and thinking you are saving time.",
+     "quote": "Texting while typing",
+     "prop": "phone",
+     "prop_label": "DISTRACTED",
+     "result": "Costs double the time"
+    },
+    "do": {
+     "say": "Do this. Finish one single task completely before you open a new tab or app.",
+     "quote": "One tab at a time",
+     "prop": "book",
+     "prop_label": "DEEP WORK",
+     "result": "Done faster with ease"
+    },
+    "why": {
+     "say": "Why? Every switch forces your mind to reload rules, draining mental energy and focus.",
+     "rows": [
+      {
+       "key": "Single task",
+       "value": "Brain stays in flow",
+       "good": true
+      },
+      {
+       "key": "Task jumping",
+       "value": "Heavy mental restart",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not juggle two tasks. Finish one before starting another.",
+     "dont": "Juggle two tasks at once",
+     "do": "Complete one task first",
+     "quoted": false
+    },
+    "question": {
+     "say": "So... what is one task you will finish today without any switching?",
+     "small": "What task will you finish",
+     "big": "WITHOUT SWITCHING?"
+    },
+    "description": "Think you are great at multitasking? Brain science shows switching between tasks eats up to 40% of your time. Here is the single-task habit that brings back your focus. Study: Rubinstein, Meyer, & Evans, 2001, Journal of Experimental Psychology.",
+    "tags": [
+     "multitasking",
+     "focus",
+     "productivity",
+     "psychology",
+     "brain hacks",
+     "deep work",
+     "study tips",
+     "time management",
+     "habits"
+    ],
+    "pillar": "focus",
+    "topic": "Multitasking is a myth: task switching costs time"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219181434/video.mp4",
+   "duration": 39.5,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219181434.mp4"
   }
  },
  "used_topics": [
@@ -1150,7 +1250,8 @@
   "memory-sleep-after-learning-locks-memories-in",
   "love-soft-start-up-how-the-first-3-minutes-de",
   "myth-myth-sugar-makes-kids-hyper",
-  "love-take-a-20-minute-break-when-a-fight-gets"
+  "love-take-a-20-minute-break-when-a-fight-gets",
+  "focus-multitasking-is-a-myth-task-switching-co"
  ],
  "posted": [
   {
@@ -1242,11 +1343,20 @@
    "at": "2026-12-19T11:45:03.948843+00:00",
    "youtube": "jen8slu6ZFo",
    "facebook": "2412248129599183"
+  },
+  {
+   "id": "20261219180456",
+   "topic": "Take a 20-minute break when a fight gets too hot (flooding)",
+   "pillar": "love",
+   "title": "Why a 20-Minute Pause Can Save Your Relationship",
+   "at": "2026-12-19T18:14:34.225022+00:00",
+   "youtube": "fGySoJOPHKY",
+   "facebook": "1744297330360648"
   }
  ],
  "paused": false,
- "turn": 11,
- "last_pillar": "love",
+ "turn": 12,
+ "last_pillar": "focus",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1255,6 +1365,6 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T11:45:03.948825+00:00",
+ "last_post_at": "2026-12-19T18:14:34.225006+00:00",
  "fb_resched_done": true
 }
