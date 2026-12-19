@@ -935,7 +935,7 @@
    }
   },
   "20261219113434": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Myth: sugar makes kids hyper",
    "pillar": "myth",
    "created": "2026-12-19T11:34:34.594595+00:00",
@@ -1028,7 +1028,11 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219113434/video.mp4",
    "duration": 43.9,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219113434.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219113434.mp4",
+   "posted": {
+    "youtube": "jen8slu6ZFo",
+    "facebook": "2412248129599183"
+   }
   }
  },
  "used_topics": [
@@ -1124,6 +1128,15 @@
    "at": "2026-12-19T11:34:34.080508+00:00",
    "youtube": "5R-lyMKMriU",
    "facebook": "1784428750020371"
+  },
+  {
+   "id": "20261219113434",
+   "topic": "Myth: sugar makes kids hyper",
+   "pillar": "myth",
+   "title": "Does Sugar Really Make Kids Hyper? The Science Debunked",
+   "at": "2026-12-19T11:45:03.948843+00:00",
+   "youtube": "jen8slu6ZFo",
+   "facebook": "2412248129599183"
   }
  ],
  "paused": false,
@@ -1137,5 +1150,5 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T11:34:33.358201+00:00"
+ "last_post_at": "2026-12-19T11:45:03.948825+00:00"
 }
