@@ -101,7 +101,7 @@ def fb_link(message, link):
     if r.status_code != 200: raise RuntimeError(f'FB link post {r.status_code}: ' + r.text[:300])
     return 'link:' + r.json().get('id', '')
 
-def fb_reel(path, description):
+def fb_reel(path, description, draft=False):
     pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']
     r = requests.post(f'{GRAPH}/{pid}/video_reels', data={'upload_phase': 'start', 'access_token': tok}, timeout=60)
     if r.status_code != 200: raise RuntimeError(f'FB reel start {r.status_code}: ' + r.text[:400])
@@ -119,7 +119,7 @@ def fb_reel(path, description):
                               headers={'Authorization': f'OAuth {tok}', 'offset': '0', 'file_size': str(size)}, data=f, timeout=(30, 900))
     if u.status_code != 200: raise RuntimeError(f'FB reel upload {u.status_code}: ' + u.text[:400])
     fin = requests.post(f'{GRAPH}/{pid}/video_reels', data={'access_token': tok, 'video_id': vid, 'upload_phase': 'finish',
-                                                         'video_state': 'PUBLISHED', 'description': description[:2000]}, timeout=120)
+                                                         'video_state': 'DRAFT' if draft else 'PUBLISHED', 'description': description[:2000]}, timeout=120)
     if fin.status_code != 200: raise RuntimeError(f'FB reel finish {fin.status_code}: ' + fin.text[:400])
     return vid
 

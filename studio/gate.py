@@ -22,9 +22,16 @@ if tok:
 stages = [v.get('stage') for v in (st.get('items') or {}).values()]
 if not st.get('paused') and st.get('tg_chat'):
     if any(s in ('need_script', 'make') for s in stages): work, why = True, 'video in progress'
-    slot = current_slot()
-    if slot and slot not in st.get('slots_done', []) and 'approved' in stages: work, why = True, 'post time'
-    if sum(s in ('need_script', 'make', 'preview', 'approved') for s in stages) < cfg.get('queue', 2): work, why = True, 'queue needs a new video'
+    if cfg.get('post_mode', 'draft') == 'draft':   # every finished video goes to the drafts at once, up to per_day new videos a day
+        if any(s in ('preview', 'approved') for s in stages): work, why = True, 'send to drafts'
+        bd = (now + dt.timedelta(hours=6)).date()
+        made = sum(1 for v in (st.get('items') or {}).values() if v.get('created') and v.get('stage') != 'dropped'
+                   and (dt.datetime.fromisoformat(v['created']) + dt.timedelta(hours=6)).date() == bd)
+        if not any(s in ('need_script', 'make', 'preview', 'approved') for s in stages) and made < cfg.get('per_day', len(cfg['slots_utc'])): work, why = True, 'next video'
+    else:
+        slot = current_slot()
+        if slot and slot not in st.get('slots_done', []) and 'approved' in stages: work, why = True, 'post time'
+        if sum(s in ('need_script', 'make', 'preview', 'approved') for s in stages) < cfg.get('queue', 2): work, why = True, 'queue needs a new video'
 if os.environ.get('FORCE') == 'true': work, why = True, 'forced'
 print('reason:', why or 'nothing to do')
 with open(os.environ.get('GITHUB_OUTPUT', '/dev/null'), 'a') as f: f.write(f"work={'yes' if work else 'no'}\n")
