@@ -834,7 +834,7 @@
    }
   },
   "20261218230436": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "Soft start-up: how the first 3 minutes decide how a fight ends",
    "pillar": "love",
    "created": "2026-12-18T23:04:36.411872+00:00",
@@ -928,7 +928,107 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261218230436/video.mp4",
    "duration": 41.3,
    "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261218230436.mp4",
-   "tg_msg": 41
+   "tg_msg": 41,
+   "posted": {
+    "youtube": "5R-lyMKMriU",
+    "facebook": "1784428750020371"
+   }
+  },
+  "20261219113434": {
+   "stage": "approved",
+   "topic": "Myth: sugar makes kids hyper",
+   "pillar": "myth",
+   "created": "2026-12-19T11:34:34.594595+00:00",
+   "script": {
+    "title": "Does Sugar Really Make Kids Hyper? The Science Debunked",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "Sugar actually does not make children hyper. Here is what really happens instead.",
+     "top": "SUGAR MYTH",
+     "big": "KIDS ON A RUSH?",
+     "bubble": "Too much sugar!",
+     "stamp": "DEBUNKED"
+    },
+    "story": [
+     {
+      "say": "In careful clinical trials, sugar showed no measurable effect on kids' hyperactivity or attention.",
+      "layout": "stat",
+      "headline": "Zero behavior link",
+      "big": "0%",
+      "label": "Real behavior impact",
+      "source": "Wolraich et al., 1995"
+     },
+     {
+      "say": "When parents believed their child drank sugar, they rated them hyper, even on placebo!",
+      "layout": "prop",
+      "headline": "Power of belief",
+      "prop": "bulb",
+      "prop_label": "Expectancy",
+      "source": "Hoover & Milich, 1994",
+      "mood": "shock"
+     }
+    ],
+    "not": {
+     "say": "Not this. Blaming cupcakes for wild tantrums or banning every sweet treat in fear of chaos.",
+     "quote": "Sugar made them crazy!",
+     "prop": "cup",
+     "prop_label": "Soda cup",
+     "result": "Parent stress spikes"
+    },
+    "do": {
+     "say": "Do this. Notice the exciting environment, lack of sleep, or noisy party when energy spikes.",
+     "quote": "Check the environment",
+     "prop": "bed",
+     "prop_label": "Rest check",
+     "result": "Calmer, clearer focus"
+    },
+    "why": {
+     "say": "Why? Our expectations shape what we see, while lively social events naturally spark hyper energy.",
+     "rows": [
+      {
+       "key": "Environment",
+       "value": "Drives party excitement",
+       "good": true
+      },
+      {
+       "key": "Sugar intake",
+       "value": "No hyperactivity found",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not blame the sweet treat; check the room and tiredness instead.",
+     "dont": "Blaming the sugar rush",
+     "do": "Checking the room vibe",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, what exciting situation always makes your kids jump off the walls?",
+     "small": "What wild situation makes kids",
+     "big": "jump off the walls?"
+    },
+    "description": "Does sugar really turn kids into hyperactive whirlwinds? Decades of clinical trials show that sugar does not cause hyperactivity, but party excitement and expectations do. Study: Wolraich et al., 1995, JAMA.",
+    "tags": [
+     "psychology",
+     "brain myths",
+     "parenting tips",
+     "science facts",
+     "sugar myth",
+     "kids behavior",
+     "child psychology",
+     "placebo effect",
+     "evidence based"
+    ],
+    "pillar": "myth",
+    "topic": "Myth: sugar makes kids hyper"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219113434/video.mp4",
+   "duration": 43.9,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219113434.mp4"
   }
  },
  "used_topics": [
@@ -940,7 +1040,8 @@
   "habits-the-fresh-start-effect-milkman",
   "people-people-love-compliments-more-than-you-ex",
   "memory-sleep-after-learning-locks-memories-in",
-  "love-soft-start-up-how-the-first-3-minutes-de"
+  "love-soft-start-up-how-the-first-3-minutes-de",
+  "myth-myth-sugar-makes-kids-hyper"
  ],
  "posted": [
   {
@@ -1014,11 +1115,20 @@
    "at": "2026-12-19T11:24:38.109600+00:00",
    "youtube": "ZEFzUjLLu4I",
    "facebook": "1984376982946016"
+  },
+  {
+   "id": "20261218230436",
+   "topic": "Soft start-up: how the first 3 minutes decide how a fight ends",
+   "pillar": "love",
+   "title": "How the First 3 Minutes Can Save Your Relationship",
+   "at": "2026-12-19T11:34:34.080508+00:00",
+   "youtube": "5R-lyMKMriU",
+   "facebook": "1784428750020371"
   }
  ],
  "paused": false,
- "turn": 9,
- "last_pillar": "love",
+ "turn": 10,
+ "last_pillar": "myth",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1027,5 +1137,5 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T11:24:37.405045+00:00"
+ "last_post_at": "2026-12-19T11:34:33.358201+00:00"
 }
