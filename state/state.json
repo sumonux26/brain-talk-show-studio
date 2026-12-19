@@ -1033,6 +1033,110 @@
     "youtube": "jen8slu6ZFo",
     "facebook": "2412248129599183"
    }
+  },
+  "20261219180456": {
+   "stage": "approved",
+   "topic": "Take a 20-minute break when a fight gets too hot (flooding)",
+   "pillar": "love",
+   "created": "2026-12-19T18:04:56.333372+00:00",
+   "script": {
+    "title": "Why a 20-Minute Pause Can Save Your Relationship",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "Never push through a heated argument. Here is what saves the conversation.",
+     "top": "HEATED FIGHT?",
+     "big": "HIT PAUSE FIRST",
+     "bubble": "Just listen to me!",
+     "stamp": "BACKFIRES"
+    },
+    "story": [
+     {
+      "say": "When anger spikes, your heart races past one hundred beats per minute.",
+      "layout": "stat",
+      "headline": "Body in overdrive",
+      "big": "100+ BPM",
+      "label": "Heart rate spike",
+      "source": "Gottman & Levenson, 1992"
+     },
+     {
+      "say": "In studies, your brain stops processing new information during overload.",
+      "layout": "prop",
+      "headline": "Can't hear logic",
+      "prop": "storm",
+      "prop_label": "Fight mode",
+      "source": "Gottman, 1994",
+      "mood": "shock"
+     },
+     {
+      "say": "Dr. John Gottman found your body needs twenty full minutes to reset.",
+      "layout": "stat",
+      "headline": "The reset timer",
+      "big": "20 MIN",
+      "label": "Required cooldown time",
+      "source": "Gottman, 1999"
+     }
+    ],
+    "not": {
+     "say": "Not this. Do not yell, 'We must finish this fight right now!'",
+     "quote": "We finish this now!",
+     "prop": "broken_heart",
+     "prop_label": "More drama",
+     "result": "Spirals out of control"
+    },
+    "do": {
+     "say": "Do this. Say, 'I feel flooded. Let us pause for twenty minutes.'",
+     "quote": "Let's pause 20 mins",
+     "prop": "clock",
+     "prop_label": "Cool down",
+     "result": "Calm problem-solving"
+    },
+    "why": {
+     "say": "Why? Calm bodies let couples listen without feeling attacked or getting defensive.",
+     "rows": [
+      {
+       "key": "After 20 mins",
+       "value": "Heart calms down",
+       "good": true
+      },
+      {
+       "key": "No pause",
+       "value": "More hurt feelings",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not force talks while angry. Take twenty minutes first.",
+     "dont": "Pushing while angry",
+     "do": "Take 20-minute pause",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, what helps you cool down fastest when you get upset?",
+     "small": "What helps you reset",
+     "big": "after a fight?"
+    },
+    "description": "When fights get heated, your nervous system enters flooding mode and reason shuts down. Taking a 20-minute physical break helps your heart rate drop so you can communicate kindly. Study: Gottman & Levenson (1992), Journal of Personality and Social Psychology.",
+    "tags": [
+     "relationships",
+     "couples",
+     "communication",
+     "marriage advice",
+     "psychology",
+     "conflict resolution",
+     "mental health",
+     "gottman method",
+     "love advice"
+    ],
+    "pillar": "love",
+    "topic": "Take a 20-minute break when a fight gets too hot (flooding)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219180456/video.mp4",
+   "duration": 39.1,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219180456.mp4"
   }
  },
  "used_topics": [
@@ -1045,7 +1149,8 @@
   "people-people-love-compliments-more-than-you-ex",
   "memory-sleep-after-learning-locks-memories-in",
   "love-soft-start-up-how-the-first-3-minutes-de",
-  "myth-myth-sugar-makes-kids-hyper"
+  "myth-myth-sugar-makes-kids-hyper",
+  "love-take-a-20-minute-break-when-a-fight-gets"
  ],
  "posted": [
   {
@@ -1140,8 +1245,8 @@
   }
  ],
  "paused": false,
- "turn": 10,
- "last_pillar": "myth",
+ "turn": 11,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
