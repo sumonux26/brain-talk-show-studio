@@ -1143,7 +1143,7 @@
    }
   },
   "20261219181434": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Multitasking is a myth: task switching costs time",
    "pillar": "focus",
    "created": "2026-12-19T18:14:34.994106+00:00",
@@ -1236,7 +1236,107 @@
    "script_model": "gemini-3.8-flash",
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219181434/video.mp4",
    "duration": 39.5,
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219181434.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219181434.mp4",
+   "posted": {
+    "youtube": "7Cux9zBWgQk",
+    "facebook": "4587451624733629"
+   }
+  },
+  "20261219182502": {
+   "stage": "approved",
+   "topic": "Comparing siblings hurts both kids",
+   "pillar": "family",
+   "created": "2026-12-19T18:25:02.088591+00:00",
+   "script": {
+    "title": "Why Comparing Kids Backfires (And What to Do Instead)",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "Comparing your kids harms both of them. Here is what to do instead.",
+     "top": "STOP SAYING",
+     "big": "BE LIKE YOUR BROTHER",
+     "bubble": "Be like your sister!",
+     "stamp": "BACKFIRES"
+    },
+    "story": [
+     {
+      "say": "In studies, comparing siblings tends to breed rivalry and lower self-esteem for both children.",
+      "layout": "prop",
+      "headline": "SIBLING RIVALRY",
+      "prop": "broken_heart",
+      "prop_label": "HURTS BOTH",
+      "mood": "sad"
+     },
+     {
+      "say": "Jensen and McHale found comparing school grades directly increased sibling tension and depression.",
+      "layout": "stat",
+      "headline": "RESEARCH FINDING",
+      "big": "MORE",
+      "label": "DEPRESSION AND RIVALRY",
+      "source": "Jensen & McHale, 2015"
+     }
+    ],
+    "not": {
+     "say": "Not this. \"Why can't you get high marks like your sister?\" That sparks deep resentment.",
+     "quote": "Be more like your sister",
+     "prop": "trophy",
+     "prop_label": "RANKING",
+     "result": "Sparks resentment"
+    },
+    "do": {
+     "say": "Do this. Notice each child's own effort: \"You worked really hard on this drawing today.\"",
+     "quote": "You worked so hard today",
+     "prop": "heart",
+     "prop_label": "OWN EFFORT",
+     "result": "Builds real confidence"
+    },
+    "why": {
+     "say": "Why? Kids need unconditional safety, not a race against family members for your approval.",
+     "rows": [
+      {
+       "key": "Self-growth",
+       "value": "Safe to make mistakes",
+       "good": true
+      },
+      {
+       "key": "Comparison",
+       "value": "Constant insecurity",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Praise their personal growth, never their rank against a brother or sister.",
+     "dont": "Compare them to siblings",
+     "do": "Praise individual effort",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, did your parents ever compare you to a brother or sister?",
+     "small": "Did your parents compare you",
+     "big": "to your sibling?"
+    },
+    "description": "Comparing your children to one another often backfires, leading to sibling tension and lower self-esteem. Discover why focusing on individual effort creates healthier bonds and happier kids. Study: Jensen, A. C., & McHale, S. M. (2015), Journal of Family Psychology.",
+    "tags": [
+     "parenting",
+     "siblings",
+     "child psychology",
+     "parenting tips",
+     "family dynamics",
+     "child development",
+     "sibling rivalry",
+     "mental health",
+     "positive parenting",
+     "brain talk show"
+    ],
+    "pillar": "family",
+    "topic": "Comparing siblings hurts both kids"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261219182502/video.mp4",
+   "duration": 42.6,
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219182502.mp4"
   }
  },
  "used_topics": [
@@ -1251,7 +1351,8 @@
   "love-soft-start-up-how-the-first-3-minutes-de",
   "myth-myth-sugar-makes-kids-hyper",
   "love-take-a-20-minute-break-when-a-fight-gets",
-  "focus-multitasking-is-a-myth-task-switching-co"
+  "focus-multitasking-is-a-myth-task-switching-co",
+  "family-comparing-siblings-hurts-both-kids"
  ],
  "posted": [
   {
@@ -1352,11 +1453,20 @@
    "at": "2026-12-19T18:14:34.225022+00:00",
    "youtube": "fGySoJOPHKY",
    "facebook": "1744297330360648"
+  },
+  {
+   "id": "20261219181434",
+   "topic": "Multitasking is a myth: task switching costs time",
+   "pillar": "focus",
+   "title": "Why Multitasking Is a Myth and How to Truly Focus",
+   "at": "2026-12-19T18:25:01.554465+00:00",
+   "youtube": "7Cux9zBWgQk",
+   "facebook": "4587451624733629"
   }
  ],
  "paused": false,
- "turn": 12,
- "last_pillar": "focus",
+ "turn": 13,
+ "last_pillar": "family",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1365,6 +1475,6 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T18:14:34.225006+00:00",
+ "last_post_at": "2026-12-19T18:25:01.554447+00:00",
  "fb_resched_done": true
 }
