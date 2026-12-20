@@ -63,16 +63,24 @@ def prop_of(ep):
         if s.get('layout') == 'prop' and s.get('prop') in PROPS: return s['prop']
     return (ep.get('do') or {}).get('prop') if (ep.get('do') or {}).get('prop') in PROPS else None
 
-def style_of(ep):
-    h = ep.get('hook') or {}
-    if ep.get('pillar') == 'myth' or U(h.get('stamp')) in ('DEBUNKED', 'MYTH', 'BUSTED', 'FALSE'): return 'myth'
-    if U(h.get('top')).startswith('STOP SAYING'): return 'quote'
-    cands = []
-    if stat_of(ep): cands.append('stat')
-    if (ep.get('not') or {}).get('prop') and (ep.get('do') or {}).get('prop'): cands.append('split')
-    if prop_of(ep): cands.append('prop')
-    if not cands: return 'quote'
-    return cands[int(hashlib.md5(ep.get('title', '').encode()).hexdigest(), 16) % len(cands)]
+def fits(ep):
+    """the looks this episode has material for"""
+    h = ep.get('hook') or {}; out = []
+    if ep.get('pillar') == 'myth' or U(h.get('stamp')) in ('DEBUNKED', 'MYTH', 'BUSTED', 'FALSE'): out.append('myth')
+    if h.get('bubble') and re.search(r"STOP SAYING|DON'?T SAY|NEVER SAY", U(h.get('top'))): out.append('quote')   # crossed-out words only for 'stop saying'
+    if stat_of(ep): out.append('stat')
+    if (ep.get('not') or {}).get('prop') and (ep.get('do') or {}).get('prop'): out.append('split')
+    out.append('prop')
+    return out
+
+def style_of(ep, recent=()):
+    """the look for this cover: the one the topic asks for (myth, stop saying) when it was not used lately, otherwise one the
+    episode has material for, never the same as the last cover and, when possible, not one of the last two"""
+    h = ep.get('hook') or {}; ok = fits(ep); recent = [r for r in recent if r][-2:]
+    want = 'myth' if 'myth' in ok else ('quote' if U(h.get('top')).startswith('STOP SAYING') else None)
+    if want and want not in recent: return want
+    free = [x for x in ok if x not in recent and x != 'myth'] or [x for x in ok if x != (recent[-1] if recent else None) and x != 'myth'] or ok
+    return free[int(hashlib.md5(ep.get('title', '').encode()).hexdigest(), 16) % len(free)]
 
 # ------------------------------------------------------------------ the five looks (all on the video's own colours)
 def s_stat(c, ep, a, b, g1):
@@ -82,8 +90,8 @@ def s_stat(c, ep, a, b, g1):
     glow(c, W / 2, 720, 440, (1, 1, 1), 0.9)
     big(c, st['big'], W / 2, 720, 430, RED, maxw=980, sw=30)
     tag(c, st.get('label') or st.get('headline'), W / 2, 1020, 58, b)
-    brain(c, W / 2 - 170, 1420, 1.05, 0.3, 'shock', 'cheer', look=(0.5, -1))
-    brain(c, W / 2 + 270, 1500, 0.7, 1.1, 'shock', 'cheer', look=(-1, -1), skin=g1)
+    brain(c, X(W / 2 - 170), 1420, 1.05, 0.3, 'shock', 'cheer', look=(0.5 * SIDE, -1))
+    brain(c, X(W / 2 + 270), 1500, 0.7, 1.1, 'shock', 'cheer', look=(-SIDE, -1), skin=g1)
     brand(c)
 
 def s_split(c, ep, a, b, g1):
@@ -109,7 +117,7 @@ def s_myth(c, ep, a, b, g1):
     two_lines(c, h.get('big') or ep['title'], W / 2, 390, 140, '#FFFFFF')
     glow(c, W / 2, 790, 330, (1, 1, 1), 0.9)
     icon(c, (ep.get('not') or {}).get('prop') or prop_of(ep) or 'bulb', W / 2, 790, 2.2)
-    stamp(c, h.get('stamp') or 'BUSTED', W / 2, 1050, 150, RED, rot=-0.18, maxw=760)
+    stamp(c, h.get('stamp') or 'BUSTED', W / 2, 1050, 150, RED, rot=-0.18 * SIDE, maxw=760)
     brain(c, W / 2, 1460, 1.1, 0.3, 'shock', 'shrug', look=(0, -1))
     brand(c)
 
@@ -118,7 +126,7 @@ def s_prop(c, ep, a, b, g1):
     video_bg(c, W / 2, 700)
     glow(c, W / 2, 700, 430, (1, 1, 1), 0.95)
     icon(c, kind, W / 2, 700, 3.0)
-    stamp(c, h.get('stamp'), W / 2 + 230, 360, 110, RED, rot=0.16, maxw=520)
+    stamp(c, h.get('stamp'), X(W / 2 + 230), 360, 110, RED, rot=0.16 * SIDE, maxw=520)
     brain(c, 270, 1230, 0.9, 0.3, 'think', 'point', look=(1, -1))
     box_head(c, h.get('top'), h.get('big'), 1610, b)
 
@@ -126,24 +134,34 @@ def s_quote(c, ep, a, b, g1):
     h = ep['hook']; q = U(h.get('bubble') or h.get('big')).rstrip('!.') + '!'
     video_bg(c, W / 2, 1300)
     tag(c, U(h.get('top')) or 'STOP SAYING', W / 2, 220, 92, RED, rot=-0.03)
-    c.save(); c.translate(W / 2, 640); c.rotate(-0.04)
+    c.save(); c.translate(W / 2, 640); c.rotate(-0.04 * SIDE)
     parts = wrap2(c, '"' + q + '"', 120, 860); sz = min(fit(c, p, 120, 860, 'Anton') for p in parts)
     hh = sz * 1.15 * len(parts) + 120
     rrect(c, -480, -hh / 2, 960, hh, 60); fill_stroke(c, '#FFFFFF', stroke=b, lw=14)
-    c.move_to(-200, hh / 2 - 6); c.line_to(-280, hh / 2 + 110); c.line_to(-100, hh / 2 - 6); fill_stroke(c, '#FFFFFF', stroke=b, lw=12)
-    c.rectangle(-210, hh / 2 - 24, 120, 30); c.set_source_rgba(1, 1, 1, 1); c.fill()
+    c.move_to(-200 * SIDE, hh / 2 - 6); c.line_to(-280 * SIDE, hh / 2 + 110); c.line_to(-100 * SIDE, hh / 2 - 6); fill_stroke(c, '#FFFFFF', stroke=b, lw=12)
+    c.rectangle(-210 if SIDE > 0 else 90, hh / 2 - 24, 120, 30); c.set_source_rgba(1, 1, 1, 1); c.fill()
     for j, p in enumerate(parts): text(c, p, 0, (j - (len(parts) - 1) / 2) * sz * 1.15, sz, BLUE, font='Anton')
     c.set_line_cap(cairo.LINE_CAP_ROUND); c.move_to(-430, hh / 2 - 40); c.line_to(430, -hh / 2 + 40); c.set_source_rgba(*hexc(RED)); c.set_line_width(26); c.stroke()
     c.restore()
-    stamp(c, h.get('stamp'), W / 2 + 230, 1000, 100, RED, rot=-0.16, maxw=520)
-    brain(c, W / 2 - 150, 1380, 1.2, 0.3, 'sad', 'shrug', look=(0.5, -1))
-    brain(c, W / 2 + 270, 1470, 0.78, 1.2, 'shock', 'cheer', look=(-1, -1), skin=g1)
+    stamp(c, h.get('stamp'), X(W / 2 + 230), 1000, 100, RED, rot=-0.16 * SIDE, maxw=520)
+    brain(c, X(W / 2 - 150), 1380, 1.2, 0.3, 'sad', 'shrug', look=(0.5 * SIDE, -1))
+    brain(c, X(W / 2 + 270), 1470, 0.78, 1.2, 'shock', 'cheer', look=(-SIDE, -1), skin=g1)
     brand(c)
 
 LOOKS = {'stat': s_stat, 'split': s_split, 'myth': s_myth, 'prop': s_prop, 'quote': s_quote}
-def make(ep, out, look=None):
+SIDE = 1
+def X(x): return W / 2 + SIDE * (x - W / 2)       # mirrored placement for the flipped variant
+
+def make(ep, out, look=None, recent=()):
+    """draw the cover to out -> the look used. A look is drawn mirrored (characters, stamp, bubble on the other side) every
+    other time, and never twice in a row, so covers next to each other never look the same"""
+    global SIDE
     cast = ep.get('cast') or {}; g1 = cast.get('guest', 'blue') if cast.get('guest') in ('blue', 'yellow') else 'blue'
     a, b = PAL.get(ep.get('pillar'), ('#9BB8FF', '#5B5BD6'))
+    look = look or style_of(ep, recent)
+    SIDE = -1 if int(hashlib.md5((ep.get('title', '') + look).encode()).hexdigest(), 16) % 2 else 1
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
     c.set_line_join(cairo.LINE_JOIN_ROUND)
-    LOOKS[look or style_of(ep)](c, ep, a, b, g1); surf.write_to_png(out); return out
+    try: LOOKS[look](c, ep, a, b, g1)
+    finally: SIDE = 1
+    surf.write_to_png(out); return look

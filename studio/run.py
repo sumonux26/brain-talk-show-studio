@@ -170,7 +170,8 @@ def make_video(st, iid):
         if it['render_fail'] >= 2: it['stage'] = 'need_script'; it.pop('script', None)
         return
     it.update(stage='preview', video=out, duration=round(total, 1))
-    try: it['thumb'] = engine.thumbnail(ep_path, vo, os.path.join(d, 'thumb.png'))
+    recent = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('thumb_look') and v is not it][-2:]
+    try: it['thumb_look'] = engine.thumbnail(ep_path, vo, os.path.join(d, 'thumb.png'), recent); it['thumb'] = os.path.join(d, 'thumb.png')
     except Exception as e: log('thumbnail failed:', str(e)[:200])
     try: it['video_url'] = publish.public_url(out, f'v_{iid}.mp4')
     except Exception as e: log('could not store video:', str(e)[:200])

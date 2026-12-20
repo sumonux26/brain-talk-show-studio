@@ -336,7 +336,7 @@ def stills(ep_path, vo_dir, times, prefix):
 if __name__ == '__main__':
     if sys.argv[1] == 'part': _part(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6])
 
-def thumbnail(ep_path, vo_dir, out):
-    """the Short's cover: one of five looks picked from the episode (studio/thumbs.py)"""
+def thumbnail(ep_path, vo_dir, out, recent=()):
+    """the Short's cover: one of five looks picked from the episode, not the look of the last covers (studio/thumbs.py) -> the look"""
     import thumbs
-    return thumbs.make(json.load(open(ep_path)), out)
+    return thumbs.make(json.load(open(ep_path)), out, recent=recent)
