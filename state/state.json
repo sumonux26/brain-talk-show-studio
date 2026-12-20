@@ -1947,9 +1947,10 @@
   {
    "vid": "PW0djDJyoNM",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261220182447.jpg",
-   "at": "2026-12-20T18:34:31.146892+00:00",
+   "at": "2026-12-20T20:39:29.711250+00:00",
    "tries": 0,
-   "title": "How a Quick Nature Walk Calms Overthinking"
+   "title": "How a Quick Nature Walk Calms Overthinking",
+   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
   }
  ]
 }
