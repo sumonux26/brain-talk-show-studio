@@ -141,6 +141,10 @@ def do_thumbs(st):
                 err = UPL.yt_set_thumb(t['vid'], p)
         except Exception as e: err = str(e)[:300]
         if not err: log('thumbnail set', t['vid']); continue
+        if err.startswith('429'):   # YouTube: too many thumbnails lately. Not the picture's fault: wait 2 hours, try the rest later too
+            rest = st['thumb_todo'][st['thumb_todo'].index(t):]; t['err'] = err; log('thumbnail rate limit, the rest wait 2 hours:', len(rest))
+            for x in rest: x['at'] = (now() + dt.timedelta(minutes=105)).isoformat()
+            left += rest; break
         t['tries'] += 1; t['err'] = err; t['at'] = now().isoformat(); log('thumbnail failed', t['vid'], err)
         if t['tries'] >= 12: say(st, f"⚠️ YouTube thumbnail not set: {t.get('title', '')}\n{err[:300]}"); continue
         left.append(t)
