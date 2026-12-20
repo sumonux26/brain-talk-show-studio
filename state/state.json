@@ -102,7 +102,8 @@
    "posted": {
     "youtube": "JdGCpjxq5VQ",
     "facebook": "4556894794558341"
-   }
+   },
+   "thumb_look": "split"
   },
   "20261217094414": {
    "stage": "done",
@@ -203,7 +204,8 @@
    "posted": {
     "youtube": "bW1VK7Osz1Y",
     "facebook": "2608294686357000"
-   }
+   },
+   "thumb_look": "prop"
   },
   "20261217100415": {
    "stage": "done",
@@ -314,7 +316,8 @@
     "youtube": "rJXDk0-X6aE",
     "facebook": "1168497285588185"
    },
-   "post_tries": 2
+   "post_tries": 2,
+   "thumb_look": "quote"
   },
   "20261217154320": {
    "stage": "done",
@@ -424,7 +427,8 @@
    "posted": {
     "youtube": "UQ0kcXEa5zU",
     "facebook": "1585454966964535"
-   }
+   },
+   "thumb_look": "split"
   },
   "20261217191419": {
    "stage": "done",
@@ -526,7 +530,8 @@
    "posted": {
     "youtube": "SExdCNs4Olc",
     "facebook": "3150434745302901"
-   }
+   },
+   "thumb_look": "stat"
   },
   "20261217230542": {
    "stage": "done",
@@ -627,7 +632,8 @@
    "posted": {
     "youtube": "qdTymghMY-U",
     "facebook": "2969048186796367"
-   }
+   },
+   "thumb_look": "prop"
   },
   "20261218145435": {
    "stage": "done",
@@ -729,7 +735,8 @@
    "posted": {
     "youtube": "6J0_2dY1ujM",
     "facebook": "1642753480512580"
-   }
+   },
+   "thumb_look": "split"
   },
   "20261218192618": {
    "stage": "done",
@@ -831,7 +838,8 @@
    "posted": {
     "youtube": "ZEFzUjLLu4I",
     "facebook": "1984376982946016"
-   }
+   },
+   "thumb_look": "prop"
   },
   "20261218230436": {
    "stage": "done",
@@ -932,7 +940,8 @@
    "posted": {
     "youtube": "5R-lyMKMriU",
     "facebook": "1784428750020371"
-   }
+   },
+   "thumb_look": "stat"
   },
   "20261219113434": {
    "stage": "done",
@@ -1032,7 +1041,8 @@
    "posted": {
     "youtube": "jen8slu6ZFo",
     "facebook": "2412248129599183"
-   }
+   },
+   "thumb_look": "myth"
   },
   "20261219180456": {
    "stage": "done",
@@ -1140,7 +1150,8 @@
    "posted": {
     "youtube": "fGySoJOPHKY",
     "facebook": "1744297330360648"
-   }
+   },
+   "thumb_look": "split"
   },
   "20261219181434": {
    "stage": "done",
@@ -1240,7 +1251,8 @@
    "posted": {
     "youtube": "7Cux9zBWgQk",
     "facebook": "4587451624733629"
-   }
+   },
+   "thumb_look": "stat"
   },
   "20261219182502": {
    "stage": "done",
@@ -1340,7 +1352,8 @@
    "posted": {
     "youtube": "VYRXqV6BUYU",
     "facebook": "1137190149351278"
-   }
+   },
+   "thumb_look": "quote"
   },
   "20261220180440": {
    "stage": "done",
