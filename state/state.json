@@ -1343,7 +1343,7 @@
    }
   },
   "20261220180440": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Why yawning is contagious",
    "pillar": "weird",
    "created": "2026-12-20T18:04:40.571228+00:00",
@@ -1438,7 +1438,109 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220180440/video.mp4",
    "duration": 40.4,
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220180440/thumb.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220180440.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220180440.mp4",
+   "posted": {
+    "youtube": "gXeuviqIrjU",
+    "facebook": "1605623958039237"
+   }
+  },
+  "20261220181432": {
+   "stage": "approved",
+   "topic": "How you react to your partner's GOOD news matters more than bad news (active-constructive responding)",
+   "pillar": "love",
+   "created": "2026-12-20T18:14:32.561087+00:00",
+   "script": {
+    "title": "How You React to Good News Predicts Your Relationship's Future",
+    "cast": {
+     "guest": "yellow"
+    },
+    "hook": {
+     "say": "How you handle good news can make or break love. Here is what to do instead.",
+     "top": "GOOD NEWS TEST",
+     "big": "HOW TO REACT",
+     "bubble": "I got promoted!",
+     "stamp": "CRITICAL"
+    },
+    "story": [
+     {
+      "say": "We think being there during bad days matters most. But researchers found a surprising twist.",
+      "layout": "versus",
+      "headline": "BAD DAYS VS GOOD DAYS",
+      "left": "Support in trouble",
+      "right": "Sharing triumphs",
+      "left_label": "Expected",
+      "right_label": "Key to love"
+     },
+     {
+      "say": "In studies, celebrating your partner's wins predicted stronger bonds than just helping with sad news.",
+      "layout": "prop",
+      "headline": "CELEBRATE WINS",
+      "prop": "trophy",
+      "prop_label": "Their win",
+      "source": "Gable et al., 2006",
+      "mood": "proud"
+     }
+    ],
+    "not": {
+     "say": "Not this. A polite nod or looking down at your phone when they share exciting news.",
+     "quote": "That is nice, honey.",
+     "prop": "phone",
+     "prop_label": "Distracted",
+     "result": "Kills the excitement"
+    },
+    "do": {
+     "say": "Do this. Stop what you are doing, smile, and ask them to share every fun detail.",
+     "quote": "Tell me everything!",
+     "prop": "heart",
+     "prop_label": "Full focus",
+     "result": "Builds deep trust"
+    },
+    "why": {
+     "say": "Why? Sharing joy doubles the happiness, while mild reactions can make your partner feel unseen.",
+     "rows": [
+      {
+       "key": "Active joy",
+       "value": "Deepens emotional bond",
+       "good": true
+      },
+      {
+       "key": "Mild reaction",
+       "value": "Leaves them feeling flat",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not brush off good news. Stop and celebrate their win together.",
+     "dont": "That is nice.",
+     "do": "Tell me everything!",
+     "quoted": true
+    },
+    "question": {
+     "say": "So, how did you react to their last piece of good news?",
+     "small": "When they last had good news,",
+     "big": "how did you react?"
+    },
+    "description": "How you react to your partner's good news may predict relationship happiness more than how you handle bad news. When they share a win, actively celebrate and ask questions to build a deeper connection. Study: Gable, S. L., Gonzaga, G. C., & Strachman, A., 2006, Journal of Personality and Social Psychology.",
+    "tags": [
+     "relationships",
+     "couples psychology",
+     "communication tips",
+     "love advice",
+     "healthy relationship",
+     "marriage advice",
+     "psychology facts",
+     "active constructive",
+     "dating advice"
+    ],
+    "pillar": "love",
+    "topic": "How you react to your partner's GOOD news matters more than bad news (active-constructive responding)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220181432/video.mp4",
+   "duration": 42.0,
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220181432/thumb.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220181432.mp4"
   }
  },
  "used_topics": [
@@ -1455,7 +1557,8 @@
   "love-take-a-20-minute-break-when-a-fight-gets",
   "focus-multitasking-is-a-myth-task-switching-co",
   "family-comparing-siblings-hurts-both-kids",
-  "weird-why-yawning-is-contagious"
+  "weird-why-yawning-is-contagious",
+  "love-how-you-react-to-your-partner-s-good-new"
  ],
  "posted": [
   {
@@ -1574,11 +1677,20 @@
    "at": "2026-12-19T18:34:30.045336+00:00",
    "youtube": "VYRXqV6BUYU",
    "facebook": "1137190149351278"
+  },
+  {
+   "id": "20261220180440",
+   "topic": "Why yawning is contagious",
+   "pillar": "weird",
+   "title": "Why Yawning Is Contagious (And What It Means)",
+   "at": "2026-12-20T18:14:31.908820+00:00",
+   "youtube": "gXeuviqIrjU",
+   "facebook": "1605623958039237"
   }
  ],
  "paused": false,
- "turn": 14,
- "last_pillar": "weird",
+ "turn": 15,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1587,7 +1699,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-19T18:34:30.045318+00:00",
+ "last_post_at": "2026-12-20T18:14:31.908801+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
