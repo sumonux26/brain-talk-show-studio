@@ -337,35 +337,6 @@ if __name__ == '__main__':
     if sys.argv[1] == 'part': _part(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6])
 
 def thumbnail(ep_path, vo_dir, out):
-    """the Short's cover, drawn for the shelf: a big headline banner, the two brains big and close, the speech bubble and a red stamp"""
-    ep = json.load(open(ep_path)); h = ep.get('hook') or {}
-    cast = ep.get('cast') or {}; g1 = cast.get('guest', 'blue') if cast.get('guest') in ('blue', 'yellow') else 'blue'
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
-    g = cairo.RadialGradient(W / 2, H * 0.55, 80, W / 2, H * 0.55, H * 0.8)
-    g.add_color_stop_rgba(0, *hexc('#FFF4DE')); g.add_color_stop_rgba(1, *hexc('#FFAE7A')); c.set_source(g); c.paint()
-    c.save(); c.translate(W / 2, 1080)
-    for q in range(20):
-        a0 = q / 20 * 2 * math.pi; c.move_to(0, 0); c.arc(0, 0, 2200, a0, a0 + math.pi / 20); c.close_path(); c.set_source_rgba(1, 1, 1, 0.28); c.fill()
-    c.restore()
-    c.set_source_rgba(1, 1, 1, 0.35)
-    for yy in range(0, H + 90, 90):
-        for xx in range(0, W + 90, 90): c.arc(xx + (45 if (yy // 90) % 2 else 0), yy, 5, 0, 2 * math.pi); c.fill()
-    # headline banner
-    l1, l2 = U(h.get('top')), U(h.get('big'))
-    c.save(); c.translate(W / 2, 330); c.rotate(-0.03)
-    s2 = fit(c, l2, 150, 940, 'Anton'); s1 = fit(c, l1, 110, 940, 'Anton')
-    c.select_font_face('Anton'); c.set_font_size(s2); tw = max(c.text_extents(l2)[4], 300); c.set_font_size(s1); tw = max(tw, c.text_extents(l1)[4])
-    rrect(c, -tw / 2 - 45, -s1 - 70, tw + 90, s1 + s2 + 150, 34); fill_stroke(c, GOLD, lw=12)
-    text(c, l1, 0, -s2 * 0.42, s1, INK, font='Anton'); text(c, l2, 0, s1 * 0.62, s2, RED, font='Anton', stroke=INK, sw=16); c.restore()
-    # the two brains, big
-    brain(c, W / 2 + 255, 1340, 0.95, 1.4, 'shock', 'cheer', look=(-1, -0.5), skin=g1)
-    brain(c, W / 2 - 170, 1250, 1.42, 0.2, 'happy', 'point', look=(1, 0.4), talk=0.7)
-    ss = Show.__new__(Show)
-    Show.bubble(ss, c, h.get('bubble'), W / 2 - 40, 790, 70, BLUE, 1.0, tail=-1, maxw=860)
-    if h.get('stamp'):
-        st = U(h['stamp']); sz = fit(c, st, 90, 560, 'Anton'); c.select_font_face('Anton'); c.set_font_size(sz)
-        sw_ = c.text_extents(st)[4] + 60; k = min(1.3, 520 / sw_); x0 = min(W / 2 + 250, W - 40 - sw_ * k / 2)   # never past the right edge
-        c.save(); c.translate(x0, 1010); c.scale(k, k); Show.stamp(ss, c, h['stamp'], 0, 0, 1.0, RED); c.restore()
-    pill(c, 'BRAIN TALK SHOW', W / 2, 1780, 44, PURPLE)
-    surf.write_to_png(out)
-    return out
+    """the Short's cover: one of five looks picked from the episode (studio/thumbs.py)"""
+    import thumbs
+    return thumbs.make(json.load(open(ep_path)), out)

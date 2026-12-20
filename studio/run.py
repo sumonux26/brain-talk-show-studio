@@ -142,7 +142,7 @@ def do_thumbs(st):
         except Exception as e: err = str(e)[:300]
         if not err: log('thumbnail set', t['vid']); continue
         t['tries'] += 1; t['err'] = err; t['at'] = now().isoformat(); log('thumbnail failed', t['vid'], err)
-        if t['tries'] >= 5: say(st, f"⚠️ YouTube thumbnail not set: {t.get('title', '')}\n{err[:300]}"); continue
+        if t['tries'] >= 12: say(st, f"⚠️ YouTube thumbnail not set: {t.get('title', '')}\n{err[:300]}"); continue
         left.append(t)
     st['thumb_todo'] = left
 
