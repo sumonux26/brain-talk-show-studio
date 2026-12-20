@@ -39,6 +39,21 @@ def stamp(c, s, x, y, size, col=RED, rot=-0.2, maxw=700):
 def icon(c, kind, x, y, s):
     c.save(); c.translate(x, y); c.scale(s, s); prop_icon(c, kind if kind in PROPS else 'bulb', 0.4); c.restore()
 def brand(c, y=1830): pill(c, 'BRAIN TALK SHOW', W / 2, y, 40, PURPLE)
+def video_bg(c, rx=W / 2, ry=H * 0.45):
+    """the same warm cream/peach as the videos, with soft rays and the dot pattern"""
+    g = cairo.RadialGradient(W / 2, H * 0.42, 100, W / 2, H * 0.5, H * 0.75)
+    g.add_color_stop_rgba(0, *hexc('#FFF1D6')); g.add_color_stop_rgba(1, *hexc('#FFD2B0')); c.set_source(g); c.paint()
+    rays(c, rx, ry, 0.3)
+    c.set_source_rgba(1, 1, 1, 0.35)
+    for yy in range(0, H + 90, 90):
+        for xx in range(0, W + 90, 90): c.arc(xx + (45 if (yy // 90) % 2 else 0), yy, 5, 0, 2 * math.pi); c.fill()
+def box_head(c, l1, l2, y, acc, w=W - 100):
+    """white box with a coloured frame: small line on top, big line in the pillar colour"""
+    l1, l2 = U(l1), U(l2); s2 = fit(c, l2, 130, w - 80, 'Anton'); s1 = fit(c, l1, 84, w - 80, 'Anton') if l1 else 0
+    hh = s2 * 1.2 + (s1 * 1.1 if l1 else 0) + 70
+    rrect(c, W / 2 - w / 2, y - hh / 2, w, hh, 36); fill_stroke(c, '#FFFFFF', stroke=acc, lw=14)
+    if l1: text(c, l1, W / 2, y - hh / 2 + 35 + s1 * 0.55, s1, INK, font='Anton')
+    text(c, l2, W / 2, y + hh / 2 - 35 - s2 * 0.6, s2, acc, font='Anton', stroke=INK, sw=s2 * 0.1)
 
 def stat_of(ep):
     for s in ep.get('story', []):
@@ -59,69 +74,64 @@ def style_of(ep):
     if not cands: return 'quote'
     return cands[int(hashlib.md5(ep.get('title', '').encode()).hexdigest(), 16) % len(cands)]
 
-# ------------------------------------------------------------------ the five looks
+# ------------------------------------------------------------------ the five looks (all on the video's own colours)
 def s_stat(c, ep, a, b, g1):
     st = stat_of(ep); h = ep['hook']
-    grad(c, b, '#160B2E'); rays(c, W / 2, 760, 0.07)
-    two_lines(c, h.get('big') or ep['title'], W / 2, 250, 120, '#FFFFFF')
-    glow(c, W / 2, 740, 460, (1, 0.85, 0.2), 0.45)
-    big(c, st['big'], W / 2, 740, 430, GOLD, maxw=980, sw=30)
-    tag(c, st.get('label') or st.get('headline'), W / 2, 1040, 58, RED)
+    video_bg(c, W / 2, 720)
+    two_lines(c, h.get('big') or ep['title'], W / 2, 240, 120, '#FFFFFF')
+    glow(c, W / 2, 720, 440, (1, 1, 1), 0.9)
+    big(c, st['big'], W / 2, 720, 430, RED, maxw=980, sw=30)
+    tag(c, st.get('label') or st.get('headline'), W / 2, 1020, 58, b)
     brain(c, W / 2 - 170, 1420, 1.05, 0.3, 'shock', 'cheer', look=(0.5, -1))
     brain(c, W / 2 + 270, 1500, 0.7, 1.1, 'shock', 'cheer', look=(-1, -1), skin=g1)
     brand(c)
 
 def s_split(c, ep, a, b, g1):
     h = ep['hook']; n, d = ep['not'], ep['do']
-    c.save(); c.move_to(0, 0); c.line_to(W / 2 + 60, 0); c.line_to(W / 2 - 60, H); c.line_to(0, H); c.close_path(); c.clip()
-    grad(c, '#FF7A8A', '#B5122E'); c.restore()
-    c.save(); c.move_to(W / 2 + 60, 0); c.line_to(W, 0); c.line_to(W, H); c.line_to(W / 2 - 60, H); c.close_path(); c.clip()
-    grad(c, '#6EE89A', '#148A45'); c.restore()
-    c.move_to(W / 2 + 60, 0); c.line_to(W / 2 - 60, H); c.set_source_rgba(1, 1, 1, 1); c.set_line_width(14); c.stroke()
-    rrect(c, 50, 110, W - 100, 280, 36); fill_stroke(c, '#FFFFFF', lw=10)
-    text(c, U(h.get('top')), W / 2, 185, fit(c, U(h.get('top')), 80, 900, 'Anton'), INK, font='Anton')
-    big(c, h.get('big'), W / 2, 300, 120, RED, maxw=920)
-    for x, side, ok in ((W * 0.26, n, False), (W * 0.74, d, True)):
-        prop_card(c, x, 760, 1.0, side.get('prop', 'bulb'), U(side.get('prop_label')), GREEN if ok else RED, 0.4)
-        badge(c, x + 120, 590, 1.1, ok)
-        tag(c, 'DO THIS' if ok else 'NOT THIS', x, 1030, 54, GREEN if ok else RED)
-    c.arc(W / 2, 800, 80, 0, 2 * math.pi); fill_stroke(c, GOLD, lw=10); text(c, 'VS', W / 2, 802, 80, INK, font='Anton')
-    brain(c, W * 0.26, 1440, 0.82, 0.3, 'sad', 'hold', look=(1, -0.5), skin=g1)
-    brain(c, W * 0.74, 1440, 0.82, 0.9, 'proud', 'cheer', look=(-1, -0.5))
+    video_bg(c, W / 2, 800)
+    box_head(c, h.get('top'), h.get('big'), 250, b)
+    for x, side, ok in ((W * 0.25, n, False), (W * 0.75, d, True)):
+        col = GREEN if ok else RED
+        rrect(c, x - 205, 520, 410, 560, 40); fill_stroke(c, '#FFFFFF', stroke=col, lw=16)
+        c.save(); c.translate(x, 740); c.scale(1.25, 1.25); prop_icon(c, side.get('prop', 'bulb') if side.get('prop') in PROPS else 'bulb', 0.4); c.restore()
+        lab = U(side.get('prop_label')); text(c, lab, x, 975, fit(c, lab, 62, 360, 'Anton'), col, font='Anton', stroke=INK, sw=7)
+        badge(c, x + 170, 540, 1.15, ok)
+        tag(c, 'DO THIS' if ok else 'NOT THIS', x, 1150, 54, col)
+    c.arc(W / 2, 790, 78, 0, 2 * math.pi); fill_stroke(c, GOLD, lw=10); text(c, 'VS', W / 2, 792, 78, INK, font='Anton')
+    brain(c, W * 0.25, 1500, 0.8, 0.3, 'sad', 'hold', look=(1, -0.5), skin=g1)
+    brain(c, W * 0.75, 1500, 0.8, 0.9, 'proud', 'cheer', look=(-1, -0.5))
     brand(c)
 
 def s_myth(c, ep, a, b, g1):
-    h = ep['hook']; a, b = PAL['myth']
-    grad(c, a, b); rays(c, W / 2, 900, 0.08)
-    tag(c, 'MYTH OR FACT?', W / 2, 200, 70, GOLD, INK, rot=-0.03)
-    two_lines(c, h.get('big') or ep['title'], W / 2, 400, 140, '#FFFFFF')
-    glow(c, W / 2, 790, 330, (1, 1, 1), 0.55)
+    h = ep['hook']; acc = PAL['myth'][1]
+    video_bg(c, W / 2, 790)
+    tag(c, 'MYTH OR FACT?', W / 2, 190, 74, acc, rot=-0.03)
+    two_lines(c, h.get('big') or ep['title'], W / 2, 390, 140, '#FFFFFF')
+    glow(c, W / 2, 790, 330, (1, 1, 1), 0.9)
     icon(c, (ep.get('not') or {}).get('prop') or prop_of(ep) or 'bulb', W / 2, 790, 2.2)
     stamp(c, h.get('stamp') or 'BUSTED', W / 2, 1050, 150, RED, rot=-0.18, maxw=760)
-    brain(c, W / 2, 1450, 1.1, 0.3, 'shock', 'shrug', look=(0, -1))
+    brain(c, W / 2, 1460, 1.1, 0.3, 'shock', 'shrug', look=(0, -1))
     brand(c)
 
 def s_prop(c, ep, a, b, g1):
     h = ep['hook']; kind = prop_of(ep) or 'bulb'
-    grad(c, a, b); rays(c, W / 2, 700, 0.2)
-    glow(c, W / 2, 700, 420, (1, 1, 1), 0.85)
+    video_bg(c, W / 2, 700)
+    glow(c, W / 2, 700, 430, (1, 1, 1), 0.95)
     icon(c, kind, W / 2, 700, 3.0)
-    stamp(c, h.get('stamp'), W / 2 + 230, 380, 110, RED, rot=0.16, maxw=520)
-    brain(c, 270, 1230, 0.9, 0.3, 'shock' if 'shock' in str(ep) else 'think', 'point', look=(1, -1))
-    rrect(c, 40, 1440, W - 80, 330, 40); fill_stroke(c, '#FFFFFF', lw=10)
-    text(c, U(h.get('top')), W / 2, 1530, fit(c, U(h.get('top')), 84, 940, 'Anton'), INK, font='Anton')
-    big(c, h.get('big'), W / 2, 1660, 140, b, maxw=960)
+    stamp(c, h.get('stamp'), W / 2 + 230, 360, 110, RED, rot=0.16, maxw=520)
+    brain(c, 270, 1230, 0.9, 0.3, 'think', 'point', look=(1, -1))
+    box_head(c, h.get('top'), h.get('big'), 1610, b)
 
 def s_quote(c, ep, a, b, g1):
     h = ep['hook']; q = U(h.get('bubble') or h.get('big')).rstrip('!.') + '!'
-    grad(c, a, b); rays(c, W / 2, 1300, 0.16)
+    video_bg(c, W / 2, 1300)
     tag(c, U(h.get('top')) or 'STOP SAYING', W / 2, 220, 92, RED, rot=-0.03)
     c.save(); c.translate(W / 2, 640); c.rotate(-0.04)
     parts = wrap2(c, '"' + q + '"', 120, 860); sz = min(fit(c, p, 120, 860, 'Anton') for p in parts)
     hh = sz * 1.15 * len(parts) + 120
-    rrect(c, -480, -hh / 2, 960, hh, 60); fill_stroke(c, '#FFFFFF', lw=12)
-    c.move_to(-200, hh / 2 - 6); c.line_to(-280, hh / 2 + 110); c.line_to(-100, hh / 2 - 6); fill_stroke(c, '#FFFFFF', lw=10)
-    c.rectangle(-210, hh / 2 - 22, 120, 26); c.set_source_rgba(1, 1, 1, 1); c.fill()
+    rrect(c, -480, -hh / 2, 960, hh, 60); fill_stroke(c, '#FFFFFF', stroke=b, lw=14)
+    c.move_to(-200, hh / 2 - 6); c.line_to(-280, hh / 2 + 110); c.line_to(-100, hh / 2 - 6); fill_stroke(c, '#FFFFFF', stroke=b, lw=12)
+    c.rectangle(-210, hh / 2 - 24, 120, 30); c.set_source_rgba(1, 1, 1, 1); c.fill()
     for j, p in enumerate(parts): text(c, p, 0, (j - (len(parts) - 1) / 2) * sz * 1.15, sz, BLUE, font='Anton')
     c.set_line_cap(cairo.LINE_CAP_ROUND); c.move_to(-430, hh / 2 - 40); c.line_to(430, -hh / 2 + 40); c.set_source_rgba(*hexc(RED)); c.set_line_width(26); c.stroke()
     c.restore()
