@@ -363,7 +363,9 @@ def thumbnail(ep_path, vo_dir, out):
     ss = Show.__new__(Show)
     Show.bubble(ss, c, h.get('bubble'), W / 2 - 40, 790, 70, BLUE, 1.0, tail=-1, maxw=860)
     if h.get('stamp'):
-        c.save(); c.translate(W / 2 + 250, 1010); c.scale(1.3, 1.3); Show.stamp(ss, c, h['stamp'], 0, 0, 1.0, RED); c.restore()
+        st = U(h['stamp']); sz = fit(c, st, 90, 560, 'Anton'); c.select_font_face('Anton'); c.set_font_size(sz)
+        sw_ = c.text_extents(st)[4] + 60; k = min(1.3, 520 / sw_); x0 = min(W / 2 + 250, W - 40 - sw_ * k / 2)   # never past the right edge
+        c.save(); c.translate(x0, 1010); c.scale(k, k); Show.stamp(ss, c, h['stamp'], 0, 0, 1.0, RED); c.restore()
     pill(c, 'BRAIN TALK SHOW', W / 2, 1780, 44, PURPLE)
     surf.write_to_png(out)
     return out
