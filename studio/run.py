@@ -150,6 +150,17 @@ def do_thumbs(st):
         left.append(t)
     st['thumb_todo'] = left
 
+def cover_file(it):
+    """the cover drawn when the video was made; this runner's disk is new each run, so draw it again (same look) if it is gone"""
+    th = it.get('thumb')
+    if th and not os.path.exists(th):
+        try:
+            import thumbs
+            os.makedirs(os.path.dirname(th), exist_ok=True); ep = dict(it['script']); ep.setdefault('pillar', it.get('pillar'))
+            thumbs.make(ep, th, look=it.get('thumb_look'))
+        except Exception as e: log('cover redraw failed:', str(e)[:200])
+    return th
+
 def make_video(st, iid):
     it = st['items'][iid]; ep = it['script']
     d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
@@ -195,7 +206,7 @@ def publish_item(st, iid):
     title = ep['title'][:88] + ' #shorts'
     desc = ep.get('description', '') + ('\n\nSources:\n' + '\n'.join(ep['sources'][:3]) if ep.get('sources') else '') + '\n\n#psychology #brain #relationships'
     if publish.yt_enabled() and 'youtube' not in res:
-        try: res['youtube'] = publish.yt_upload(path, title, desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], it.get('thumb'), ep.get('title', ''))
+        try: res['youtube'] = publish.yt_upload(path, title, desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], cover_file(it), ep.get('title', ''))
         except Exception as e: log('youtube failed:', str(e)[:300])
     if publish.fb_enabled() and 'facebook' not in res:
         try: res['facebook'] = publish.fb_reel(path, ep['title'] + '\n\n' + desc, draft=DRAFT); log('facebook', res['facebook'])
