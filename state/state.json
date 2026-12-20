@@ -1560,7 +1560,7 @@
    }
   },
   "20261220182447": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "A walk in nature reduces rumination (Bratman, 2015)",
    "pillar": "stress",
    "created": "2026-12-20T18:24:47.965410+00:00",
@@ -1655,7 +1655,11 @@
    "duration": 43.1,
    "thumb_look": "split",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220182447/thumb.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220182447.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220182447.mp4",
+   "posted": {
+    "youtube": "PW0djDJyoNM",
+    "facebook": "1361480429436879"
+   }
   }
  },
  "used_topics": [
@@ -1811,6 +1815,15 @@
    "at": "2026-12-20T18:24:47.326343+00:00",
    "youtube": "X2C1b7aIWeE",
    "facebook": "3004602993239516"
+  },
+  {
+   "id": "20261220182447",
+   "topic": "A walk in nature reduces rumination (Bratman, 2015)",
+   "pillar": "stress",
+   "title": "How a Quick Nature Walk Calms Overthinking",
+   "at": "2026-12-20T18:34:41.890712+00:00",
+   "youtube": "PW0djDJyoNM",
+   "facebook": "1361480429436879"
   }
  ],
  "paused": false,
@@ -1824,7 +1837,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-20T18:24:47.326323+00:00",
+ "last_post_at": "2026-12-20T18:34:41.890697+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -1930,6 +1943,13 @@
    "tries": 1,
    "title": "Why Comparing Kids Backfires (And What to Do Instead)",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
+  },
+  {
+   "vid": "PW0djDJyoNM",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261220182447.jpg",
+   "at": "2026-12-20T18:34:31.146892+00:00",
+   "tries": 0,
+   "title": "How a Quick Nature Walk Calms Overthinking"
   }
  ]
 }
