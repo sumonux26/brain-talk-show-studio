@@ -1458,7 +1458,7 @@
    }
   },
   "20261220181432": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "How you react to your partner's GOOD news matters more than bad news (active-constructive responding)",
    "pillar": "love",
    "created": "2026-12-20T18:14:32.561087+00:00",
@@ -1553,7 +1553,109 @@
    "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220181432/video.mp4",
    "duration": 42.0,
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220181432/thumb.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220181432.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220181432.mp4",
+   "posted": {
+    "youtube": "X2C1b7aIWeE",
+    "facebook": "3004602993239516"
+   }
+  },
+  "20261220182447": {
+   "stage": "approved",
+   "topic": "A walk in nature reduces rumination (Bratman, 2015)",
+   "pillar": "stress",
+   "created": "2026-12-20T18:24:47.965410+00:00",
+   "script": {
+    "title": "How a Quick Nature Walk Calms Overthinking",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "A simple walk in nature can stop overthinking. Here is what to do.",
+     "top": "OVERTHINKING?",
+     "big": "TAKE A GREEN WALK",
+     "bubble": "Why did I say that?!",
+     "stamp": "PROVEN"
+    },
+    "story": [
+     {
+      "say": "Stanford researchers compared ninety minutes of walking near busy traffic versus walking in quiet nature.",
+      "layout": "versus",
+      "headline": "WHERE YOU WALK",
+      "left": "City traffic",
+      "right": "Quiet nature",
+      "left_label": "Loud streets",
+      "right_label": "Green park"
+     },
+     {
+      "say": "Nature walkers showed less rumination and calmed the brain area linked to mental distress.",
+      "layout": "prop",
+      "headline": "LESS RUMINATION",
+      "prop": "bulb",
+      "prop_label": "Calm mind",
+      "source": "Bratman et al., 2015",
+      "mood": "happy"
+     }
+    ],
+    "not": {
+     "say": "Not this. Sitting alone in your room scrolling, replaying awkward moments over and over.",
+     "quote": "Why am I like that?",
+     "prop": "phone",
+     "prop_label": "Doomscroll",
+     "result": "Spiral of worry"
+    },
+    "do": {
+     "say": "Do this. Head outside for a short stroll wherever trees and greenery grow near you.",
+     "quote": "Just 20 minutes",
+     "prop": "heart",
+     "prop_label": "Peace",
+     "result": "Breaks the loop"
+    },
+    "why": {
+     "say": "Why? Natural settings softly capture attention, giving overworked brain networks a chance to recharge.",
+     "rows": [
+      {
+       "key": "Green walk",
+       "value": "Quiets worry circuits",
+       "good": true
+      },
+      {
+       "key": "Indoor loop",
+       "value": "Feeds rumination",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Skip the dark bedroom spiral. Take your worries on a green walk.",
+     "dont": "Sit inside spiraling",
+     "do": "Walk in green nature",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, where is your favorite green place to take a walk?",
+     "small": "Where is your favorite",
+     "big": "green spot to walk?"
+    },
+    "description": "Feeling stuck in repetitive negative thoughts? Studies show walking in nature calms brain areas linked to rumination. Study: Bratman et al., 2015, PNAS.",
+    "tags": [
+     "stress",
+     "mental health",
+     "nature walk",
+     "overthinking",
+     "psychology",
+     "rumination",
+     "brain science",
+     "wellness"
+    ],
+    "pillar": "stress",
+    "topic": "A walk in nature reduces rumination (Bratman, 2015)"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220182447/video.mp4",
+   "duration": 43.1,
+   "thumb_look": "split",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220182447/thumb.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220182447.mp4"
   }
  },
  "used_topics": [
@@ -1571,7 +1673,8 @@
   "focus-multitasking-is-a-myth-task-switching-co",
   "family-comparing-siblings-hurts-both-kids",
   "weird-why-yawning-is-contagious",
-  "love-how-you-react-to-your-partner-s-good-new"
+  "love-how-you-react-to-your-partner-s-good-new",
+  "stress-a-walk-in-nature-reduces-rumination-brat"
  ],
  "posted": [
   {
@@ -1699,11 +1802,20 @@
    "at": "2026-12-20T18:14:31.908820+00:00",
    "youtube": "gXeuviqIrjU",
    "facebook": "1605623958039237"
+  },
+  {
+   "id": "20261220181432",
+   "topic": "How you react to your partner's GOOD news matters more than bad news (active-constructive responding)",
+   "pillar": "love",
+   "title": "How You React to Good News Predicts Your Relationship's Future",
+   "at": "2026-12-20T18:24:47.326343+00:00",
+   "youtube": "X2C1b7aIWeE",
+   "facebook": "3004602993239516"
   }
  ],
  "paused": false,
- "turn": 15,
- "last_pillar": "love",
+ "turn": 16,
+ "last_pillar": "stress",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1712,7 +1824,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-20T18:14:31.908801+00:00",
+ "last_post_at": "2026-12-20T18:24:47.326323+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
