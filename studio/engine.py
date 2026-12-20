@@ -335,3 +335,10 @@ def stills(ep_path, vo_dir, times, prefix):
 
 if __name__ == '__main__':
     if sys.argv[1] == 'part': _part(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6])
+
+def thumbnail(ep_path, vo_dir, out):
+    """the Short's cover: the hook screen (headline, the two brains, the stamp), without the moving captions"""
+    show = Show(json.load(open(ep_path)), vo_dir); show.CH = []
+    h = show.L[0]; t = min(h['start'] + h['dur'] - 0.1, h['start'] + 2.0)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf); show.frame(c, int(t * FPS)); surf.write_to_png(out)
+    return out

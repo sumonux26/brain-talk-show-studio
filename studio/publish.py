@@ -139,3 +139,11 @@ def fb_schedule(vid, ts):
             errs.append(f'{r.status_code} {r.text[:160]}')
         except Exception as e: errs.append(str(e)[:160])
     return ' | '.join(errs)
+
+def yt_set_thumb(video_id, path):
+    """'' when YouTube took the picture, else the reason (a channel needs a verified phone number for custom thumbnails)"""
+    tok = yt_token()
+    with open(path, 'rb') as f:
+        r = requests.post(f'https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}',
+                          headers={'Authorization': f'Bearer {tok}', 'Content-Type': 'image/jpeg'}, data=f, timeout=120)
+    return '' if r.status_code == 200 else f'{r.status_code}: ' + r.text[:300]

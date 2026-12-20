@@ -116,6 +116,36 @@ def make_script(st, iid, notes=None):
     it.update(script=ep, stage='make', script_model=model)
     shutil.rmtree(os.path.join(WORK, iid), ignore_errors=True)
 
+UPL = publish
+# ------------------------------------------------------------------ YouTube thumbnails: set a while after upload (a Short takes it only once YouTube has processed it)
+def queue_thumb(st, iid, vid, thumb, title=''):
+    if not (vid and thumb and os.path.exists(thumb)): return
+    jpg = os.path.splitext(thumb)[0] + '_yt.jpg'
+    try:
+        __import__('subprocess').run(['ffmpeg', '-v', 'error', '-y', '-i', thumb, '-q:v', '2', jpg], check=True)
+        url = UPL.public_url(jpg, f'th_{iid}.jpg')
+    except Exception as e: log('thumbnail store failed:', str(e)[:200]); return
+    st.setdefault('thumb_todo', []).append({'vid': vid, 'url': url, 'at': now().isoformat(), 'tries': 0, 'title': title[:60]})
+
+def do_thumbs(st):
+    if not st.get('thumb_todo') or not UPL.yt_enabled(): return
+    left = []
+    for t in st['thumb_todo']:
+        if (now() - dt.datetime.fromisoformat(t['at'])).total_seconds() < 15 * 60: left.append(t); continue
+        err = ''
+        try:
+            r = UPL.requests.get(t['url'], timeout=60)
+            if r.status_code != 200: err = f'thumbnail file {r.status_code}'
+            else:
+                os.makedirs(WORK, exist_ok=True); p = os.path.join(WORK, f"th_{t['vid']}.jpg"); open(p, 'wb').write(r.content)
+                err = UPL.yt_set_thumb(t['vid'], p)
+        except Exception as e: err = str(e)[:300]
+        if not err: log('thumbnail set', t['vid']); continue
+        t['tries'] += 1; t['err'] = err; t['at'] = now().isoformat(); log('thumbnail failed', t['vid'], err)
+        if t['tries'] >= 5: say(st, f"⚠️ YouTube thumbnail not set: {t.get('title', '')}\n{err[:300]}"); continue
+        left.append(t)
+    st['thumb_todo'] = left
+
 def make_video(st, iid):
     it = st['items'][iid]; ep = it['script']
     d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
@@ -136,6 +166,8 @@ def make_video(st, iid):
         if it['render_fail'] >= 2: it['stage'] = 'need_script'; it.pop('script', None)
         return
     it.update(stage='preview', video=out, duration=round(total, 1))
+    try: it['thumb'] = engine.thumbnail(ep_path, vo, os.path.join(d, 'thumb.png'))
+    except Exception as e: log('thumbnail failed:', str(e)[:200])
     try: it['video_url'] = publish.public_url(out, f'v_{iid}.mp4')
     except Exception as e: log('could not store video:', str(e)[:200])
     cap = f"🎬 {ep['title']}  ({int(total)}s · {it['pillar']})\nPost it? It goes out at the next free slot."
@@ -158,7 +190,7 @@ def publish_item(st, iid):
     title = ep['title'][:88] + ' #shorts'
     desc = ep.get('description', '') + ('\n\nSources:\n' + '\n'.join(ep['sources'][:3]) if ep.get('sources') else '') + '\n\n#psychology #brain #relationships'
     if publish.yt_enabled() and 'youtube' not in res:
-        try: res['youtube'] = publish.yt_upload(path, title, desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube'])
+        try: res['youtube'] = publish.yt_upload(path, title, desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], it.get('thumb'), ep.get('title', ''))
         except Exception as e: log('youtube failed:', str(e)[:300])
     if publish.fb_enabled() and 'facebook' not in res:
         try: res['facebook'] = publish.fb_reel(path, ep['title'] + '\n\n' + desc, draft=DRAFT); log('facebook', res['facebook'])
@@ -248,6 +280,7 @@ def main():
     if not st.get('tg_chat'):
         log('waiting for the owner to send /start in Telegram'); save(st); return
     try:
+        if not st['paused']: do_thumbs(st); save(st)
         if not st['paused'] and DRAFT:
             fb_resched_drafts(st); save(st)
             for iid in open_items(st, ('preview', 'approved'))[:1]: publish_item(st, iid); save(st)
