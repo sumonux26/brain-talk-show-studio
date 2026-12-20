@@ -1489,5 +1489,14 @@
   "2026-12-18T23"
  ],
  "last_post_at": "2026-12-19T18:34:30.045318+00:00",
- "fb_resched_done": true
+ "fb_resched_done": true,
+ "thumb_todo": [
+  {
+   "vid": "VYRXqV6BUYU",
+   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumb_test.jpg",
+   "at": "2026-12-20T00:00:00+00:00",
+   "tries": 0,
+   "title": "TEST: Why Comparing Kids Backfires"
+  }
+ ]
 }
