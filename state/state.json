@@ -1341,6 +1341,104 @@
     "youtube": "VYRXqV6BUYU",
     "facebook": "1137190149351278"
    }
+  },
+  "20261220180440": {
+   "stage": "approved",
+   "topic": "Why yawning is contagious",
+   "pillar": "weird",
+   "created": "2026-12-20T18:04:40.571228+00:00",
+   "script": {
+    "title": "Why Yawning Is Contagious (And What It Means)",
+    "cast": {
+     "guest": "blue"
+    },
+    "hook": {
+     "say": "Catching a yawn is not about being tired. Here is what your brain is actually doing.",
+     "top": "WHY WE YAWN",
+     "big": "IT IS CONTAGIOUS",
+     "bubble": "Yawn! So sleepy?",
+     "stamp": "EMPATHY"
+    },
+    "story": [
+     {
+      "say": "In studies, people tend to catch yawns much faster from friends and family than strangers.",
+      "layout": "stat",
+      "headline": "CLOSER BONDS WIN",
+      "big": "HIGHEST",
+      "label": "Contagion in close bonds",
+      "source": "Norscia & Palagi, 2011"
+     },
+     {
+      "say": "Researchers discovered that contagious yawning links directly to how much empathy we feel for others.",
+      "layout": "prop",
+      "headline": "MIRRORING FEELINGS",
+      "prop": "heart",
+      "prop_label": "Empathy",
+      "source": "Platek et al., 2003",
+      "mood": "think"
+     }
+    ],
+    "not": {
+     "say": "Not this. Do not fight the yawn or assume the other person is simply bored.",
+     "quote": "They must be bored",
+     "prop": "broken_heart",
+     "prop_label": "Distance",
+     "result": "Awkward tension"
+    },
+    "do": {
+     "say": "Do this. Notice who triggers it, and see it as a natural sign of connection.",
+     "quote": "We are connected",
+     "prop": "heart",
+     "prop_label": "Bonding",
+     "result": "Quiet connection"
+    },
+    "why": {
+     "say": "Why? Mirror neurons in the brain help us tune in to the people we love.",
+     "rows": [
+      {
+       "key": "Loved ones",
+       "value": "Strong brain mimicry",
+       "good": true
+      },
+      {
+       "key": "Strangers",
+       "value": "Weaker yawn response",
+       "good": false
+      }
+     ]
+    },
+    "recap": {
+     "say": "Quick recap. Do not assume boredom. Celebrate the silent social bond between you.",
+     "dont": "Assume boredom",
+     "do": "Recognize closeness",
+     "quoted": false
+    },
+    "question": {
+     "say": "So, who is the last person you caught a yawn from?",
+     "small": "Who did you last catch",
+     "big": "a yawn from?"
+    },
+    "description": "Catching someone's yawn isn't just about fatigue—it reveals how connected your brain feels to them. In studies, contagious yawning peaks among loved ones and close friends. Study: Norscia & Palagi, 2011, PLoS ONE.",
+    "tags": [
+     "psychology",
+     "brain facts",
+     "yawning",
+     "contagious yawning",
+     "empathy",
+     "human behavior",
+     "body language",
+     "relationships",
+     "science facts",
+     "neuroscience"
+    ],
+    "pillar": "weird",
+    "topic": "Why yawning is contagious"
+   },
+   "script_model": "gemini-3.8-flash",
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220180440/video.mp4",
+   "duration": 40.4,
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261220180440/thumb.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220180440.mp4"
   }
  },
  "used_topics": [
@@ -1356,7 +1454,8 @@
   "myth-myth-sugar-makes-kids-hyper",
   "love-take-a-20-minute-break-when-a-fight-gets",
   "focus-multitasking-is-a-myth-task-switching-co",
-  "family-comparing-siblings-hurts-both-kids"
+  "family-comparing-siblings-hurts-both-kids",
+  "weird-why-yawning-is-contagious"
  ],
  "posted": [
   {
@@ -1478,8 +1577,8 @@
   }
  ],
  "paused": false,
- "turn": 13,
- "last_pillar": "family",
+ "turn": 14,
+ "last_pillar": "weird",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1494,7 +1593,7 @@
   {
    "vid": "jen8slu6ZFo",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/jen8slu6ZFo.jpg",
-   "at": "2026-12-20T17:44:29.837829+00:00",
+   "at": "2026-12-20T19:49:40.566923+00:00",
    "tries": 1,
    "title": "Does Sugar Really Make Kids Hyper? The Science Debunked",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1502,7 +1601,7 @@
   {
    "vid": "fGySoJOPHKY",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/fGySoJOPHKY.jpg",
-   "at": "2026-12-20T17:44:30.278137+00:00",
+   "at": "2026-12-20T19:49:40.566943+00:00",
    "tries": 1,
    "title": "Why a 20-Minute Pause Can Save Your Relationship",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1510,7 +1609,7 @@
   {
    "vid": "7Cux9zBWgQk",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/7Cux9zBWgQk.jpg",
-   "at": "2026-12-20T17:44:30.684824+00:00",
+   "at": "2026-12-20T19:49:40.566949+00:00",
    "tries": 1,
    "title": "Why Multitasking Is a Myth and How to Truly Focus",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1518,7 +1617,7 @@
   {
    "vid": "rJXDk0-X6aE",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/rJXDk0-X6aE.jpg",
-   "at": "2026-12-20T17:54:21.765806+00:00",
+   "at": "2026-12-20T19:49:40.566954+00:00",
    "tries": 1,
    "title": "Why Telling Kids They Are Smart Backfires (And What to Do)",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1526,7 +1625,7 @@
   {
    "vid": "JdGCpjxq5VQ",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/JdGCpjxq5VQ.jpg",
-   "at": "2026-12-20T17:54:22.262285+00:00",
+   "at": "2026-12-20T19:49:40.566957+00:00",
    "tries": 1,
    "title": "How to Say Thank You So Your Partner Feels Loved",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1534,7 +1633,7 @@
   {
    "vid": "bW1VK7Osz1Y",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/bW1VK7Osz1Y.jpg",
-   "at": "2026-12-20T17:54:22.694092+00:00",
+   "at": "2026-12-20T19:49:40.566959+00:00",
    "tries": 1,
    "title": "Why Quick Phone Glances Ruin Your Focus (And How to Fix It)",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1542,7 +1641,7 @@
   {
    "vid": "UQ0kcXEa5zU",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/UQ0kcXEa5zU.jpg",
-   "at": "2026-12-20T17:54:23.177880+00:00",
+   "at": "2026-12-20T19:49:40.566962+00:00",
    "tries": 1,
    "title": "Why Buying Time Makes You Happier Than Buying Stuff",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1550,7 +1649,7 @@
   {
    "vid": "SExdCNs4Olc",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/SExdCNs4Olc.jpg",
-   "at": "2026-12-20T17:54:24.264729+00:00",
+   "at": "2026-12-20T19:49:40.566964+00:00",
    "tries": 1,
    "title": "How Tiny Jokes Save Relationships During an Argument",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1558,7 +1657,7 @@
   {
    "vid": "qdTymghMY-U",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/qdTymghMY-U.jpg",
-   "at": "2026-12-20T17:54:24.946615+00:00",
+   "at": "2026-12-20T19:49:40.566966+00:00",
    "tries": 1,
    "title": "How to Restart Any Habit (The Fresh Start Effect)",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1566,7 +1665,7 @@
   {
    "vid": "6J0_2dY1ujM",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/6J0_2dY1ujM.jpg",
-   "at": "2026-12-20T17:54:25.577253+00:00",
+   "at": "2026-12-20T19:49:40.566968+00:00",
    "tries": 1,
    "title": "Why People Love Your Compliments More Than You Expect",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1574,7 +1673,7 @@
   {
    "vid": "ZEFzUjLLu4I",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/ZEFzUjLLu4I.jpg",
-   "at": "2026-12-20T17:54:26.052360+00:00",
+   "at": "2026-12-20T19:49:40.566971+00:00",
    "tries": 1,
    "title": "Why You Forget What You Learn (And the Simple Fix)",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1582,7 +1681,7 @@
   {
    "vid": "5R-lyMKMriU",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/5R-lyMKMriU.jpg",
-   "at": "2026-12-20T17:54:26.514439+00:00",
+   "at": "2026-12-20T19:49:40.566976+00:00",
    "tries": 1,
    "title": "How the First 3 Minutes Can Save Your Relationship",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
@@ -1590,7 +1689,7 @@
   {
    "vid": "VYRXqV6BUYU",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/VYRXqV6BUYU.jpg",
-   "at": "2026-12-20T17:54:26.966350+00:00",
+   "at": "2026-12-20T19:49:40.566980+00:00",
    "tries": 1,
    "title": "Why Comparing Kids Backfires (And What to Do Instead)",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
