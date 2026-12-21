@@ -232,7 +232,14 @@ def make_video_v2(st, iid):
     import art; ep['theme'] = art.TOPIC_THEME.get(it.get('pillar', ''), 'cream')   # one soft colour per topic, video and cover
     ep_path = os.path.join(d, 'ep.json'); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
     vo, out = os.path.join(d, 'vo'), os.path.join(d, 'video.mp4')
-    log('voice v2'); show.synth(ep, vo, CFG.get('voice', 'af_heart'), speed=CFG.get('voice_speed', 0.88))
+    sp = CFG.get('voice_speed', 0.88); log('voice v2'); show.synth(ep, vo, CFG.get('voice', 'af_heart'), speed=sp)
+    T = show.Show(ep, vo).T; MAXS = CFG.get('max_seconds', 45)
+    if T > MAXS:   # too long: the same words a little faster (never faster than normal speech)
+        sp2 = min(1.0, sp * T / (MAXS - 1)); log(f'video {T:.1f}s > {MAXS}s, voice speed {sp} -> {sp2:.2f}')
+        shutil.rmtree(vo, ignore_errors=True); show.synth(ep, vo, CFG.get('voice', 'af_heart'), speed=sp2); T = show.Show(ep, vo).T
+        if T > MAXS + 1 and it.get('too_long', 0) < 2:   # still too long: write a shorter script
+            it['too_long'] = it.get('too_long', 0) + 1; log(f'still {T:.1f}s: new, shorter script')
+            it['stage'] = 'need_script'; it.pop('script', None); shutil.rmtree(d, ignore_errors=True); return
     log('render v2'); total = None
     for attempt in range(2):
         try: total = show.render(ep_path, vo, out); break

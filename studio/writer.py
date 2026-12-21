@@ -174,7 +174,7 @@ Hard rules:
 - Story, in order: 1) hook question or surprising claim (room none) 2) the short answer (room none) 3) the study: who, what they did,
   2-4 beats, people act it out in a fitting room 4) the result, 1-2 beats (meter, number, equal, yes/no) 5) why it happens, 1-2 beats
   6) what to do today, 2 beats with "check" rows (room none) 7) last beat (room none): a question to the viewer ending with "Comment below!"
-- Everything is explained step by step so nobody gets lost. Short sentences. 105-125 spoken words in total.
+- Everything is explained step by step so nobody gets lost. Short sentences. 85-95 spoken words in total (the video must stay under 45 seconds).
 - Every sentence gets 1-3 actions, and each action's "at" word is a word in that sentence (the moment it appears).
 - A person must "enter" before anything else happens to them in that room; at most 3 people in a room.
 - On-screen texts are SHORT and fit the limits. No emojis.
@@ -205,8 +205,8 @@ def problems2(ep):
         if B and B[0].get('room') != 'none': B[0]['room'] = 'none'
         if B and B[-1].get('room') != 'none': B[-1]['room'] = 'none'
         n = sum(_words(b.get('say')) for b in B)
-        if n > 140: p.append(f'too long: {n} spoken words, max 125')
-        if n < 90: p.append(f'too short: {n} spoken words, min 105')
+        if n > 100: p.append(f'too long: {n} spoken words, max 95')
+        if n < 75: p.append(f'too short: {n} spoken words, min 85')
         if sum(len(b['show']) for b in B) < len(B): p.append('give (almost) every sentence at least one action')
         if not any(a['do'] == 'source' for b in B for a in b['show']): p.append('show the study with a "source" action')
         if len(ep['title']) > 95: ep['title'] = ep['title'][:95]
