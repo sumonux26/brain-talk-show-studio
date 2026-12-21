@@ -42,5 +42,6 @@
  },
  "style": "v2",
  "voice_speed": 0.88,
- "long_weekday": 6
+ "long_weekday": 6,
+ "extra_day": "2026-12-21"
 }
