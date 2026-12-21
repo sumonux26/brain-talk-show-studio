@@ -68,7 +68,9 @@ def open_items(st, stages=OPEN):
 
 def due_new_item(st):
     if st['paused'] or open_items(st, ACTIVE): return False
-    if DRAFT: return not open_items(st) and made_today(st) < CFG.get('per_day', len(CFG['slots_utc']))
+    if DRAFT:   # extra_day (a BD date in config.json): one test video more that day
+        extra = 1 if CFG.get('extra_day') == str((now() + dt.timedelta(hours=6)).date()) else 0
+        return not open_items(st) and made_today(st) < CFG.get('per_day', len(CFG['slots_utc'])) + extra
     return len(open_items(st)) < CFG.get('queue', 2)
 
 def week_shorts(st):
