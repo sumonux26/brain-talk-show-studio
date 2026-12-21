@@ -2207,9 +2207,10 @@
   {
    "vid": "xgHmZ_hWdfI",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221063945.jpg",
-   "at": "2026-12-21T06:54:30.712920+00:00",
+   "at": "2026-12-21T08:59:24.256434+00:00",
    "tries": 0,
-   "title": "Why Family Dinners Protect Kids' Mental Health"
+   "title": "Why Family Dinners Protect Kids' Mental Health",
+   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
   }
  ],
  "thumb_redo": [
