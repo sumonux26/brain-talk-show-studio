@@ -275,6 +275,20 @@ def make_video(st, iid):
     except Exception as e:
         log('preview send failed:', str(e)[:200]); say(st, cap + (f"\n{it['video_url']}" if it.get('video_url') else ''), rows)
 
+def pin_comment(ep):
+    """One short comment for the user to pin by hand. Never blocks posting."""
+    try:
+        txt, _ = gemini.generate(
+            "Write ONE short YouTube comment (max 25 words) that the channel will pin under its video. "
+            "It must ask viewers a simple, personal question about the video's topic so they reply. "
+            "Friendly, plain English, one emoji at most, no hashtags, no links.\n"
+            f"Video title: {ep.get('title','')}\nHook: {ep.get('hook','') or ep.get('description','')[:200]}\n"
+            "Return only the comment text.", temperature=0.8)
+        t = (txt or '').strip().strip('"').strip()
+        if 5 < len(t) < 300: return t
+    except Exception as e: log('pin comment failed:', str(e)[:200])
+    return "Has this ever happened to you? Tell me in the comments 👇"
+
 def publish_item(st, iid):
     it = st['items'][iid]; ep = it['script']; path = it['video']; res = it.setdefault('posted', {})
     if not os.path.exists(path) and it.get('video_url'):
@@ -304,7 +318,7 @@ def publish_item(st, iid):
             links = [f"YouTube: https://youtu.be/{res['youtube']}"] if 'youtube' in res else []
             if 'facebook' in res: links.append('Facebook ✅')
         miss = [k for k in wanted if k not in res]
-        say(st, (f"📥 Draft ready: {ep['title']}\n" if DRAFT else f"✅ Posted: {ep['title']}\n") + '\n'.join(links) + (f"\n⚠️ Not posted on: {', '.join(miss)}" if miss else ''))
+        say(st, (f"📥 Draft ready: {ep['title']}\n" if DRAFT else f"✅ Posted: {ep['title']}\n") + '\n'.join(links) + (f"\n⚠️ Not posted on: {', '.join(miss)}" if miss else '') + ('\n\n📌 Pin comment:\n' + pin_comment(ep) if 'youtube' in res else ''))
         shutil.rmtree(os.path.join(WORK, iid), ignore_errors=True)
     else:
         it['post_tries'] = it.get('post_tries', 0) + 1
