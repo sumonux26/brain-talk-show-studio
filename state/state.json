@@ -1662,7 +1662,7 @@
    }
   },
   "20261221063945": {
-   "stage": "make",
+   "stage": "approved",
    "topic": "Regular family dinners and kids' wellbeing",
    "pillar": "family",
    "created": "2026-12-21T06:39:45.124281+00:00",
@@ -1875,7 +1875,14 @@
     "theme": "peach"
    },
    "script_model": "gemini-3.8-flash",
-   "render_fail": 1
+   "render_fail": 1,
+   "series_n": 1,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221063945/video.mp4",
+   "duration": 54.9,
+   "thumb_look": "bottom.left.gwr.shrug.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221063945/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221063945.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221063945.mp4"
   }
  },
  "used_topics": [
@@ -2219,6 +2226,8 @@
   "bottom.left.wrg.cream.n",
   "top.right.gwr.pink.n",
   "top.center.wrg.mint.l",
-  "bottom.left.gwr.cream.l"
- ]
+  "bottom.left.gwr.cream.l",
+  "bottom.left.gwr.shrug.r"
+ ],
+ "series_n": 1
 }
