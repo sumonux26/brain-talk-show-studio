@@ -26,7 +26,7 @@ def fb_resched_drafts(st):
 def now(): return dt.datetime.now(dt.timezone.utc)
 DRAFT = CFG.get('post_mode', 'draft') == 'draft'   # draft: every finished video goes straight to YouTube (private) and Facebook (draft); the owner publishes by hand
 def bd_day(iso): return (dt.datetime.fromisoformat(iso) + dt.timedelta(hours=6)).date()
-def made_today(st): return sum(1 for v in st['items'].values() if v.get('created') and v['stage'] != 'dropped' and bd_day(v['created']) == (now() + dt.timedelta(hours=6)).date())
+def made_today(st): return sum(1 for v in st['items'].values() if v.get('created') and v['stage'] != 'dropped' and not v.get('weekly') and bd_day(v['created']) == (now() + dt.timedelta(hours=6)).date())
 def log(*a): print(now().strftime('%H:%M:%S'), *a, flush=True)
 
 def load():
@@ -70,6 +70,47 @@ def due_new_item(st):
     if st['paused'] or open_items(st, ACTIVE): return False
     if DRAFT: return not open_items(st) and made_today(st) < CFG.get('per_day', len(CFG['slots_utc']))
     return len(open_items(st)) < CFG.get('queue', 2)
+
+def week_shorts(st):
+    """this week's posted Shorts that can go into the weekly video (their files are still on the release)"""
+    out = []
+    for p in st['posted']:
+        it = st['items'].get(p.get('id'), {})
+        if it.get('weekly') or not it.get('video_url') or hours_since(p.get('at')) > 7 * 24 + 6: continue
+        out.append({'title': p.get('title') or it.get('topic', ''), 'series_n': it.get('series_n'), 'video_url': it['video_url'], 'thumb_url': it.get('thumb_url')})
+    return out
+
+def hours_since(iso):
+    return (now() - dt.datetime.fromisoformat(iso)).total_seconds() / 3600 if iso else 1e9
+
+def want_weekly(st):
+    """the weekly long video: once on the configured Bangladesh weekday (6 = Sunday), from at least 4 of the week's Shorts"""
+    wd = CFG.get('long_weekday')
+    if wd is None or st['paused']: return False
+    if any(v.get('weekly') and v['stage'] in OPEN for v in st['items'].values()): return False
+    bd = (now() + dt.timedelta(hours=6)).date()
+    return bd.weekday() == wd and st.get('last_weekly_day') != bd.isoformat() and len(week_shorts(st)) >= 4
+
+def pick_weekly(st):
+    st['week_n'] = st.get('week_n', 0) + 1; st['last_weekly_day'] = (now() + dt.timedelta(hours=6)).date().isoformat()
+    iid = now().strftime('%Y%m%d%H%M%S') + 'W'
+    st['items'][iid] = {'stage': 'make', 'weekly': True, 'fmt': 'long', 'week': st['week_n'], 'topic': f"Week {st['week_n']}", 'pillar': 'weekly',
+                        'created': now().isoformat(), 'shorts': week_shorts(st), 'script': {'title': f"Week {st['week_n']}"}}
+    log('weekly video', st['week_n']); return iid
+
+def make_weekly(st, iid):
+    import weekly
+    it = st['items'][iid]; d = os.path.join(WORK, iid)
+    try: r = weekly.make(d, it['shorts'], it['week'])
+    except Exception as e:
+        log('weekly failed:', traceback.format_exc()[-600:]); it['render_fail'] = it.get('render_fail', 0) + 1
+        if it['render_fail'] >= 2: it['stage'] = 'dropped'; say(st, f"⚠️ Weekly video {it['week']} could not be made: {str(e)[:200]}")
+        return
+    it.update(script={'title': r['title'], 'description': r['description'], 'tags': r['tags']}, video=r['video'], thumb=r['thumb'],
+              duration=round(r['seconds'], 1), stage='approved' if DRAFT else 'preview')
+    try: it['thumb_url'] = publish.public_url(r['thumb'], f'th_{iid}.png'); it['video_url'] = publish.public_url(r['video'], f'v_{iid}.mp4')
+    except Exception as e: log('could not store weekly:', str(e)[:200])
+    if not DRAFT: say(st, f"🎬 Weekly video ready: {r['title']} ({int(r['seconds'] // 60)} min)", [[('🚀 Post', f'post:{iid}'), ('🗑 Drop', f'drop:{iid}')]])
 
 def pick_topic(st, user_topic=None):
     """next topic: follows the pillar rotation (3 love, 2 family/people, 3 own brain, 2 money/myths/weird per 10)"""
@@ -201,6 +242,7 @@ def make_video_v2(st, iid):
 
 def make_video(st, iid):
     it = st['items'][iid]; ep = it['script']
+    if it.get('weekly'): return make_weekly(st, iid)
     if ep.get('beats'): return make_video_v2(st, iid)
     d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
     ep_path = os.path.join(d, 'ep.json'); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
@@ -242,13 +284,13 @@ def publish_item(st, iid):
     if not os.path.exists(path): log('video file missing, re-render'); it['stage'] = 'make'; return
     dur, nf = engine.probe(path)
     if dur < 20: log('stored video looks cut off, re-render'); it['stage'] = 'make'; return
-    title = ep['title'][:88] + ' #shorts'
-    desc = (f"Brain Fact #{it['series_n']}\n\n" if it.get('series_n') else '') + ep.get('description', '') + ('\n\nSources:\n' + '\n'.join(ep['sources'][:3]) if ep.get('sources') else '') + '\n\n#psychology #brain #relationships'
+    long = it.get('fmt') == 'long'; title = ep['title'][:100] if long else ep['title'][:88] + ' #shorts'
+    desc = ep.get('description', '') if long else (f"Brain Fact #{it['series_n']}\n\n" if it.get('series_n') else '') + ep.get('description', '') + ('\n\nSources:\n' + '\n'.join(ep['sources'][:3]) if ep.get('sources') else '') + '\n\n#psychology #brain #relationships'
     if publish.yt_enabled() and 'youtube' not in res:
         try: res['youtube'] = publish.yt_upload(path, title, desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], cover_file(it), ep.get('title', ''))
         except Exception as e: log('youtube failed:', str(e)[:300])
     if publish.fb_enabled() and 'facebook' not in res:
-        try: res['facebook'] = publish.fb_reel(path, ep['title'] + '\n\n' + desc, draft=DRAFT); log('facebook', res['facebook'])
+        try: res['facebook'] = (publish.fb_video(path, title, desc, it.get('video_url'), draft=DRAFT) if long else publish.fb_reel(path, ep['title'] + '\n\n' + desc, draft=DRAFT)); log('facebook', res['facebook'])
         except Exception as e: log('facebook failed:', str(e)[:300])
     wanted = [k for k, ok in (('youtube', publish.yt_enabled()), ('facebook', publish.fb_enabled())) if ok]
     if wanted and (all(k in res for k in wanted) or it.get('post_tries', 0) >= 2):
@@ -350,6 +392,7 @@ def main():
                 if ready: publish_item(st, ready[0]); save(st)
                 else: say(st, 'Nothing approved yet. Press 🚀 Post under a video first.')
             if due_new_item(st): pick_topic(st); save(st)
+            if want_weekly(st): pick_weekly(st); save(st)
             for iid in open_items(st, ACTIVE)[:1]:
                 it = st['items'][iid]
                 if it['stage'] == 'need_script': make_script(st, iid, it.pop('notes', None)); save(st)

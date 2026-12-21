@@ -83,10 +83,11 @@ def public_url(path, name=None):
     if u.status_code not in (200, 201): raise RuntimeError(f'release upload {u.status_code}: ' + u.text[:200])
     return u.json()['browser_download_url']
 
-def fb_video(path, title, description, url=None):
+def fb_video(path, title, description, url=None, draft=False):
     """Facebook fetches the file from our public GitHub release (direct upload from the runner is far too slow)"""
     pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']
-    meta = {'access_token': tok, 'title': title[:250], 'description': description[:5000], 'published': 'true'}
+    meta = {'access_token': tok, 'title': title[:250], 'description': description[:5000], 'published': 'false' if draft else 'true',
+            **({'scheduled_publish_time': fb_hold_ts()} if draft else {})}
     url = url or public_url(path); last = ''
     for k in range(3):
         for u_ in (url, requests.head(url, allow_redirects=False, timeout=30).headers.get('Location')):

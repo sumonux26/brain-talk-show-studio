@@ -25,7 +25,7 @@ if not st.get('paused') and st.get('tg_chat'):
     if cfg.get('post_mode', 'draft') == 'draft':   # every finished video goes to the drafts at once, up to per_day new videos a day
         if any(s in ('preview', 'approved') for s in stages): work, why = True, 'send to drafts'
         bd = (now + dt.timedelta(hours=6)).date()
-        made = sum(1 for v in (st.get('items') or {}).values() if v.get('created') and v.get('stage') != 'dropped'
+        made = sum(1 for v in (st.get('items') or {}).values() if v.get('created') and v.get('stage') != 'dropped' and not v.get('weekly')
                    and (dt.datetime.fromisoformat(v['created']) + dt.timedelta(hours=6)).date() == bd)
         if not any(s in ('need_script', 'make', 'preview', 'approved') for s in stages) and made < cfg.get('per_day', len(cfg['slots_utc'])): work, why = True, 'next video'
     else:
@@ -33,6 +33,8 @@ if not st.get('paused') and st.get('tg_chat'):
         if slot and slot not in st.get('slots_done', []) and 'approved' in stages: work, why = True, 'post time'
         if sum(s in ('need_script', 'make', 'preview', 'approved') for s in stages) < cfg.get('queue', 2): work, why = True, 'queue needs a new video'
 if not st.get('paused') and any((now - dt.datetime.fromisoformat(t['at'])).total_seconds() > 15 * 60 for t in st.get('thumb_todo', [])): work, why = True, 'youtube thumbnail'
+wd = cfg.get('long_weekday'); bd_ = (now + dt.timedelta(hours=6)).date()
+if not st.get('paused') and wd is not None and bd_.weekday() == wd and st.get('last_weekly_day') != bd_.isoformat(): work, why = True, 'weekly video'
 if os.environ.get('FORCE') == 'true': work, why = True, 'forced'
 print('reason:', why or 'nothing to do')
 with open(os.environ.get('GITHUB_OUTPUT', '/dev/null'), 'a') as f: f.write(f"work={'yes' if work else 'no'}\n")
