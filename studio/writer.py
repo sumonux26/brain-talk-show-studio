@@ -117,8 +117,121 @@ def topic_ideas(pillar, avoid, n=5):
     return [i['topic'] for i in gemini.parse_json(txt) if i.get('topic')]
 
 def as_text(ep):
+    if ep.get('beats'):
+        return '\n'.join([ep['title'], ''] + [f"[{b.get('room')}] {b['say']}" for b in ep['beats']])
     from engine import lines_of
     out = [ep['title'], '']
     for l in lines_of(ep): out.append(f"[{l['scene']}] {l['t']}")
     if ep.get('sources'): out += ['', 'Sources:'] + ep['sources'][:3]
     return '\n'.join(out)
+
+# ------------------------------------------------------------------ v2: beats that say what to show on which word
+ROOMS2 = ('none', 'lab', 'home', 'party', 'school', 'office', 'park', 'bedroom', 'kitchen')
+WHO2 = ('woman', 'man', 'boy', 'girl', 'teen', 'scientist', 'teacher', 'boss', 'grandma', 'grandpa')
+ALIAS2 = {'mom': 'woman', 'mother': 'woman', 'dad': 'man', 'father': 'man', 'kid': 'boy', 'child': 'boy', 'son': 'boy', 'daughter': 'girl',
+          'student': 'teen', 'worker': 'man', 'partner': 'woman', 'wife': 'woman', 'husband': 'man', 'friend': 'man', 'doctor': 'scientist', 'researcher': 'scientist'}
+PROPS2 = list(PROPS) + ['cupcake', 'soda', 'water', 'balloon']
+DO2 = {'enter': 'a person walks in: "who"', 'leave': 'a person walks out: "who"', 'mood': 'a person reacts: "who", "mood", "pose"',
+       'say': 'a person says a short line in a speech bubble: "who", "text" (max 18 chars)', 'think': 'a thought bubble with a prop: "who", "prop"',
+       'prop': 'an object pops up: "prop"', 'no': 'a red cross on the newest prop (or "what": a prop or who)', 'yes': 'a green tick (same targets as no)',
+       'meter': 'a level bar rises or falls: "label" (max 12 chars), "from", "to" (0-100, only as a picture of more/less), "real": true ONLY if from/to are the study\'s real percentages',
+       'number': 'a big number counts up: "value" (max 8 chars, a REAL figure from the study, e.g. 40%), "label" (max 26 chars)',
+       'equal': 'a big = between the two people', 'jump': 'a person bounces with energy: "who"', 'party': 'balloons and confetti',
+       'check': 'a to-do row with a tick: "text" (max 14 chars), "prop"', 'source': 'the study name on screen: "text" e.g. "Ward et al. 2017"',
+       'look': 'a magnifier glides to "who"', 'sleep': 'a moon appears'}
+
+FORMAT2 = """Return ONLY one JSON object (no markdown) exactly in this shape:
+{
+ "title": "YouTube title, max 70 characters, curiosity + clear benefit, no clickbait lies, no hashtags",
+ "hook": {"top": "title line 1, max 16 chars", "big": "title line 2, max 20 chars"},
+ "beats": [ 10 to 13 beats, one spoken sentence each:
+   {"say": "max 14 words", "room": ROOM,
+    "show": [ 1 to 3 things that happen on screen, each on a word of this beat's sentence:
+       {"at": "one word copied exactly from say", "do": ACTION, ...that action's fields} ] }
+ ],
+ "description": "2-3 short sentences for YouTube + 'Study: <authors, year, journal>'",
+ "tags": ["8-12 lowercase tags"]
+}
+ROOM: none (the host brain on its own stage), """ + ', '.join(ROOMS2[1:]) + """
+WHO (people, cute cartoon): """ + ', '.join(WHO2) + """
+MOOD: happy, shock, sad, think, proud, angry     POSE: idle, wave, point, cheer, think, hold, shrug, cross
+PROP: """ + ', '.join(PROPS2) + """
+ACTION:
+""" + '\n'.join(f'  {k}: {v}' for k, v in DO2.items())
+
+RULES2 = """You write one episode of BRAIN TALK SHOW: a 40-45 second cartoon short. A pink brain host narrates; the people the
+story is about (moms, kids, students, couples, scientists...) appear as cute cartoon people and ACT OUT each sentence the
+moment it is spoken: when the voice says "the mom thinks he had sugar", the mom walks in and a thought bubble with a cupcake pops up.
+Audience: international, English, adults 18-45, phone viewers. Voice: warm, calm, clear, simple words (a 12-year-old understands).
+
+Topic area: {pillar}
+Topic idea: {topic}
+{notes}
+Hard rules:
+- Built on a real, well-replicated finding. Name the real study on screen with a "source" action. Never invent numbers or studies.
+  A "number" action shows only a real figure from that study. Meters are pictures of more/less, never fake percentages.
+- Honest wording ("in studies", "tend to", "most people"). No medical or diagnostic claims, no manipulation, no stereotypes, no shaming.
+- Story, in order: 1) hook question or surprising claim (room none) 2) the short answer (room none) 3) the study: who, what they did,
+  2-4 beats, people act it out in a fitting room 4) the result, 1-2 beats (meter, number, equal, yes/no) 5) why it happens, 1-2 beats
+  6) what to do today, 2 beats with "check" rows (room none) 7) last beat (room none): a question to the viewer ending with "Comment below!"
+- Everything is explained step by step so nobody gets lost. Short sentences. 105-125 spoken words in total.
+- Every sentence gets 1-3 actions, and each action's "at" word is a word in that sentence (the moment it appears).
+- A person must "enter" before anything else happens to them in that room; at most 3 people in a room.
+- On-screen texts are SHORT and fit the limits. No emojis.
+"""
+
+def problems2(ep):
+    p = []
+    try:
+        for k in ('title', 'hook', 'beats'):
+            if not ep.get(k): p.append(f'missing {k}')
+        if p: return p
+        B = ep['beats']
+        if not (isinstance(B, list) and 9 <= len(B) <= 14): p.append('beats must be 10-13')
+        for i, b in enumerate(B):
+            if not b.get('say'): p.append(f'beat {i + 1} has no say'); continue
+            if b.get('room') not in ROOMS2: b['room'] = 'none'
+            words = {re.sub(r"[^a-z0-9%'-]", '', w.lower()) for w in b['say'].split()}
+            keep = []
+            for a in (b.get('show') or [])[:3]:
+                if not isinstance(a, dict) or a.get('do') not in DO2: continue
+                if a.get('who'): a['who'] = ALIAS2.get(str(a['who']).lower(), str(a['who']).lower())
+                if a.get('who') and a['who'] not in WHO2: a['who'] = 'man'
+                if 'prop' in a and a['prop'] not in PROPS2: a['prop'] = 'bulb'
+                if a['do'] in ('enter', 'leave', 'mood', 'say', 'think', 'jump', 'look') and not a.get('who'): continue
+                if re.sub(r"[^a-z0-9%'-]", '', str(a.get('at', '')).lower()) not in words: a['at'] = ''
+                keep.append(a)
+            b['show'] = keep
+        if B and B[0].get('room') != 'none': B[0]['room'] = 'none'
+        if B and B[-1].get('room') != 'none': B[-1]['room'] = 'none'
+        n = sum(_words(b.get('say')) for b in B)
+        if n > 140: p.append(f'too long: {n} spoken words, max 125')
+        if n < 90: p.append(f'too short: {n} spoken words, min 105')
+        if sum(len(b['show']) for b in B) < len(B): p.append('give (almost) every sentence at least one action')
+        if not any(a['do'] == 'source' for b in B for a in b['show']): p.append('show the study with a "source" action')
+        if len(ep['title']) > 95: ep['title'] = ep['title'][:95]
+        bad = re.compile('[\U0001F300-\U0001FAFF\u2600-\u27BF]')
+        if bad.search(json.dumps(ep, ensure_ascii=False)): p.append('no emojis')
+    except Exception as e:
+        p.append(f'bad shape: {e}')
+    return p
+
+def write2(pillar, topic, notes=None, previous=None):
+    nt = ''
+    if notes: nt = f"Owner's change request (follow it): {notes}\nPrevious version: {json.dumps(previous, ensure_ascii=False)[:3500] if previous else ''}\n"
+    base = RULES2.format(pillar=PILLARS.get(pillar, pillar), topic=topic, notes=nt) + '\n' + FORMAT2
+    fix = []
+    for attempt in range(3):
+        prompt = base + (f"\n\nYour last answer had these problems, fix them all:\n- " + '\n- '.join(fix) if fix else '')
+        try:
+            txt, model = gemini.generate(prompt, json_out=True, temperature=0.8)
+            ep = gemini.parse_json(txt)
+        except gemini.QuotaExhausted:
+            raise
+        except Exception as e:
+            fix = [f'answer was not valid JSON ({str(e)[:80]})']; continue
+        fix = problems2(ep)
+        if not fix:
+            ep['pillar'] = pillar; ep['topic'] = topic; ep['v'] = 2
+            return ep, model
+    raise ValueError('episode failed checks: ' + '; '.join(fix))

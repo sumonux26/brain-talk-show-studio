@@ -105,7 +105,7 @@ def pick_topic(st, user_topic=None):
 def make_script(st, iid, notes=None):
     it = st['items'][iid]
     try:
-        ep, model = writer.write(it['pillar'], it['topic'], notes=notes, previous=it.get('script'))
+        ep, model = (writer.write2 if CFG.get('style') == 'v2' else writer.write)(it['pillar'], it['topic'], notes=notes, previous=it.get('script'))
     except gemini.QuotaExhausted as e:
         log('gemini quota: script later |', str(e)[:400]); return
     except Exception as e:
@@ -153,7 +153,12 @@ def do_thumbs(st):
 def cover_file(it):
     """the cover drawn when the video was made; this runner's disk is new each run, so draw it again (same look) if it is gone"""
     th = it.get('thumb')
-    if th and not os.path.exists(th):
+    if th and not os.path.exists(th) and it.get('thumb_url'):
+        try:
+            r = publish.requests.get(it['thumb_url'], timeout=60)
+            if r.status_code == 200: os.makedirs(os.path.dirname(th), exist_ok=True); open(th, 'wb').write(r.content)
+        except Exception as e: log('cover download failed:', str(e)[:200])
+    if th and not os.path.exists(th) and not it['script'].get('beats'):
         try:
             import thumbs
             os.makedirs(os.path.dirname(th), exist_ok=True); ep = dict(it['script']); ep.setdefault('pillar', it.get('pillar'))
@@ -161,8 +166,42 @@ def cover_file(it):
         except Exception as e: log('cover redraw failed:', str(e)[:200])
     return th
 
+def make_video_v2(st, iid):
+    """v2: people act out every sentence on its words (studio/show.py); cover = a real frame + hook title + series number"""
+    import show
+    it = st['items'][iid]; ep = it['script']
+    d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
+    ep_path = os.path.join(d, 'ep.json'); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
+    vo, out = os.path.join(d, 'vo'), os.path.join(d, 'video.mp4')
+    log('voice v2'); show.synth(ep, vo, CFG.get('voice', 'af_heart'), speed=CFG.get('voice_speed', 0.88))
+    log('render v2'); total = None
+    for attempt in range(2):
+        try: total = show.render(ep_path, vo, out); break
+        except Exception as e: log('render failed:', traceback.format_exc()[-600:])
+    if total is None:
+        it['render_fail'] = it.get('render_fail', 0) + 1
+        if it['render_fail'] >= 2: it['stage'] = 'need_script'; it.pop('script', None)
+        return
+    if not it.get('series_n'): st['series_n'] = st.get('series_n', 0) + 1; it['series_n'] = st['series_n']
+    it.update(stage='preview', video=out, duration=round(total, 1))
+    recent = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('thumb_look') and v is not it][-2:]
+    try:
+        th = os.path.join(d, 'thumb.png'); it['thumb_look'] = show.cover(ep_path, vo, th, it['series_n'], recent); it['thumb'] = th
+        it['thumb_url'] = publish.public_url(th, f'th_{iid}.png')       # this runner's disk is gone by the time it is posted
+    except Exception as e: log('cover failed:', str(e)[:200])
+    try: it['video_url'] = publish.public_url(out, f'v_{iid}.mp4')
+    except Exception as e: log('could not store video:', str(e)[:200])
+    cap = f"🎬 Brain Fact #{it['series_n']}: {ep['title']}  ({int(total)}s · {it['pillar']})\nPost it? It goes out at the next free slot."
+    if DRAFT: it['stage'] = 'approved'; return
+    say(st, '📝 Script (check it):\n\n' + writer.as_text(ep))
+    rows = [[('🚀 Post', f'post:{iid}'), ('✏️ Change', f'fix:{iid}')], [('🗑 Drop', f'drop:{iid}')]]
+    try: it['tg_msg'] = (tg.send_video(st['tg_chat'], out, cap, rows) or {}).get('message_id')
+    except Exception as e:
+        log('preview send failed:', str(e)[:200]); say(st, cap + (f"\n{it['video_url']}" if it.get('video_url') else ''), rows)
+
 def make_video(st, iid):
     it = st['items'][iid]; ep = it['script']
+    if ep.get('beats'): return make_video_v2(st, iid)
     d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
     ep_path = os.path.join(d, 'ep.json'); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
     vo, out = os.path.join(d, 'vo'), os.path.join(d, 'video.mp4')
@@ -204,7 +243,7 @@ def publish_item(st, iid):
     dur, nf = engine.probe(path)
     if dur < 20: log('stored video looks cut off, re-render'); it['stage'] = 'make'; return
     title = ep['title'][:88] + ' #shorts'
-    desc = ep.get('description', '') + ('\n\nSources:\n' + '\n'.join(ep['sources'][:3]) if ep.get('sources') else '') + '\n\n#psychology #brain #relationships'
+    desc = (f"Brain Fact #{it['series_n']}\n\n" if it.get('series_n') else '') + ep.get('description', '') + ('\n\nSources:\n' + '\n'.join(ep['sources'][:3]) if ep.get('sources') else '') + '\n\n#psychology #brain #relationships'
     if publish.yt_enabled() and 'youtube' not in res:
         try: res['youtube'] = publish.yt_upload(path, title, desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], cover_file(it), ep.get('title', ''))
         except Exception as e: log('youtube failed:', str(e)[:300])
