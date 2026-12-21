@@ -320,23 +320,62 @@ def render(ep_path, vo_dir, out, parts=None):
         except OSError: pass
     return show.T
 
-COVER_LOOKS = ('open', 'mid', 'key')
-def cover(ep_path, vo_dir, out, n=1, recent=()):
-    """the thumbnail: one real frame of the video (opening / busiest moment / key moment), the hook title on top and the
-    series number below, never the same look as the last two covers -> the look"""
-    show = Show(json.load(open(ep_path)), vo_dir)
-    free = [k for k in COVER_LOOKS if k not in [r for r in recent if r][-2:]] or list(COVER_LOOKS); look = free[n % len(free)]
-    if look == 'open': t = min(show.beats[0]['b'] - 0.1, (show.acts[0]['t'] + 0.8) if show.acts else 1.0)
-    elif look == 'key':
-        ka = [a for a in show.acts if a['do'] in ('meter', 'number', 'no', 'yes')] or show.acts
-        t = ka[len(ka) // 2]['t'] + 1.4 if ka else show.T / 2
-    else:
-        best = max(show.scenes, key=lambda s: len(s['pos']) * 2 + len([a for a in s['acts'] if a['do'] == 'prop']))
-        t = max(a['t'] for a in best['acts']) + 0.8 if best['acts'] else best['a'] + 1.5
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
-    c.save(); show.frame(c, t, caps=False, banner=1.0); c.restore()
-    pill(c, f'BRAIN FACT #{n}', W / 2, 1780, 52, PURPLE)
+# the cover: the hook in big coloured words + the big host brain with the video's first prop.
+# a look = text place x brain side x word colours x background tint x tilt = 2 x 3 x 3 x 4 x 3 = 216 looks, each used once
+PLACES, SIDES, TILTS = ('top', 'bottom'), ('left', 'center', 'right'), ('l', 'n', 'r')
+PALETTES = {'wgr': ('#FFFFFF', GOLD, RED), 'wrg': ('#FFFFFF', RED, GOLD), 'gwr': (GOLD, '#FFFFFF', RED)}
+TINTS = {'cream': None, 'pink': RED, 'blue': BLUE, 'mint': GREEN}
+COVER_LOOKS = [f'{p}.{sd}.{pl}.{tn}.{tl}' for p in PLACES for sd in SIDES for pl in PALETTES for tn in TINTS for tl in TILTS]
+
+def pick_look(used, n=1):
+    used = [u for u in used if u]; free = [k for k in COVER_LOOKS if k not in set(used)] or list(COVER_LOOKS)
+    last = [u.split('.') for u in used[-2:] if u.count('.') == 4 and u in COVER_LOOKS]
+    # the next cover must look different from the last two at a glance
+    for need in (4, 3, 2, 0):
+        ok = [k for k in free if all(sum(x != y for x, y in zip(k.split('.'), l)) >= need for l in last)]
+        if ok: break
+    return ok[((n or len(used) + 1) * 7919) % len(ok)]
+
+def _words(c, s, cx, y, maxw, size, col, rot):
+    c.select_font_face('Anton'); c.set_font_size(size)
+    ws = s.split(); sp = size * 0.22; wid = [c.text_extents(w)[4] for w in ws]; tot = sum(wid) + sp * (len(ws) - 1)
+    k = min(1.0, maxw / max(1, tot)); c.save(); c.translate(cx, y); c.rotate(rot); c.scale(k, k); x = -tot / 2
+    for w, wd in zip(ws, wid):
+        text(c, w, x + 10, 12, size, INK, font='Anton', anchor='l', stroke=INK, sw=size * 0.16)   # drop shadow
+        text(c, w, x, 0, size, col, font='Anton', anchor='l', stroke=INK, sw=size * 0.13); x += wd + sp
+    c.restore()
+
+def hook_cover(out, top, big, prop='bulb', n=1, recent=()):
+    """draw a cover -> its look"""
+    look = pick_look(recent, n); place, side, pal, tint, tilt = look.split('.')
+    c1, c2, c3 = PALETTES[pal]; rot = {'l': -0.035, 'n': 0.0, 'r': 0.035}[tilt]; t = 1.3
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    bg(c, t)
+    if TINTS[tint]: c.set_source_rgba(*hexc(TINTS[tint], 0.13)); c.paint()
+    # the brain and its prop
+    by = 1390 if place == 'top' else 590; bx = {'left': 430, 'center': 540, 'right': 650}[side]
+    px, py = {'left': (870, by - 260), 'center': (880, by - 330), 'right': (210, by - 260)}[side]
+    draw_prop(c, prop if prop in PROPS2 else 'bulb', px, py, 1.0 if side == 'center' else 1.1, t)
+    c.save()
+    if side == 'right': c.translate(bx, 0); c.scale(-1, 1); c.translate(-bx, 0)
+    brain(c, bx, by, 1.38 if side != 'center' else 1.3, t, 'happy', 'point', look=(1, -0.3), talk=0)
+    c.restore()
+    # the hook, as big as it fits
+    bigw = (big or '').upper().split(); top = (top or '').upper()
+    lines = [' '.join(bigw)]
+    if len(bigw) >= 2 and len(lines[0]) > 8:   # two lines of about the same length
+        k = min(range(1, len(bigw)), key=lambda i: max(len(' '.join(bigw[:i])), len(' '.join(bigw[i:])))); lines = [' '.join(bigw[:k]), ' '.join(bigw[k:])]
+    y0 = 250 if place == 'top' else 1080
+    if top: _words(c, top, W / 2, y0, 900, 190, c1, rot); y0 += 270
+    for k, ln in enumerate(lines): _words(c, ln, W / 2, y0 + k * 280, 940, 300, (c2, c3)[k % 2], rot)
+    if n: pill(c, f'BRAIN FACT #{n}', W / 2, 1830 if place == 'top' else 110, 50, PURPLE)
     surf.write_to_png(out); return look
+
+def cover(ep_path, vo_dir, out, n=1, recent=()):
+    """the thumbnail of a v2 episode: its hook + the brain with the first prop of the video -> the look"""
+    ep = json.load(open(ep_path)); h = ep.get('hook', {})
+    prop = next((a.get('prop') for b in ep.get('beats', []) for a in b.get('show', []) if a.get('do') == 'prop' and a.get('prop')), 'bulb')
+    return hook_cover(out, h.get('top', ''), h.get('big', '') or ep.get('title', ''), prop, n, recent)
 
 if __name__ == '__main__':
     if sys.argv[1] == 'part': _part(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6])

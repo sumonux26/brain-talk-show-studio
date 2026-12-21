@@ -1,5 +1,6 @@
 """Drawing kit for the Brain Talk Show look: the brain characters, props and text helpers (cairo, 1080x1920)."""
 import math
+import numpy as np
 import cairocffi as cairo
 
 W, H = 1080, 1920

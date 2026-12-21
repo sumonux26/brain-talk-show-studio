@@ -168,6 +168,21 @@ def queue_thumb(st, iid, vid, thumb, title=''):
     except Exception as e: log('thumbnail store failed:', str(e)[:200]); return
     st.setdefault('thumb_todo', []).append({'vid': vid, 'url': url, 'at': now().isoformat(), 'tries': 0, 'title': title[:60]})
 
+def redo_thumbs(st):
+    """new covers for videos already on YouTube: assets/thumbs/redo.json {video id: look}, the picture is assets/thumbs/<id>.jpg.
+    Each video is queued once (st['thumb_redo']); a queued one gets the new picture."""
+    f = os.path.join(ROOT, 'assets', 'thumbs', 'redo.json')
+    if not os.path.exists(f): return
+    done = st.setdefault('thumb_redo', [])
+    titles = {p.get('youtube'): p.get('title', '') for p in st.get('posted', [])}
+    for vid, look in json.load(open(f)).items():
+        if vid in done: continue
+        done.append(vid); st.setdefault('cover_used', []).append(look)
+        url = f'https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/{vid}.jpg'
+        old = [t for t in st.setdefault('thumb_todo', []) if t['vid'] == vid]
+        if old: old[0]['url'] = url; continue
+        st['thumb_todo'].append({'vid': vid, 'url': url, 'at': (now() - dt.timedelta(minutes=16)).isoformat(), 'tries': 0, 'title': titles.get(vid, '')[:60]})
+
 def do_thumbs(st):
     if not st.get('thumb_todo') or not UPL.yt_enabled(): return
     left = []
@@ -225,9 +240,11 @@ def make_video_v2(st, iid):
         return
     if not it.get('series_n'): st['series_n'] = st.get('series_n', 0) + 1; it['series_n'] = st['series_n']
     it.update(stage='preview', video=out, duration=round(total, 1))
-    recent = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('thumb_look') and v is not it][-2:]
+    recent = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('thumb_look') and v is not it]
+    recent = [r for r in st.get('cover_used', []) if r not in recent] + recent   # every look ever used, oldest first
     try:
         th = os.path.join(d, 'thumb.png'); it['thumb_look'] = show.cover(ep_path, vo, th, it['series_n'], recent); it['thumb'] = th
+        st.setdefault('cover_used', []).append(it['thumb_look'])
         it['thumb_url'] = publish.public_url(th, f'th_{iid}.png')       # this runner's disk is gone by the time it is posted
     except Exception as e: log('cover failed:', str(e)[:200])
     try: it['video_url'] = publish.public_url(out, f'v_{iid}.mp4')
@@ -391,7 +408,7 @@ def main():
     if not st.get('tg_chat'):
         log('waiting for the owner to send /start in Telegram'); save(st); return
     try:
-        if not st['paused']: do_thumbs(st); save(st)
+        if not st['paused']: redo_thumbs(st); do_thumbs(st); save(st)
         if not st['paused'] and DRAFT:
             fb_resched_drafts(st); save(st)
             for iid in open_items(st, ('preview', 'approved'))[:1]: publish_item(st, iid); save(st)
