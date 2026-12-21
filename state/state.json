@@ -2125,7 +2125,7 @@
    }
   },
   "20261221181649": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Spending on shared experiences, not things, as a couple",
    "pillar": "love",
    "created": "2026-12-21T18:16:49.186342+00:00",
@@ -2370,7 +2370,206 @@
    "thumb_look": "top.right.gwr.cheer.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221181649/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221181649.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221181649.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221181649.mp4",
+   "posted": {
+    "youtube": "7G4C1S9PRXQ",
+    "facebook": "1965475118222272"
+   }
+  },
+  "20261221182623": {
+   "stage": "approved",
+   "topic": "Tip-of-the-tongue moments",
+   "pillar": "weird",
+   "created": "2026-12-21T18:26:23.125149+00:00",
+   "script": {
+    "title": "Why Words Get Stuck on the Tip of Your Tongue",
+    "hook": {
+     "top": "Word stuck?",
+     "big": "Tip Of The Tongue"
+    },
+    "beats": [
+     {
+      "say": "Ever know a word, but cannot say it?",
+      "room": "none",
+      "show": [
+       {
+        "at": "word",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "cannot",
+        "do": "prop",
+        "prop": "puzzle_hard"
+       }
+      ]
+     },
+     {
+      "say": "Your brain found the meaning before the sound.",
+      "room": "none",
+      "show": [
+       {
+        "at": "meaning",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Scientists read rare word definitions to volunteers.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "volunteers",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "When people got stuck, researchers asked for clues.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "stuck",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "think"
+       },
+       {
+        "at": "clues",
+        "do": "say",
+        "who": "scientist",
+        "text": "First letter?"
+       }
+      ]
+     },
+     {
+      "say": "People guessed the correct first letter over half the time.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "guessed",
+        "do": "source",
+        "text": "Brown & McNeill 1966"
+       },
+       {
+        "at": "half",
+        "do": "number",
+        "value": "57%",
+        "label": "Correct first letter"
+       }
+      ]
+     },
+     {
+      "say": "They also knew the exact syllable count.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "knew",
+        "do": "yes",
+        "what": "man"
+       },
+       {
+        "at": "count",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Meaning and sound live in separate memory files.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "files",
+        "do": "prop",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Stress and fatigue can temporarily block that link.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "fatigue",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "First, stop forcing it and let your mind wander.",
+      "room": "none",
+      "show": [
+       {
+        "at": "wander",
+        "do": "check",
+        "text": "Take a break",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "Next, silently run through alphabet letters for clues.",
+      "room": "none",
+      "show": [
+       {
+        "at": "alphabet",
+        "do": "check",
+        "text": "Say the ABCs",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "What word always gets stuck for you? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "stuck",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Ever have a word on the tip of your tongue? Your brain actually stores word meanings separately from their sounds. Study: Brown & McNeill, 1966, Journal of Verbal Learning and Verbal Behavior.",
+    "tags": [
+     "brain facts",
+     "tip of the tongue",
+     "psychology",
+     "memory",
+     "neuroscience",
+     "science facts",
+     "human brain",
+     "learning",
+     "cognitive science"
+    ],
+    "pillar": "weird",
+    "topic": "Tip-of-the-tongue moments",
+    "v": 2,
+    "theme": "yellow"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 4,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221182623/video.mp4",
+   "duration": 39.6,
+   "thumb_look": "top.left.wrg.shrug.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221182623/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221182623.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221182623.mp4"
   }
  },
  "used_topics": [
@@ -2392,7 +2591,8 @@
   "stress-a-walk-in-nature-reduces-rumination-brat",
   "family-regular-family-dinners-and-kids-wellbein",
   "focus-short-breaks-restore-focus",
-  "love-spending-on-shared-experiences-not-thing"
+  "love-spending-on-shared-experiences-not-thing",
+  "weird-tip-of-the-tongue-moments"
  ],
  "posted": [
   {
@@ -2556,11 +2756,20 @@
    "at": "2026-12-21T18:15:02.623802+00:00",
    "youtube": "_SjJJUdoqaA",
    "facebook": "2709626086221791"
+  },
+  {
+   "id": "20261221181649",
+   "topic": "Spending on shared experiences, not things, as a couple",
+   "pillar": "love",
+   "title": "Why Shared Experiences Keep Couples Happier Than Gifts",
+   "at": "2026-12-21T18:24:39.435516+00:00",
+   "youtube": "7G4C1S9PRXQ",
+   "facebook": "1965475118222272"
   }
  ],
  "paused": false,
- "turn": 19,
- "last_pillar": "love",
+ "turn": 20,
+ "last_pillar": "weird",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -2569,14 +2778,14 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-21T18:15:02.623782+00:00",
+ "last_post_at": "2026-12-21T18:24:39.435498+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
    "vid": "6J0_2dY1ujM",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/6J0_2dY1ujM.jpg",
-   "at": "2026-12-21T18:04:26.498409+00:00",
-   "tries": 3,
+   "at": "2026-12-21T18:24:24.307831+00:00",
+   "tries": 4,
    "title": "Why People Love Your Compliments More Than You Expect",
    "err": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video that you are trying to insert a thumbnail image for cannot be found. Check the value of the request's \\u003ccode\\u003evideoId\\u003c/code\\u003e parameter to ensure that it is correct.\",\n    \"errors\": [\n      {\n        \"message\": \"The video tha"
   },
@@ -2633,6 +2842,13 @@
    "at": "2026-12-21T18:14:46.753396+00:00",
    "tries": 0,
    "title": "Why Short Breaks Instantly Restore Your Focus"
+  },
+  {
+   "vid": "7G4C1S9PRXQ",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221181649.jpg",
+   "at": "2026-12-21T18:24:29.534893+00:00",
+   "tries": 0,
+   "title": "Why Shared Experiences Keep Couples Happier Than Gifts"
   }
  ],
  "thumb_redo": [
@@ -2672,7 +2888,8 @@
   "bottom.left.gwr.cream.l",
   "bottom.left.gwr.shrug.r",
   "top.center.wgr.point.r",
-  "top.right.gwr.cheer.n"
+  "top.right.gwr.cheer.n",
+  "top.left.wrg.shrug.l"
  ],
- "series_n": 3
+ "series_n": 4
 }
