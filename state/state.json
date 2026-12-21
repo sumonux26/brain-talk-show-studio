@@ -2797,8 +2797,8 @@
   {
    "vid": "6J0_2dY1ujM",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/6J0_2dY1ujM.jpg",
-   "at": "2026-12-21T19:44:31.308922+00:00",
-   "tries": 8,
+   "at": "2026-12-21T20:04:27.567702+00:00",
+   "tries": 9,
    "title": "Why People Love Your Compliments More Than You Expect",
    "err": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video that you are trying to insert a thumbnail image for cannot be found. Check the value of the request's \\u003ccode\\u003evideoId\\u003c/code\\u003e parameter to ensure that it is correct.\",\n    \"errors\": [\n      {\n        \"message\": \"The video tha"
   },
