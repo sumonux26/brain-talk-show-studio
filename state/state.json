@@ -2377,7 +2377,7 @@
    }
   },
   "20261221182623": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Tip-of-the-tongue moments",
    "pillar": "weird",
    "created": "2026-12-21T18:26:23.125149+00:00",
@@ -2569,7 +2569,11 @@
    "thumb_look": "top.left.wrg.shrug.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221182623/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221182623.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221182623.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221182623.mp4",
+   "posted": {
+    "youtube": "1cYE_pLy5Rk",
+    "facebook": "1159904960348685"
+   }
   }
  },
  "used_topics": [
@@ -2765,6 +2769,15 @@
    "at": "2026-12-21T18:24:39.435516+00:00",
    "youtube": "7G4C1S9PRXQ",
    "facebook": "1965475118222272"
+  },
+  {
+   "id": "20261221182623",
+   "topic": "Tip-of-the-tongue moments",
+   "pillar": "weird",
+   "title": "Why Words Get Stuck on the Tip of Your Tongue",
+   "at": "2026-12-21T18:35:19.501865+00:00",
+   "youtube": "1cYE_pLy5Rk",
+   "facebook": "1159904960348685"
   }
  ],
  "paused": false,
@@ -2778,7 +2791,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-21T18:24:39.435498+00:00",
+ "last_post_at": "2026-12-21T18:35:19.501849+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -2839,16 +2852,24 @@
   {
    "vid": "_SjJJUdoqaA",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221180426.jpg",
-   "at": "2026-12-21T18:14:46.753396+00:00",
+   "at": "2026-12-21T20:20:06.223893+00:00",
    "tries": 0,
-   "title": "Why Short Breaks Instantly Restore Your Focus"
+   "title": "Why Short Breaks Instantly Restore Your Focus",
+   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
   },
   {
    "vid": "7G4C1S9PRXQ",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221181649.jpg",
-   "at": "2026-12-21T18:24:29.534893+00:00",
+   "at": "2026-12-21T20:20:06.223910+00:00",
    "tries": 0,
    "title": "Why Shared Experiences Keep Couples Happier Than Gifts"
+  },
+  {
+   "vid": "1cYE_pLy5Rk",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221182623.jpg",
+   "at": "2026-12-21T18:35:10.511178+00:00",
+   "tries": 0,
+   "title": "Why Words Get Stuck on the Tip of Your Tongue"
   }
  ],
  "thumb_redo": [
