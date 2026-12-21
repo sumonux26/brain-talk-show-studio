@@ -1889,7 +1889,7 @@
    }
   },
   "20261221180426": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Short breaks restore focus",
    "pillar": "focus",
    "created": "2026-12-21T18:04:26.530723+00:00",
@@ -2118,7 +2118,259 @@
    "thumb_look": "top.center.wgr.point.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221180426/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221180426.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221180426.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221180426.mp4",
+   "posted": {
+    "youtube": "_SjJJUdoqaA",
+    "facebook": "2709626086221791"
+   }
+  },
+  "20261221181649": {
+   "stage": "approved",
+   "topic": "Spending on shared experiences, not things, as a couple",
+   "pillar": "love",
+   "created": "2026-12-21T18:16:49.186342+00:00",
+   "script": {
+    "title": "Why Shared Experiences Keep Couples Happier Than Gifts",
+    "hook": {
+     "top": "Gifts vs Dates",
+     "big": "What Couples Need"
+    },
+    "beats": [
+     {
+      "say": "Do gifts or shared dates make couples happier?",
+      "room": "none",
+      "show": [
+       {
+        "at": "gifts",
+        "do": "prop",
+        "prop": "gift"
+       },
+       {
+        "at": "happier",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "In studies, shared experiences beat buying things.",
+      "room": "none",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Caprariello & Reis, 2013"
+       },
+       {
+        "at": "experiences",
+        "do": "yes",
+        "what": "heart"
+       },
+       {
+        "at": "things",
+        "do": "no",
+        "what": "gift"
+       }
+      ]
+     },
+     {
+      "say": "Researchers tracked couples choosing gifts or joint outings.",
+      "room": "park",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "choosing",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "Some bought fancy gadgets and new clothes.",
+      "room": "park",
+      "show": [
+       {
+        "at": "bought",
+        "do": "prop",
+        "prop": "phone"
+       },
+       {
+        "at": "clothes",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "hold"
+       }
+      ]
+     },
+     {
+      "say": "Others spent money on a shared walk together.",
+      "room": "park",
+      "show": [
+       {
+        "at": "spent",
+        "do": "leave",
+        "who": "scientist"
+       },
+       {
+        "at": "walk",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "wave"
+       },
+       {
+        "at": "together",
+        "do": "equal"
+       }
+      ]
+     },
+     {
+      "say": "Shared activities built much stronger emotional closeness.",
+      "room": "park",
+      "show": [
+       {
+        "at": "built",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "closeness",
+        "do": "meter",
+        "label": "Closeness",
+        "from": 40,
+        "to": 85,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Novel things fade, but shared memories last longer.",
+      "room": "park",
+      "show": [
+       {
+        "at": "fade",
+        "do": "prop",
+        "prop": "star"
+       },
+       {
+        "at": "longer",
+        "do": "party"
+       }
+      ]
+     },
+     {
+      "say": "Joint experiences become part of your couple story.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Joint",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "couple",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "story",
+        "do": "think",
+        "who": "woman",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "They help you talk and laugh together.",
+      "room": "home",
+      "show": [
+       {
+        "at": "talk",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "laugh",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Plan a simple weekend walk together.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Plan",
+        "do": "check",
+        "text": "Weekend walk",
+        "prop": "calendar"
+       }
+      ]
+     },
+     {
+      "say": "Cook a new dinner together tonight.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Cook",
+        "do": "check",
+        "text": "Cook dinner",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "What shared memory brought you closer? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "closer",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     }
+    ],
+    "description": "Spending money on experiences rather than material items creates deeper bonds for couples. Shared moments build lasting connection and shared stories. Study: Caprariello & Reis, 2013, Journal of Personality and Social Psychology.",
+    "tags": [
+     "relationships",
+     "couples",
+     "psychology",
+     "dating tips",
+     "happiness",
+     "science",
+     "love",
+     "experiences",
+     "connection"
+    ],
+    "pillar": "love",
+    "topic": "Spending on shared experiences, not things, as a couple",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 3,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221181649/video.mp4",
+   "duration": 41.6,
+   "thumb_look": "top.right.gwr.cheer.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221181649/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221181649.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221181649.mp4"
   }
  },
  "used_topics": [
@@ -2139,7 +2391,8 @@
   "love-how-you-react-to-your-partner-s-good-new",
   "stress-a-walk-in-nature-reduces-rumination-brat",
   "family-regular-family-dinners-and-kids-wellbein",
-  "focus-short-breaks-restore-focus"
+  "focus-short-breaks-restore-focus",
+  "love-spending-on-shared-experiences-not-thing"
  ],
  "posted": [
   {
@@ -2294,11 +2547,20 @@
    "at": "2026-12-21T06:54:41.430961+00:00",
    "youtube": "xgHmZ_hWdfI",
    "facebook": "29420367247643877"
+  },
+  {
+   "id": "20261221180426",
+   "topic": "Short breaks restore focus",
+   "pillar": "focus",
+   "title": "Why Short Breaks Instantly Restore Your Focus",
+   "at": "2026-12-21T18:15:02.623802+00:00",
+   "youtube": "_SjJJUdoqaA",
+   "facebook": "2709626086221791"
   }
  ],
  "paused": false,
- "turn": 18,
- "last_pillar": "focus",
+ "turn": 19,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -2307,7 +2569,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-21T06:54:41.430944+00:00",
+ "last_post_at": "2026-12-21T18:15:02.623782+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -2364,6 +2626,13 @@
    "tries": 0,
    "title": "Why Family Dinners Protect Kids' Mental Health",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
+  },
+  {
+   "vid": "_SjJJUdoqaA",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221180426.jpg",
+   "at": "2026-12-21T18:14:46.753396+00:00",
+   "tries": 0,
+   "title": "Why Short Breaks Instantly Restore Your Focus"
   }
  ],
  "thumb_redo": [
@@ -2402,7 +2671,8 @@
   "top.center.wrg.mint.l",
   "bottom.left.gwr.cream.l",
   "bottom.left.gwr.shrug.r",
-  "top.center.wgr.point.r"
+  "top.center.wgr.point.r",
+  "top.right.gwr.cheer.n"
  ],
- "series_n": 2
+ "series_n": 3
 }
