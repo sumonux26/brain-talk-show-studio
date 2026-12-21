@@ -41,5 +41,6 @@
   ]
  },
  "style": "v2",
- "voice_speed": 0.88
+ "voice_speed": 0.88,
+ "long_weekday": 6
 }
