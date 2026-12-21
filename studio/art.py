@@ -75,9 +75,17 @@ def check_row(c, x, y, icon_fn, label, q, ok):
     if ok > 0: badge(c, 320, 0, back(ok / 0.3) * 0.9, True)
     c.restore()
 
+# one soft colour per topic: the video background and its thumbnail share it
+THEMES = {'cream': ('#FFF1D6', '#FFD2B0'), 'pink': ('#FFE8EF', '#FFB9CD'), 'blue': ('#E8F2FF', '#B3D2FF'), 'green': ('#EAF8E7', '#B5E3B0'),
+          'peach': ('#FFEEDF', '#FFC29E'), 'lilac': ('#F1EBFF', '#CBB9FF'), 'yellow': ('#FFF8D6', '#FFE07D')}
+TOPIC_THEME = {'love': 'pink', 'focus': 'blue', 'memory': 'blue', 'money': 'green', 'family': 'peach', 'people': 'peach',
+               'stress': 'lilac', 'habits': 'lilac', 'myth': 'yellow', 'weird': 'yellow'}
+THEME = ['cream']
+def set_theme(pillar): THEME[0] = TOPIC_THEME.get(pillar, 'cream'); return THEME[0]
+
 def bg(c, t):
-    g = cairo.RadialGradient(W / 2, H * 0.42, 100, W / 2, H * 0.5, H * 0.75)
-    g.add_color_stop_rgba(0, *hexc('#FFF1D6')); g.add_color_stop_rgba(1, *hexc('#FFD2B0')); c.set_source(g); c.paint()
+    g = cairo.RadialGradient(W / 2, H * 0.42, 100, W / 2, H * 0.5, H * 0.75); a, b = THEMES[THEME[0]]
+    g.add_color_stop_rgba(0, *hexc(a)); g.add_color_stop_rgba(1, *hexc(b)); c.set_source(g); c.paint()
     c.save(); c.translate(W / 2, 900); c.rotate(t * 0.05)
     for q in range(22):
         a0 = q / 22 * 2 * math.pi; c.move_to(0, 0); c.arc(0, 0, 2400, a0, a0 + math.pi / 22); c.close_path(); c.set_source_rgba(1, 1, 1, 0.22); c.fill()

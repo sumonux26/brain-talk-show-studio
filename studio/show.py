@@ -27,7 +27,7 @@ def norm_word(w): return re.sub(r"[^a-z0-9%'-]", '', w.lower())
 # ------------------------------------------------------------------ timeline
 class Show:
     def __init__(self, ep, vo_dir):
-        self.ep = ep; B = ep['beats']
+        self.ep = ep; B = ep['beats']; art.THEME[0] = ep.get('theme', 'cream')
         self.aud = [sf.read(os.path.join(vo_dir, f'{i:02d}.wav'))[0].astype(np.float32) for i in range(len(B))]
         t = 0.05; self.beats = []
         for i, b in enumerate(B):
@@ -136,6 +136,8 @@ class Show:
     def draw_scene(self, c, si, t):
         sc = self.scenes[si]; acts = [a for a in sc['acts'] if a['t'] <= t]; talk = self.talk(t)
         draw_room(c, sc['room'], t)
+        if sc['room'] != 'none' and art.THEME[0] != 'cream':   # the room takes on the video's colour too
+            c.save(); c.set_operator(cairo.OPERATOR_HSL_COLOR); c.set_source_rgba(*hexc(art.THEMES[art.THEME[0]][1], 0.55)); c.paint(); c.restore()
         last = lambda kind: [a for a in acts if a['do'] == kind]
         for a in last('source')[-1:]: pill(c, str(a.get('text', ''))[:34].upper(), W / 2, 380, 36, BLUE, scale=pop(t, a['t'], 0.35))
         # party, sleep
@@ -321,11 +323,11 @@ def render(ep_path, vo_dir, out, parts=None):
     return show.T
 
 # the cover: the hook in big coloured words + the big host brain with the video's first prop.
-# a look = text place x brain side x word colours x background tint x tilt = 2 x 3 x 3 x 4 x 3 = 216 looks, each used once
+# the background is the video's topic colour (art.THEME). a look = text place x brain side x word colours x brain pose x tilt = 2 x 3 x 3 x 4 x 3 = 216 looks, each used once
 PLACES, SIDES, TILTS = ('top', 'bottom'), ('left', 'center', 'right'), ('l', 'n', 'r')
 PALETTES = {'wgr': ('#FFFFFF', GOLD, RED), 'wrg': ('#FFFFFF', RED, GOLD), 'gwr': (GOLD, '#FFFFFF', RED)}
-TINTS = {'cream': None, 'pink': RED, 'blue': BLUE, 'mint': GREEN}
-COVER_LOOKS = [f'{p}.{sd}.{pl}.{tn}.{tl}' for p in PLACES for sd in SIDES for pl in PALETTES for tn in TINTS for tl in TILTS]
+POSES = {'point': ('happy', 'point'), 'wave': ('happy', 'wave'), 'cheer': ('proud', 'cheer'), 'shrug': ('shock', 'shrug')}
+COVER_LOOKS = [f'{p}.{sd}.{pl}.{po}.{tl}' for p in PLACES for sd in SIDES for pl in PALETTES for po in POSES for tl in TILTS]
 
 def pick_look(used, n=1):
     used = [u for u in used if u]; free = [k for k in COVER_LOOKS if k not in set(used)] or list(COVER_LOOKS)
@@ -345,20 +347,20 @@ def _words(c, s, cx, y, maxw, size, col, rot):
         text(c, w, x, 0, size, col, font='Anton', anchor='l', stroke=INK, sw=size * 0.13); x += wd + sp
     c.restore()
 
-def hook_cover(out, top, big, prop='bulb', n=1, recent=()):
+def hook_cover(out, top, big, prop='bulb', n=1, recent=(), theme=None):
     """draw a cover -> its look"""
-    look = pick_look(recent, n); place, side, pal, tint, tilt = look.split('.')
+    if theme: art.THEME[0] = theme
+    look = pick_look(recent, n); place, side, pal, pose, tilt = look.split('.'); mood, arms = POSES.get(pose, ('happy', 'point'))
     c1, c2, c3 = PALETTES[pal]; rot = {'l': -0.035, 'n': 0.0, 'r': 0.035}[tilt]; t = 1.3
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf); c.set_line_join(cairo.LINE_JOIN_ROUND)
     bg(c, t)
-    if TINTS[tint]: c.set_source_rgba(*hexc(TINTS[tint], 0.13)); c.paint()
     # the brain and its prop
     by = 1390 if place == 'top' else 590; bx = {'left': 430, 'center': 540, 'right': 650}[side]
     px, py = {'left': (870, by - 260), 'center': (880, by - 330), 'right': (210, by - 260)}[side]
     draw_prop(c, prop if prop in PROPS2 else 'bulb', px, py, 1.0 if side == 'center' else 1.1, t)
     c.save()
     if side == 'right': c.translate(bx, 0); c.scale(-1, 1); c.translate(-bx, 0)
-    brain(c, bx, by, 1.38 if side != 'center' else 1.3, t, 'happy', 'point', look=(1, -0.3), talk=0)
+    brain(c, bx, by, 1.38 if side != 'center' else 1.3, t, mood, arms, look=(1, -0.3), talk=0)
     c.restore()
     # the hook, as big as it fits
     bigw = (big or '').upper().split(); top = (top or '').upper()
@@ -375,7 +377,7 @@ def cover(ep_path, vo_dir, out, n=1, recent=()):
     """the thumbnail of a v2 episode: its hook + the brain with the first prop of the video -> the look"""
     ep = json.load(open(ep_path)); h = ep.get('hook', {})
     prop = next((a.get('prop') for b in ep.get('beats', []) for a in b.get('show', []) if a.get('do') == 'prop' and a.get('prop')), 'bulb')
-    return hook_cover(out, h.get('top', ''), h.get('big', '') or ep.get('title', ''), prop, n, recent)
+    return hook_cover(out, h.get('top', ''), h.get('big', '') or ep.get('title', ''), prop, n, recent, ep.get('theme', 'cream'))
 
 if __name__ == '__main__':
     if sys.argv[1] == 'part': _part(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), sys.argv[6])

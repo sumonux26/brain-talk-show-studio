@@ -227,6 +227,7 @@ def make_video_v2(st, iid):
     import show
     it = st['items'][iid]; ep = it['script']
     d = os.path.join(WORK, iid); os.makedirs(d, exist_ok=True)
+    import art; ep['theme'] = art.TOPIC_THEME.get(it.get('pillar', ''), 'cream')   # one soft colour per topic, video and cover
     ep_path = os.path.join(d, 'ep.json'); json.dump(ep, open(ep_path, 'w'), indent=1, ensure_ascii=False)
     vo, out = os.path.join(d, 'vo'), os.path.join(d, 'video.mp4')
     log('voice v2'); show.synth(ep, vo, CFG.get('voice', 'af_heart'), speed=CFG.get('voice_speed', 0.88))
