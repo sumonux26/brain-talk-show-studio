@@ -2867,9 +2867,10 @@
   {
    "vid": "1cYE_pLy5Rk",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221182623.jpg",
-   "at": "2026-12-21T18:35:10.511178+00:00",
+   "at": "2026-12-21T20:39:27.969957+00:00",
    "tries": 0,
-   "title": "Why Words Get Stuck on the Tip of Your Tongue"
+   "title": "Why Words Get Stuck on the Tip of Your Tongue",
+   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
   }
  ],
  "thumb_redo": [
