@@ -1887,6 +1887,238 @@
     "youtube": "xgHmZ_hWdfI",
     "facebook": "29420367247643877"
    }
+  },
+  "20261221180426": {
+   "stage": "approved",
+   "topic": "Short breaks restore focus",
+   "pillar": "focus",
+   "created": "2026-12-21T18:04:26.530723+00:00",
+   "script": {
+    "title": "Why Short Breaks Instantly Restore Your Focus",
+    "hook": {
+     "top": "Losing focus?",
+     "big": "Take a micro break"
+    },
+    "beats": [
+     {
+      "say": "Can working without stopping actually hurt your focus?",
+      "room": "none",
+      "show": [
+       {
+        "at": "focus",
+        "do": "prop",
+        "prop": "clock"
+       },
+       {
+        "at": "hurt",
+        "do": "no"
+       }
+      ]
+     },
+     {
+      "say": "In studies, tiny pauses help your mind stay sharp.",
+      "room": "none",
+      "show": [
+       {
+        "at": "sharp",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "pauses",
+        "do": "yes"
+       }
+      ]
+     },
+     {
+      "say": "Scientists tested college students on a long visual task.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "students",
+        "do": "enter",
+        "who": "teen"
+       },
+       {
+        "at": "task",
+        "do": "prop",
+        "prop": "test"
+       }
+      ]
+     },
+     {
+      "say": "One group worked continuously without any interruption.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "worked",
+        "do": "mood",
+        "who": "teen",
+        "mood": "sad",
+        "pose": "idle"
+       },
+       {
+        "at": "interruption",
+        "do": "source",
+        "text": "Ariga & Lleras 2011"
+       }
+      ]
+     },
+     {
+      "say": "Another group took brief breaks during the task.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Another",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "breaks",
+        "do": "jump",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "The group with no pause saw performance drop fast.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "pause",
+        "do": "mood",
+        "who": "teen",
+        "mood": "sad",
+        "pose": "shrug"
+       },
+       {
+        "at": "drop",
+        "do": "meter",
+        "label": "Focus level",
+        "from": 80,
+        "to": 30,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "But students with short breaks stayed completely alert.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "short",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "alert",
+        "do": "meter",
+        "label": "Focus level",
+        "from": 80,
+        "to": 80,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Constant attention leads your brain to ignore steady signals.",
+      "room": "none",
+      "show": [
+       {
+        "at": "brain",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "ignore",
+        "do": "no"
+       }
+      ]
+     },
+     {
+      "say": "Quick mental switches reset your focus system instantly.",
+      "room": "none",
+      "show": [
+       {
+        "at": "reset",
+        "do": "prop",
+        "prop": "trophy"
+       },
+       {
+        "at": "focus",
+        "do": "yes"
+       }
+      ]
+     },
+     {
+      "say": "Step away from your desk every fifty minutes.",
+      "room": "none",
+      "show": [
+       {
+        "at": "fifty",
+        "do": "check",
+        "text": "Take pauses",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Rest your eyes and stretch for two minutes.",
+      "room": "none",
+      "show": [
+       {
+        "at": "stretch",
+        "do": "check",
+        "text": "Quick stretch",
+        "prop": "dumbbell"
+       }
+      ]
+     },
+     {
+      "say": "How often do you pause your work? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "often",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Discover why taking brief breaks during long tasks prevents mental fatigue and keeps your attention sharp. Learn how small pauses reset your cognitive focus. Study: Ariga & Lleras, 2011, Cognition.",
+    "tags": [
+     "focus",
+     "productivity",
+     "psychology",
+     "study habits",
+     "brain health",
+     "mental breaks",
+     "work tips",
+     "attention span",
+     "science facts",
+     "cognitive science"
+    ],
+    "pillar": "focus",
+    "topic": "Short breaks restore focus",
+    "v": 2,
+    "theme": "blue"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 2,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221180426/video.mp4",
+   "duration": 44.6,
+   "thumb_look": "top.center.wgr.point.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261221180426/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221180426.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221180426.mp4"
   }
  },
  "used_topics": [
@@ -1906,7 +2138,8 @@
   "weird-why-yawning-is-contagious",
   "love-how-you-react-to-your-partner-s-good-new",
   "stress-a-walk-in-nature-reduces-rumination-brat",
-  "family-regular-family-dinners-and-kids-wellbein"
+  "family-regular-family-dinners-and-kids-wellbein",
+  "focus-short-breaks-restore-focus"
  ],
  "posted": [
   {
@@ -2064,8 +2297,8 @@
   }
  ],
  "paused": false,
- "turn": 17,
- "last_pillar": "family",
+ "turn": 18,
+ "last_pillar": "focus",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -2080,8 +2313,8 @@
   {
    "vid": "6J0_2dY1ujM",
    "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/6J0_2dY1ujM.jpg",
-   "at": "2026-12-21T17:45:30.717875+00:00",
-   "tries": 2,
+   "at": "2026-12-21T18:04:26.498409+00:00",
+   "tries": 3,
    "title": "Why People Love Your Compliments More Than You Expect",
    "err": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video that you are trying to insert a thumbnail image for cannot be found. Check the value of the request's \\u003ccode\\u003evideoId\\u003c/code\\u003e parameter to ensure that it is correct.\",\n    \"errors\": [\n      {\n        \"message\": \"The video tha"
   },
@@ -2168,7 +2401,8 @@
   "top.right.gwr.pink.n",
   "top.center.wrg.mint.l",
   "bottom.left.gwr.cream.l",
-  "bottom.left.gwr.shrug.r"
+  "bottom.left.gwr.shrug.r",
+  "top.center.wgr.point.r"
  ],
- "series_n": 1
+ "series_n": 2
 }
