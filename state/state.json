@@ -1660,6 +1660,222 @@
     "youtube": "PW0djDJyoNM",
     "facebook": "1361480429436879"
    }
+  },
+  "20261221063945": {
+   "stage": "make",
+   "topic": "Regular family dinners and kids' wellbeing",
+   "pillar": "family",
+   "created": "2026-12-21T06:39:45.124281+00:00",
+   "script": {
+    "title": "Why Family Dinners Protect Kids' Mental Health",
+    "hook": {
+     "top": "Dinner Magic?",
+     "big": "Family Meals Count"
+    },
+    "beats": [
+     {
+      "say": "Could eating dinner together actually help your kids feel happier?",
+      "room": "none",
+      "show": [
+       {
+        "at": "dinner",
+        "do": "prop",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "Yes, large studies show frequent family meals protect teen mental health.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Yes",
+        "do": "yes"
+       },
+       {
+        "at": "protect",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Researchers tracked over twenty-six thousand teens across several years.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "tracked",
+        "do": "source",
+        "text": "Elgar et al. 2013"
+       }
+      ]
+     },
+     {
+      "say": "They asked how often families sat down together for evening meals.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "families",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "sat",
+        "do": "enter",
+        "who": "teen"
+       },
+       {
+        "at": "together",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Kids with regular dinners showed significantly fewer emotional and behavioral problems.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "Kids",
+        "do": "mood",
+        "who": "teen",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "fewer",
+        "do": "meter",
+        "label": "problems",
+        "from": 60,
+        "to": 25,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "They also reported higher daily life satisfaction and better emotional health.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "higher",
+        "do": "meter",
+        "label": "wellbeing",
+        "from": 40,
+        "to": 80,
+        "real": false
+       },
+       {
+        "at": "health",
+        "do": "prop",
+        "prop": "star"
+       }
+      ]
+     },
+     {
+      "say": "The food itself matters less than open, caring conversation without distractions.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "open",
+        "do": "say",
+        "who": "woman",
+        "text": "How was school?"
+       },
+       {
+        "at": "distractions",
+        "do": "prop",
+        "prop": "phone"
+       },
+       {
+        "at": "without",
+        "do": "no",
+        "what": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Sharing a table creates a predictable space where kids feel heard.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "creates",
+        "do": "say",
+        "who": "teen",
+        "text": "I made a friend!"
+       },
+       {
+        "at": "heard",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Aim to gather around the table three or four evenings weekly.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Aim",
+        "do": "check",
+        "text": "3-4 meals weekly",
+        "prop": "calendar"
+       }
+      ]
+     },
+     {
+      "say": "Keep all phones away so everyone can genuinely talk and listen.",
+      "room": "none",
+      "show": [
+       {
+        "at": "phones",
+        "do": "check",
+        "text": "put phones away",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "How many dinners did your family share this week? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "family",
+        "do": "prop",
+        "prop": "house"
+       },
+       {
+        "at": "Comment",
+        "do": "party"
+       }
+      ]
+     }
+    ],
+    "description": "Studies reveal that eating regular family meals can boost adolescents' emotional wellbeing. Learn why predictable dinner time matters for kids. Study: Elgar et al., 2013, Journal of Adolescent Health.",
+    "tags": [
+     "parenting",
+     "family dinner",
+     "child psychology",
+     "teen mental health",
+     "family habits",
+     "wellbeing",
+     "science backed",
+     "brain talk show",
+     "parenting tips"
+    ],
+    "pillar": "family",
+    "topic": "Regular family dinners and kids' wellbeing",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.8-flash",
+   "render_fail": 1
   }
  },
  "used_topics": [
@@ -1678,7 +1894,8 @@
   "family-comparing-siblings-hurts-both-kids",
   "weird-why-yawning-is-contagious",
   "love-how-you-react-to-your-partner-s-good-new",
-  "stress-a-walk-in-nature-reduces-rumination-brat"
+  "stress-a-walk-in-nature-reduces-rumination-brat",
+  "family-regular-family-dinners-and-kids-wellbein"
  ],
  "posted": [
   {
@@ -1827,8 +2044,8 @@
   }
  ],
  "paused": false,
- "turn": 16,
- "last_pillar": "stress",
+ "turn": 17,
+ "last_pillar": "family",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -1946,11 +2163,62 @@
   },
   {
    "vid": "PW0djDJyoNM",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261220182447.jpg",
+   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/PW0djDJyoNM.jpg",
    "at": "2026-12-21T06:39:24.182107+00:00",
    "tries": 0,
    "title": "How a Quick Nature Walk Calms Overthinking",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
+  },
+  {
+   "vid": "gXeuviqIrjU",
+   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/gXeuviqIrjU.jpg",
+   "at": "2026-12-21T08:24:45.120444+00:00",
+   "tries": 0,
+   "title": "Why Yawning Is Contagious (And What It Means)",
+   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
+  },
+  {
+   "vid": "X2C1b7aIWeE",
+   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/X2C1b7aIWeE.jpg",
+   "at": "2026-12-21T08:24:45.120465+00:00",
+   "tries": 0,
+   "title": "How You React to Good News Predicts Your Relationship's Futu"
   }
+ ],
+ "thumb_redo": [
+  "rJXDk0-X6aE",
+  "JdGCpjxq5VQ",
+  "bW1VK7Osz1Y",
+  "UQ0kcXEa5zU",
+  "SExdCNs4Olc",
+  "qdTymghMY-U",
+  "6J0_2dY1ujM",
+  "ZEFzUjLLu4I",
+  "5R-lyMKMriU",
+  "jen8slu6ZFo",
+  "fGySoJOPHKY",
+  "7Cux9zBWgQk",
+  "VYRXqV6BUYU",
+  "gXeuviqIrjU",
+  "X2C1b7aIWeE",
+  "PW0djDJyoNM"
+ ],
+ "cover_used": [
+  "bottom.left.gwr.mint.r",
+  "top.center.wgr.cream.r",
+  "top.right.gwr.blue.n",
+  "top.left.wrg.mint.l",
+  "bottom.center.wgr.cream.r",
+  "bottom.right.gwr.mint.n",
+  "top.right.wrg.cream.l",
+  "top.center.wgr.blue.r",
+  "bottom.left.wrg.pink.n",
+  "top.right.gwr.cream.n",
+  "top.center.wrg.blue.l",
+  "bottom.center.wgr.pink.r",
+  "bottom.left.wrg.cream.n",
+  "top.right.gwr.pink.n",
+  "top.center.wrg.mint.l",
+  "bottom.left.gwr.cream.l"
  ]
 }
