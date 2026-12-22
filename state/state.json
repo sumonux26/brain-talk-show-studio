@@ -2793,78 +2793,7 @@
  ],
  "last_post_at": "2026-12-21T18:35:19.501849+00:00",
  "fb_resched_done": true,
- "thumb_todo": [
-  {
-   "vid": "5R-lyMKMriU",
-   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/5R-lyMKMriU.jpg",
-   "at": "2026-12-22T17:09:56.596239+00:00",
-   "tries": 1,
-   "title": "How the First 3 Minutes Can Save Your Relationship",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "VYRXqV6BUYU",
-   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/VYRXqV6BUYU.jpg",
-   "at": "2026-12-22T17:09:56.596257+00:00",
-   "tries": 1,
-   "title": "Why Comparing Kids Backfires (And What to Do Instead)",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "PW0djDJyoNM",
-   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/PW0djDJyoNM.jpg",
-   "at": "2026-12-22T17:09:56.596262+00:00",
-   "tries": 0,
-   "title": "How a Quick Nature Walk Calms Overthinking",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "gXeuviqIrjU",
-   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/gXeuviqIrjU.jpg",
-   "at": "2026-12-22T17:09:56.596264+00:00",
-   "tries": 0,
-   "title": "Why Yawning Is Contagious (And What It Means)",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "X2C1b7aIWeE",
-   "url": "https://raw.githubusercontent.com/sumonux26/brain-talk-show-studio/main/assets/thumbs/X2C1b7aIWeE.jpg",
-   "at": "2026-12-22T17:09:56.596267+00:00",
-   "tries": 0,
-   "title": "How You React to Good News Predicts Your Relationship's Futu"
-  },
-  {
-   "vid": "xgHmZ_hWdfI",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221063945.jpg",
-   "at": "2026-12-22T17:09:56.596270+00:00",
-   "tries": 0,
-   "title": "Why Family Dinners Protect Kids' Mental Health",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "_SjJJUdoqaA",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221180426.jpg",
-   "at": "2026-12-22T17:09:56.596273+00:00",
-   "tries": 0,
-   "title": "Why Short Breaks Instantly Restore Your Focus",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "7G4C1S9PRXQ",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221181649.jpg",
-   "at": "2026-12-22T17:09:56.596275+00:00",
-   "tries": 0,
-   "title": "Why Shared Experiences Keep Couples Happier Than Gifts"
-  },
-  {
-   "vid": "1cYE_pLy5Rk",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221182623.jpg",
-   "at": "2026-12-22T17:09:56.596277+00:00",
-   "tries": 0,
-   "title": "Why Words Get Stuck on the Tip of Your Tongue",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  }
- ],
+ "thumb_todo": [],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
