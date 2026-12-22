@@ -2993,7 +2993,7 @@
    }
   },
   "20261222182928": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Yelling at teenagers backfires (Wang & Kenny, 2014)",
    "pillar": "family",
    "created": "2026-12-22T18:29:28.083942+00:00",
@@ -3175,7 +3175,11 @@
    "thumb_look": "top.right.wrg.point.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222182928/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222182928.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222182928.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222182928.mp4",
+   "posted": {
+    "youtube": "w9qfrbYmp-8",
+    "facebook": "1142582235445558"
+   }
   }
  },
  "used_topics": [
@@ -3401,6 +3405,15 @@
    "at": "2026-12-22T18:24:36.805421+00:00",
    "youtube": "l8CNBZAmb4k",
    "facebook": "29817392904580999"
+  },
+  {
+   "id": "20261222182928",
+   "topic": "Yelling at teenagers backfires (Wang & Kenny, 2014)",
+   "pillar": "family",
+   "title": "Why Yelling at Teenagers Backfires",
+   "at": "2026-12-22T18:44:42.297096+00:00",
+   "youtube": "w9qfrbYmp-8",
+   "facebook": "1142582235445558"
   }
  ],
  "paused": false,
@@ -3414,22 +3427,30 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-22T18:24:36.805403+00:00",
+ "last_post_at": "2026-12-22T18:44:42.297076+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
    "vid": "XR0rt_7QLxE",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222180438.jpg",
-   "at": "2026-12-22T18:14:48.948662+00:00",
+   "at": "2026-12-22T20:29:26.554776+00:00",
    "tries": 0,
-   "title": "Why You Should Listen First and Fix Later"
+   "title": "Why You Should Listen First and Fix Later",
+   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
   },
   {
    "vid": "l8CNBZAmb4k",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222181621.jpg",
-   "at": "2026-12-22T18:24:28.011257+00:00",
+   "at": "2026-12-22T20:29:26.554798+00:00",
    "tries": 0,
    "title": "Why Your Phone Drains Your Brain Even When Turned Off"
+  },
+  {
+   "vid": "w9qfrbYmp-8",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222182928.jpg",
+   "at": "2026-12-22T18:44:32.111294+00:00",
+   "tries": 0,
+   "title": "Why Yelling at Teenagers Backfires"
   }
  ],
  "thumb_redo": [
