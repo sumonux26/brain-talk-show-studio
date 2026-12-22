@@ -2574,6 +2574,218 @@
     "youtube": "1cYE_pLy5Rk",
     "facebook": "1159904960348685"
    }
+  },
+  "20261222180438": {
+   "stage": "approved",
+   "topic": "Why you should listen first and fix later",
+   "pillar": "love",
+   "created": "2026-12-22T18:04:38.368526+00:00",
+   "script": {
+    "title": "Why You Should Listen First and Fix Later",
+    "hook": {
+     "top": "STOP FIXING IT",
+     "big": "LISTEN FIRST INSTEAD"
+    },
+    "beats": [
+     {
+      "say": "Does your partner get upset when you try to fix their problems?",
+      "room": "none",
+      "show": [
+       {
+        "at": "fix",
+        "do": "prop",
+        "prop": "puzzle_hard"
+       }
+      ]
+     },
+     {
+      "say": "Rushing to solve things often makes people feel completely unheard.",
+      "room": "none",
+      "show": [
+       {
+        "at": "unheard",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "In one study, researchers watched couples share everyday stress.",
+      "room": "home",
+      "show": [
+       {
+        "at": "researchers",
+        "do": "source",
+        "text": "Weger et al. 2014"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "stress",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "One partner vented about a rough day at work.",
+      "room": "home",
+      "show": [
+       {
+        "at": "vented",
+        "do": "say",
+        "who": "woman",
+        "text": "I had a bad day"
+       },
+       {
+        "at": "work",
+        "do": "mood",
+        "who": "woman",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "When the listener offered quick fixes first, frustration grew.",
+      "room": "home",
+      "show": [
+       {
+        "at": "listener",
+        "do": "say",
+        "who": "man",
+        "text": "Just do this!"
+       },
+       {
+        "at": "frustration",
+        "do": "mood",
+        "who": "woman",
+        "mood": "angry",
+        "pose": "cross"
+       }
+      ]
+     },
+     {
+      "say": "But just listening warmly made both feel closer.",
+      "room": "home",
+      "show": [
+       {
+        "at": "listening",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "hold"
+       },
+       {
+        "at": "closer",
+        "do": "meter",
+        "label": "Connection",
+        "from": 30,
+        "to": 85,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "People need comfort before they can take advice.",
+      "room": "home",
+      "show": [
+       {
+        "at": "comfort",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "advice",
+        "do": "yes"
+       }
+      ]
+     },
+     {
+      "say": "Understanding calms the brain and builds safety.",
+      "room": "home",
+      "show": [
+       {
+        "at": "calms",
+        "do": "equal"
+       },
+       {
+        "at": "safety",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "First, mirror their feelings with care.",
+      "room": "none",
+      "show": [
+       {
+        "at": "First",
+        "do": "check",
+        "text": "Listen first",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Next, ask if they want advice now.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Next",
+        "do": "check",
+        "text": "Ask first",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Do you prefer advice or a listening ear? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "advice",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "When your partner vents, jumping straight to solutions can backfire. Studies reveal that active listening creates emotional connection before advice can actually help. Study: Weger et al., 2014, International Journal of Listening.",
+    "tags": [
+     "relationships",
+     "communication",
+     "active listening",
+     "couples advice",
+     "dating tips",
+     "psychology",
+     "love",
+     "emotional support"
+    ],
+    "pillar": "love",
+    "topic": "Why you should listen first and fix later",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 5,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222180438/video.mp4",
+   "duration": 41.8,
+   "thumb_look": "bottom.center.wgr.point.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222180438/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222180438.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222180438.mp4"
   }
  },
  "used_topics": [
@@ -2596,7 +2808,8 @@
   "family-regular-family-dinners-and-kids-wellbein",
   "focus-short-breaks-restore-focus",
   "love-spending-on-shared-experiences-not-thing",
-  "weird-tip-of-the-tongue-moments"
+  "weird-tip-of-the-tongue-moments",
+  "love-why-you-should-listen-first-and-fix-late"
  ],
  "posted": [
   {
@@ -2781,8 +2994,8 @@
   }
  ],
  "paused": false,
- "turn": 20,
- "last_pillar": "weird",
+ "turn": 21,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -2832,7 +3045,8 @@
   "bottom.left.gwr.shrug.r",
   "top.center.wgr.point.r",
   "top.right.gwr.cheer.n",
-  "top.left.wrg.shrug.l"
+  "top.left.wrg.shrug.l",
+  "bottom.center.wgr.point.r"
  ],
- "series_n": 4
+ "series_n": 5
 }
