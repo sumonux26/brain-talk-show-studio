@@ -2576,7 +2576,7 @@
    }
   },
   "20261222180438": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Why you should listen first and fix later",
    "pillar": "love",
    "created": "2026-12-22T18:04:38.368526+00:00",
@@ -2785,7 +2785,208 @@
    "thumb_look": "bottom.center.wgr.point.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222180438/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222180438.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222180438.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222180438.mp4",
+   "posted": {
+    "youtube": "XR0rt_7QLxE",
+    "facebook": "1456580002870760"
+   }
+  },
+  "20261222181621": {
+   "stage": "approved",
+   "topic": "Your phone on the desk drains your brain even when it's off (Ward, 2017)",
+   "pillar": "focus",
+   "created": "2026-12-22T18:16:21.803353+00:00",
+   "script": {
+    "title": "Why Your Phone Drains Your Brain Even When Turned Off",
+    "hook": {
+     "top": "Desk Phone Trap",
+     "big": "Drains Your Brain"
+    },
+    "beats": [
+     {
+      "say": "Is your phone silently stealing your focus right now?",
+      "room": "none",
+      "show": [
+       {
+        "at": "phone",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Even turned off, keeping it near drains your brainpower.",
+      "room": "none",
+      "show": [
+       {
+        "at": "brainpower",
+        "do": "meter",
+        "label": "Focus level",
+        "from": 80,
+        "to": 40,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "In studies, scientists tested people on difficult focus tasks.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Ward et al., 2017"
+       },
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "people",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "Everyone worked with their phone in a different place.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "worked",
+        "do": "prop",
+        "prop": "test"
+       },
+       {
+        "at": "phone",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Some kept their phone right on the desk.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "phone",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "think"
+       }
+      ]
+     },
+     {
+      "say": "Those with desk phones scored noticeably lower.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "scored",
+        "do": "meter",
+        "label": "Test score",
+        "from": 75,
+        "to": 45,
+        "real": false
+       },
+       {
+        "at": "lower",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "Your brain works hard just to ignore it.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "ignore",
+        "do": "think",
+        "who": "man",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "That effort quietly burns up your mental energy.",
+      "room": "none",
+      "show": [
+       {
+        "at": "energy",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "quietly",
+        "do": "no",
+        "what": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "When you focus, put it in your bag.",
+      "room": "none",
+      "show": [
+       {
+        "at": "bag",
+        "do": "check",
+        "text": "Put in bag",
+        "prop": "bag"
+       }
+      ]
+     },
+     {
+      "say": "Better yet, leave it in another room.",
+      "room": "none",
+      "show": [
+       {
+        "at": "room",
+        "do": "check",
+        "text": "Different room",
+        "prop": "house"
+       }
+      ]
+     },
+     {
+      "say": "Where is your phone right now? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Having your smartphone on your desk quietly eats away at your attention, even when turned off. Learn how simple distance restores your brainpower.\nStudy: Ward et al., 2017, Journal of the Association for Consumer Research",
+    "tags": [
+     "focus",
+     "productivity",
+     "brain drain",
+     "psychology",
+     "science facts",
+     "phone habits",
+     "study tips",
+     "mental energy"
+    ],
+    "pillar": "focus",
+    "topic": "Your phone on the desk drains your brain even when it's off (Ward, 2017)",
+    "v": 2,
+    "theme": "blue"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 6,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222181621/video.mp4",
+   "duration": 37.1,
+   "thumb_look": "bottom.right.gwr.shrug.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222181621/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222181621.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222181621.mp4"
   }
  },
  "used_topics": [
@@ -2809,7 +3010,8 @@
   "focus-short-breaks-restore-focus",
   "love-spending-on-shared-experiences-not-thing",
   "weird-tip-of-the-tongue-moments",
-  "love-why-you-should-listen-first-and-fix-late"
+  "love-why-you-should-listen-first-and-fix-late",
+  "focus-your-phone-on-the-desk-drains-your-brain"
  ],
  "posted": [
   {
@@ -2991,11 +3193,20 @@
    "at": "2026-12-21T18:35:19.501865+00:00",
    "youtube": "1cYE_pLy5Rk",
    "facebook": "1159904960348685"
+  },
+  {
+   "id": "20261222180438",
+   "topic": "Why you should listen first and fix later",
+   "pillar": "love",
+   "title": "Why You Should Listen First and Fix Later",
+   "at": "2026-12-22T18:15:00.221895+00:00",
+   "youtube": "XR0rt_7QLxE",
+   "facebook": "1456580002870760"
   }
  ],
  "paused": false,
- "turn": 21,
- "last_pillar": "love",
+ "turn": 22,
+ "last_pillar": "focus",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -3004,9 +3215,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-21T18:35:19.501849+00:00",
+ "last_post_at": "2026-12-22T18:15:00.221876+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "XR0rt_7QLxE",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222180438.jpg",
+   "at": "2026-12-22T18:14:48.948662+00:00",
+   "tries": 0,
+   "title": "Why You Should Listen First and Fix Later"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -3046,7 +3265,8 @@
   "top.center.wgr.point.r",
   "top.right.gwr.cheer.n",
   "top.left.wrg.shrug.l",
-  "bottom.center.wgr.point.r"
+  "bottom.center.wgr.point.r",
+  "bottom.right.gwr.shrug.n"
  ],
- "series_n": 5
+ "series_n": 6
 }
