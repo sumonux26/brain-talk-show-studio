@@ -2792,7 +2792,7 @@
    }
   },
   "20261222181621": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Your phone on the desk drains your brain even when it's off (Ward, 2017)",
    "pillar": "focus",
    "created": "2026-12-22T18:16:21.803353+00:00",
@@ -2986,7 +2986,196 @@
    "thumb_look": "bottom.right.gwr.shrug.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222181621/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222181621.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222181621.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222181621.mp4",
+   "posted": {
+    "youtube": "l8CNBZAmb4k",
+    "facebook": "29817392904580999"
+   }
+  },
+  "20261222182928": {
+   "stage": "approved",
+   "topic": "Yelling at teenagers backfires (Wang & Kenny, 2014)",
+   "pillar": "family",
+   "created": "2026-12-22T18:29:28.083942+00:00",
+   "script": {
+    "title": "Why Yelling at Teenagers Backfires",
+    "hook": {
+     "top": "PARENTING TIP",
+     "big": "DOES YELLING WORK?"
+    },
+    "beats": [
+     {
+      "say": "Does shouting at your teenager make them behave?",
+      "room": "none",
+      "show": [
+       {
+        "at": "shouting",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "In studies harsh yelling actually makes behavior worse.",
+      "room": "none",
+      "show": [
+       {
+        "at": "harsh",
+        "do": "source",
+        "text": "Wang & Kenny 2014"
+       },
+       {
+        "at": "worse",
+        "do": "no",
+        "what": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Researchers tracked nearly one thousand families over two years.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "families",
+        "do": "enter",
+        "who": "teen"
+       }
+      ]
+     },
+     {
+      "say": "Parents used shouting and insults to correct teen misbehavior.",
+      "room": "home",
+      "show": [
+       {
+        "at": "shouting",
+        "do": "mood",
+        "who": "woman",
+        "mood": "angry",
+        "pose": "point"
+       },
+       {
+        "at": "insults",
+        "do": "say",
+        "who": "woman",
+        "text": "Listen to me!"
+       }
+      ]
+     },
+     {
+      "say": "Instead of improving teen conduct problems increased over time.",
+      "room": "home",
+      "show": [
+       {
+        "at": "improving",
+        "do": "mood",
+        "who": "teen",
+        "mood": "sad",
+        "pose": "shrug"
+       },
+       {
+        "at": "increased",
+        "do": "meter",
+        "label": "Misbehavior",
+        "from": 30,
+        "to": 75,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Harsh words made teens feel rejected fueling more rebellion.",
+      "room": "home",
+      "show": [
+       {
+        "at": "rejected",
+        "do": "think",
+        "who": "teen",
+        "prop": "broken_heart"
+       },
+       {
+        "at": "rebellion",
+        "do": "mood",
+        "who": "teen",
+        "mood": "angry",
+        "pose": "cross"
+       }
+      ]
+     },
+     {
+      "say": "Then parents shouted louder trapping everyone in a cycle.",
+      "room": "home",
+      "show": [
+       {
+        "at": "cycle",
+        "do": "equal"
+       }
+      ]
+     },
+     {
+      "say": "When tempers flare take a slow breath before speaking.",
+      "room": "none",
+      "show": [
+       {
+        "at": "breath",
+        "do": "check",
+        "text": "Pause first",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Set clear limits calmly so your guidance gets heard.",
+      "room": "none",
+      "show": [
+       {
+        "at": "calmly",
+        "do": "check",
+        "text": "Speak calmly",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "How do you stay calm during family conflicts? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Studies reveal harsh verbal discipline often triggers more defiance in adolescents rather than solving problem behavior. Learning to pause and communicate calmly can break the cycle. Study: Wang & Kenny, 2014, Child Development.",
+    "tags": [
+     "parenting",
+     "teenagers",
+     "family",
+     "psychology",
+     "communication",
+     "parentingtips",
+     "childdevelopment",
+     "braintalkshow"
+    ],
+    "pillar": "family",
+    "topic": "Yelling at teenagers backfires (Wang & Kenny, 2014)",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 7,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222182928/video.mp4",
+   "duration": 41.3,
+   "thumb_look": "top.right.wrg.point.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261222182928/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222182928.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222182928.mp4"
   }
  },
  "used_topics": [
@@ -3011,7 +3200,8 @@
   "love-spending-on-shared-experiences-not-thing",
   "weird-tip-of-the-tongue-moments",
   "love-why-you-should-listen-first-and-fix-late",
-  "focus-your-phone-on-the-desk-drains-your-brain"
+  "focus-your-phone-on-the-desk-drains-your-brain",
+  "family-yelling-at-teenagers-backfires-wang-kenn"
  ],
  "posted": [
   {
@@ -3202,11 +3392,20 @@
    "at": "2026-12-22T18:15:00.221895+00:00",
    "youtube": "XR0rt_7QLxE",
    "facebook": "1456580002870760"
+  },
+  {
+   "id": "20261222181621",
+   "topic": "Your phone on the desk drains your brain even when it's off (Ward, 2017)",
+   "pillar": "focus",
+   "title": "Why Your Phone Drains Your Brain Even When Turned Off",
+   "at": "2026-12-22T18:24:36.805421+00:00",
+   "youtube": "l8CNBZAmb4k",
+   "facebook": "29817392904580999"
   }
  ],
  "paused": false,
- "turn": 22,
- "last_pillar": "focus",
+ "turn": 23,
+ "last_pillar": "family",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -3215,7 +3414,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-22T18:15:00.221876+00:00",
+ "last_post_at": "2026-12-22T18:24:36.805403+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -3224,6 +3423,13 @@
    "at": "2026-12-22T18:14:48.948662+00:00",
    "tries": 0,
    "title": "Why You Should Listen First and Fix Later"
+  },
+  {
+   "vid": "l8CNBZAmb4k",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222181621.jpg",
+   "at": "2026-12-22T18:24:28.011257+00:00",
+   "tries": 0,
+   "title": "Why Your Phone Drains Your Brain Even When Turned Off"
   }
  ],
  "thumb_redo": [
@@ -3266,7 +3472,8 @@
   "top.right.gwr.cheer.n",
   "top.left.wrg.shrug.l",
   "bottom.center.wgr.point.r",
-  "bottom.right.gwr.shrug.n"
+  "bottom.right.gwr.shrug.n",
+  "top.right.wrg.point.l"
  ],
- "series_n": 6
+ "series_n": 7
 }
