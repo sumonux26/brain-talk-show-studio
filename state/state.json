@@ -3182,7 +3182,7 @@
    }
   },
   "20261223180435": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Myth: the Mozart effect makes babies smarter",
    "pillar": "myth",
    "created": "2026-12-23T18:04:35.112404+00:00",
@@ -3372,7 +3372,251 @@
    "thumb_look": "top.center.wgr.cheer.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223180435/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223180435.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223180435.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223180435.mp4",
+   "posted": {
+    "youtube": "CXe81DjL0kI",
+    "facebook": "1181635504336062"
+   }
+  },
+  "20261223181742": {
+   "stage": "approved",
+   "topic": "The 5 to 1 ratio of positive to negative moments in happy couples",
+   "pillar": "love",
+   "created": "2026-12-23T18:17:42.402522+00:00",
+   "script": {
+    "title": "The 5 to 1 Rule That Protects Happy Couples",
+    "hook": {
+     "top": "Do Happy Couples",
+     "big": "Never Fight?"
+    },
+    "beats": [
+     {
+      "say": "Do the happiest couples never argue?",
+      "room": "none",
+      "show": [
+       {
+        "at": "happiest",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "argue",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "In studies, healthy couples still have regular disagreements.",
+      "room": "none",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Gottman & Levenson 1992"
+       },
+       {
+        "at": "healthy",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Researchers filmed couples discussing tough topics inside a lab.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "filmed",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "topics",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "They tracked every kind word and every sharp critique.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "kind",
+        "do": "say",
+        "who": "woman",
+        "text": "I hear you."
+       },
+       {
+        "at": "sharp",
+        "do": "mood",
+        "who": "man",
+        "mood": "angry",
+        "pose": "cross"
+       }
+      ]
+     },
+     {
+      "say": "Stable pairs showed five positive acts for every negative one.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "five",
+        "do": "number",
+        "value": "5:1",
+        "label": "Positive to negative ratio"
+       },
+       {
+        "at": "positive",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "acts",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Struggling couples averaged near equal good and bad moments.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Struggling",
+        "do": "mood",
+        "who": "woman",
+        "mood": "sad",
+        "pose": "idle"
+       },
+       {
+        "at": "equal",
+        "do": "equal"
+       },
+       {
+        "at": "bad",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Small kindnesses create safety during difficult talks.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Small",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "kindnesses",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "safety",
+        "do": "prop",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "Gentle warmth proves connection survives even big tension.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Gentle",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "hold"
+       },
+       {
+        "at": "survives",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Share a sincere compliment every morning.",
+      "room": "none",
+      "show": [
+       {
+        "at": "compliment",
+        "do": "check",
+        "text": "Say kind words",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Offer a soft touch during tense moments.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Offer",
+        "do": "check",
+        "text": "Offer a hug",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "What brings you closer after fighting? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "fighting",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "below",
+        "do": "prop",
+        "prop": "star"
+       }
+      ]
+     }
+    ],
+    "description": "Happy couples still fight, but their balance of kindness keeps love safe. Learn the famous 5 to 1 ratio discovered in relationship research. Study: Gottman, J. M., & Levenson, R. W. (1992). Journal of Marriage and the Family.",
+    "tags": [
+     "relationships",
+     "dating advice",
+     "marriage",
+     "couples",
+     "psychology",
+     "communication",
+     "love tips",
+     "gottman",
+     "science shorts"
+    ],
+    "pillar": "love",
+    "topic": "The 5 to 1 ratio of positive to negative moments in happy couples",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 9,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223181742/video.mp4",
+   "duration": 43.6,
+   "thumb_look": "bottom.left.wrg.wave.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223181742/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223181742.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223181742.mp4"
   }
  },
  "used_topics": [
@@ -3399,7 +3643,8 @@
   "love-why-you-should-listen-first-and-fix-late",
   "focus-your-phone-on-the-desk-drains-your-brain",
   "family-yelling-at-teenagers-backfires-wang-kenn",
-  "myth-myth-the-mozart-effect-makes-babies-smar"
+  "myth-myth-the-mozart-effect-makes-babies-smar",
+  "love-the-5-to-1-ratio-of-positive-to-negative"
  ],
  "posted": [
   {
@@ -3608,11 +3853,20 @@
    "at": "2026-12-22T18:44:42.297096+00:00",
    "youtube": "w9qfrbYmp-8",
    "facebook": "1142582235445558"
+  },
+  {
+   "id": "20261223180435",
+   "topic": "Myth: the Mozart effect makes babies smarter",
+   "pillar": "myth",
+   "title": "Does Mozart Really Make Babies Smarter? Brain Myth Debunked",
+   "at": "2026-12-23T18:14:52.382488+00:00",
+   "youtube": "CXe81DjL0kI",
+   "facebook": "1181635504336062"
   }
  ],
  "paused": false,
- "turn": 24,
- "last_pillar": "myth",
+ "turn": 25,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -3621,7 +3875,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-22T18:44:42.297076+00:00",
+ "last_post_at": "2026-12-23T18:14:52.382473+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -3646,6 +3900,13 @@
    "tries": 0,
    "title": "Why Yelling at Teenagers Backfires",
    "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
+  },
+  {
+   "vid": "CXe81DjL0kI",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223180435.jpg",
+   "at": "2026-12-23T18:14:44.309412+00:00",
+   "tries": 0,
+   "title": "Does Mozart Really Make Babies Smarter? Brain Myth Debunked"
   }
  ],
  "thumb_redo": [
@@ -3690,7 +3951,8 @@
   "bottom.center.wgr.point.r",
   "bottom.right.gwr.shrug.n",
   "top.right.wrg.point.l",
-  "top.center.wgr.cheer.r"
+  "top.center.wgr.cheer.r",
+  "bottom.left.wrg.wave.n"
  ],
- "series_n": 8
+ "series_n": 9
 }
