@@ -3379,7 +3379,7 @@
    }
   },
   "20261223181742": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The 5 to 1 ratio of positive to negative moments in happy couples",
    "pillar": "love",
    "created": "2026-12-23T18:17:42.402522+00:00",
@@ -3616,7 +3616,221 @@
    "thumb_look": "bottom.left.wrg.wave.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223181742/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223181742.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223181742.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223181742.mp4",
+   "posted": {
+    "youtube": "nyvRY_1PUsM",
+    "facebook": "1914468263082982"
+   }
+  },
+  "20261223184648": {
+   "stage": "approved",
+   "topic": "Spacing your study beats cramming",
+   "pillar": "memory",
+   "created": "2026-12-23T18:46:48.149127+00:00",
+   "script": {
+    "title": "Why Spacing Beats Cramming for Exams",
+    "hook": {
+     "top": "Stop Cramming!",
+     "big": "Study This Way"
+    },
+    "beats": [
+     {
+      "say": "Do you study for hours right before exams?",
+      "room": "none",
+      "show": [
+       {
+        "at": "study",
+        "do": "prop",
+        "prop": "book"
+       },
+       {
+        "at": "hours",
+        "do": "prop",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Spacing your study time works better than cramming.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Spacing",
+        "do": "prop",
+        "prop": "calendar"
+       },
+       {
+        "at": "cramming",
+        "do": "prop",
+        "prop": "test"
+       }
+      ]
+     },
+     {
+      "say": "In studies, researchers tested students learning new facts.",
+      "room": "school",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Kornell, 2009"
+       },
+       {
+        "at": "researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "students",
+        "do": "enter",
+        "who": "teen"
+       }
+      ]
+     },
+     {
+      "say": "One student crammed all lessons in one day.",
+      "room": "school",
+      "show": [
+       {
+        "at": "crammed",
+        "do": "mood",
+        "who": "teen",
+        "mood": "sad",
+        "pose": "think"
+       },
+       {
+        "at": "lessons",
+        "do": "prop",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Another student spaced those lessons over several days.",
+      "room": "school",
+      "show": [
+       {
+        "at": "student",
+        "do": "enter",
+        "who": "boy"
+       },
+       {
+        "at": "spaced",
+        "do": "mood",
+        "who": "boy",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "The spaced student scored much higher on tests.",
+      "room": "school",
+      "show": [
+       {
+        "at": "scored",
+        "do": "meter",
+        "label": "Score",
+        "from": 40,
+        "to": 85,
+        "real": false
+       },
+       {
+        "at": "tests",
+        "do": "yes",
+        "what": "boy"
+       }
+      ]
+     },
+     {
+      "say": "Ninety percent of students performed better with spacing.",
+      "room": "school",
+      "show": [
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "90%",
+        "label": "learned better with spacing"
+       }
+      ]
+     },
+     {
+      "say": "Your brain strengthens memories when you rest and recall.",
+      "room": "school",
+      "show": [
+       {
+        "at": "rest",
+        "do": "sleep"
+       },
+       {
+        "at": "recall",
+        "do": "think",
+        "who": "boy",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Break your study into short daily sessions.",
+      "room": "none",
+      "show": [
+       {
+        "at": "daily",
+        "do": "check",
+        "text": "Short sessions",
+        "prop": "calendar"
+       }
+      ]
+     },
+     {
+      "say": "Review old notes after taking a break.",
+      "room": "none",
+      "show": [
+       {
+        "at": "break",
+        "do": "check",
+        "text": "Take breaks",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Do you space study or cram? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Learn why spacing your study sessions is far more effective than cramming the night before an exam. Spaced practice gives your brain time to solidify memories and recall facts faster. Study: Kornell, 2009, Psychological Science",
+    "tags": [
+     "memory",
+     "study tips",
+     "learning",
+     "spacing effect",
+     "cramming",
+     "psychology",
+     "brain science",
+     "education",
+     "productivity"
+    ],
+    "pillar": "memory",
+    "topic": "Spacing your study beats cramming",
+    "v": 2,
+    "theme": "blue"
+   },
+   "script_model": "gemini-3.6-flash",
+   "series_n": 10,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223184648/video.mp4",
+   "duration": 38.9,
+   "thumb_look": "top.right.gwr.point.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223184648/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223184648.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223184648.mp4"
   }
  },
  "used_topics": [
@@ -3644,7 +3858,8 @@
   "focus-your-phone-on-the-desk-drains-your-brain",
   "family-yelling-at-teenagers-backfires-wang-kenn",
   "myth-myth-the-mozart-effect-makes-babies-smar",
-  "love-the-5-to-1-ratio-of-positive-to-negative"
+  "love-the-5-to-1-ratio-of-positive-to-negative",
+  "memory-spacing-your-study-beats-cramming"
  ],
  "posted": [
   {
@@ -3862,11 +4077,20 @@
    "at": "2026-12-23T18:14:52.382488+00:00",
    "youtube": "CXe81DjL0kI",
    "facebook": "1181635504336062"
+  },
+  {
+   "id": "20261223181742",
+   "topic": "The 5 to 1 ratio of positive to negative moments in happy couples",
+   "pillar": "love",
+   "title": "The 5 to 1 Rule That Protects Happy Couples",
+   "at": "2026-12-23T18:45:56.224425+00:00",
+   "youtube": "nyvRY_1PUsM",
+   "facebook": "1914468263082982"
   }
  ],
  "paused": false,
- "turn": 25,
- "last_pillar": "love",
+ "turn": 26,
+ "last_pillar": "memory",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -3875,38 +4099,15 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-23T18:14:52.382473+00:00",
+ "last_post_at": "2026-12-23T18:45:56.224407+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
-   "vid": "XR0rt_7QLxE",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222180438.jpg",
-   "at": "2026-12-23T18:09:25.892107+00:00",
+   "vid": "nyvRY_1PUsM",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223181742.jpg",
+   "at": "2026-12-23T18:45:45.586342+00:00",
    "tries": 0,
-   "title": "Why You Should Listen First and Fix Later",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "l8CNBZAmb4k",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222181621.jpg",
-   "at": "2026-12-23T18:09:25.892123+00:00",
-   "tries": 0,
-   "title": "Why Your Phone Drains Your Brain Even When Turned Off"
-  },
-  {
-   "vid": "w9qfrbYmp-8",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222182928.jpg",
-   "at": "2026-12-23T18:09:25.892128+00:00",
-   "tries": 0,
-   "title": "Why Yelling at Teenagers Backfires",
-   "err": "429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n        \"domain\": \"youtube.t"
-  },
-  {
-   "vid": "CXe81DjL0kI",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223180435.jpg",
-   "at": "2026-12-23T18:14:44.309412+00:00",
-   "tries": 0,
-   "title": "Does Mozart Really Make Babies Smarter? Brain Myth Debunked"
+   "title": "The 5 to 1 Rule That Protects Happy Couples"
   }
  ],
  "thumb_redo": [
@@ -3952,7 +4153,8 @@
   "bottom.right.gwr.shrug.n",
   "top.right.wrg.point.l",
   "top.center.wgr.cheer.r",
-  "bottom.left.wrg.wave.n"
+  "bottom.left.wrg.wave.n",
+  "top.right.gwr.point.n"
  ],
- "series_n": 9
+ "series_n": 10
 }
