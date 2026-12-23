@@ -3180,6 +3180,199 @@
     "youtube": "w9qfrbYmp-8",
     "facebook": "1142582235445558"
    }
+  },
+  "20261223180435": {
+   "stage": "approved",
+   "topic": "Myth: the Mozart effect makes babies smarter",
+   "pillar": "myth",
+   "created": "2026-12-23T18:04:35.112404+00:00",
+   "script": {
+    "title": "Does Mozart Really Make Babies Smarter? Brain Myth Debunked",
+    "hook": {
+     "top": "Does Mozart Make",
+     "big": "Babies Smarter?"
+    },
+    "beats": [
+     {
+      "say": "Does playing Mozart really turn babies into little geniuses?",
+      "room": "none",
+      "show": [
+       {
+        "at": "Mozart",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "geniuses",
+        "do": "no",
+        "what": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Science says no, classical music does not boost baby IQ.",
+      "room": "none",
+      "show": [
+       {
+        "at": "no",
+        "do": "no"
+       },
+       {
+        "at": "IQ",
+        "do": "source",
+        "text": "Pietschnig et al. 2010"
+       }
+      ]
+     },
+     {
+      "say": "Researchers analyzed nearly forty studies with over three thousand people.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "people",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Volunteers listened to Mozart before taking a tricky mental test.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "listened",
+        "do": "prop",
+        "prop": "book"
+       },
+       {
+        "at": "test",
+        "do": "prop",
+        "prop": "test"
+       }
+      ]
+     },
+     {
+      "say": "Others sat in total silence or heard a simple story.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "silence",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "story",
+        "do": "think",
+        "who": "man",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "The result showed zero meaningful boost in their real intelligence.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "showed",
+        "do": "meter",
+        "label": "IQ boost",
+        "from": 0,
+        "to": 0,
+        "real": false
+       },
+       {
+        "at": "intelligence",
+        "do": "mood",
+        "who": "scientist",
+        "mood": "think",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Music only temporarily wakes up your brain by lifting mood.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Music",
+        "do": "enter",
+        "who": "girl"
+       },
+       {
+        "at": "mood",
+        "do": "mood",
+        "who": "girl",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Play tunes your child genuinely enjoys for fun.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Play",
+        "do": "check",
+        "text": "Play fun music",
+        "prop": "balloon"
+       }
+      ]
+     },
+     {
+      "say": "Talk and read together to build actual brain power.",
+      "room": "none",
+      "show": [
+       {
+        "at": "read",
+        "do": "check",
+        "text": "Read together",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "What favorite song makes your mood soar? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "song",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     }
+    ],
+    "description": "Does classical music boost your baby's intelligence? Large meta-analyses show the famous Mozart effect does not make anyone smarter. Study: Pietschnig et al., 2010, Intelligence.",
+    "tags": [
+     "brain myths",
+     "mozart effect",
+     "neuroscience",
+     "parenting myths",
+     "psychology",
+     "baby brain",
+     "science debunked",
+     "brain facts",
+     "learning myths"
+    ],
+    "pillar": "myth",
+    "topic": "Myth: the Mozart effect makes babies smarter",
+    "v": 2,
+    "theme": "yellow"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 8,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223180435/video.mp4",
+   "duration": 44.2,
+   "thumb_look": "top.center.wgr.cheer.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223180435/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223180435.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223180435.mp4"
   }
  },
  "used_topics": [
@@ -3205,7 +3398,8 @@
   "weird-tip-of-the-tongue-moments",
   "love-why-you-should-listen-first-and-fix-late",
   "focus-your-phone-on-the-desk-drains-your-brain",
-  "family-yelling-at-teenagers-backfires-wang-kenn"
+  "family-yelling-at-teenagers-backfires-wang-kenn",
+  "myth-myth-the-mozart-effect-makes-babies-smar"
  ],
  "posted": [
   {
@@ -3417,8 +3611,8 @@
   }
  ],
  "paused": false,
- "turn": 23,
- "last_pillar": "family",
+ "turn": 24,
+ "last_pillar": "myth",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -3495,7 +3689,8 @@
   "top.left.wrg.shrug.l",
   "bottom.center.wgr.point.r",
   "bottom.right.gwr.shrug.n",
-  "top.right.wrg.point.l"
+  "top.right.wrg.point.l",
+  "top.center.wgr.cheer.r"
  ],
- "series_n": 7
+ "series_n": 8
 }
