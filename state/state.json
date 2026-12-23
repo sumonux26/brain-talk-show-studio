@@ -3623,7 +3623,7 @@
    }
   },
   "20261223184648": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Spacing your study beats cramming",
    "pillar": "memory",
    "created": "2026-12-23T18:46:48.149127+00:00",
@@ -3830,7 +3830,11 @@
    "thumb_look": "top.right.gwr.point.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261223184648/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223184648.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223184648.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223184648.mp4",
+   "posted": {
+    "youtube": "EHu0ZIXKHs4",
+    "facebook": "1564912848786293"
+   }
   }
  },
  "used_topics": [
@@ -4086,6 +4090,15 @@
    "at": "2026-12-23T18:45:56.224425+00:00",
    "youtube": "nyvRY_1PUsM",
    "facebook": "1914468263082982"
+  },
+  {
+   "id": "20261223184648",
+   "topic": "Spacing your study beats cramming",
+   "pillar": "memory",
+   "title": "Why Spacing Beats Cramming for Exams",
+   "at": "2026-12-23T18:55:18.392961+00:00",
+   "youtube": "EHu0ZIXKHs4",
+   "facebook": "1564912848786293"
   }
  ],
  "paused": false,
@@ -4099,7 +4112,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-23T18:45:56.224407+00:00",
+ "last_post_at": "2026-12-23T18:55:18.392944+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -4108,6 +4121,13 @@
    "at": "2026-12-23T18:45:45.586342+00:00",
    "tries": 0,
    "title": "The 5 to 1 Rule That Protects Happy Couples"
+  },
+  {
+   "vid": "EHu0ZIXKHs4",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223184648.jpg",
+   "at": "2026-12-23T18:55:08.896408+00:00",
+   "tries": 0,
+   "title": "Why Spacing Beats Cramming for Exams"
   }
  ],
  "thumb_redo": [
