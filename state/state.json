@@ -4253,7 +4253,7 @@
    }
   },
   "20261224185646": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Poor sleep makes couples fight more (Gordon & Chen, 2014)",
    "pillar": "love",
    "created": "2026-12-24T18:56:46.453112+00:00",
@@ -4445,7 +4445,11 @@
    "thumb_look": "bottom.left.wrg.point.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224185646/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224185646.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224185646.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224185646.mp4",
+   "posted": {
+    "youtube": "uF5yY6PZAAI",
+    "facebook": "1222912733399872"
+   }
   }
  },
  "used_topics": [
@@ -4731,6 +4735,15 @@
    "at": "2026-12-24T18:54:55.762537+00:00",
    "youtube": "a4gqNEXwaLw",
    "facebook": "1891240035246193"
+  },
+  {
+   "id": "20261224185646",
+   "topic": "Poor sleep makes couples fight more (Gordon & Chen, 2014)",
+   "pillar": "love",
+   "title": "Why Poor Sleep Causes Relationship Fights",
+   "at": "2026-12-24T19:05:01.656865+00:00",
+   "youtube": "uF5yY6PZAAI",
+   "facebook": "1222912733399872"
   }
  ],
  "paused": false,
@@ -4744,7 +4757,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-24T18:54:55.762519+00:00",
+ "last_post_at": "2026-12-24T19:05:01.656850+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -4753,6 +4766,13 @@
    "at": "2026-12-24T18:54:47.118373+00:00",
    "tries": 0,
    "title": "Why Keeping 20 Tabs Open Ruins Focus (And How to Fix It)"
+  },
+  {
+   "vid": "uF5yY6PZAAI",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224185646.jpg",
+   "at": "2026-12-24T19:04:41.599429+00:00",
+   "tries": 0,
+   "title": "Why Poor Sleep Causes Relationship Fights"
   }
  ],
  "thumb_redo": [
