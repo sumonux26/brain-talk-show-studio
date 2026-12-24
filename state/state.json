@@ -3837,7 +3837,7 @@
    }
   },
   "20261224180432": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Naming a child's feelings calms them (affect labeling)",
    "pillar": "family",
    "created": "2026-12-24T18:04:32.052564+00:00",
@@ -4043,7 +4043,210 @@
    "thumb_look": "top.center.wrg.cheer.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224180432/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224180432.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224180432.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224180432.mp4",
+   "posted": {
+    "youtube": "LZpRH-VlrHI",
+    "facebook": "1461320825748617"
+   }
+  },
+  "20261224183900": {
+   "stage": "approved",
+   "topic": "Single-tasking with a 'one tab' rule",
+   "pillar": "focus",
+   "created": "2026-12-24T18:39:00.359598+00:00",
+   "script": {
+    "title": "Why Keeping 20 Tabs Open Ruins Focus (And How to Fix It)",
+    "hook": {
+     "top": "TOO MANY TABS?",
+     "big": "THE ONE TAB TRICK"
+    },
+    "beats": [
+     {
+      "say": "Why does keeping twenty tabs open wreck your focus?",
+      "room": "none",
+      "show": [
+       {
+        "at": "tabs",
+        "do": "prop",
+        "prop": "phone"
+       },
+       {
+        "at": "wreck",
+        "do": "no"
+       }
+      ]
+     },
+     {
+      "say": "Our brains cannot actually process two tasks at once.",
+      "room": "none",
+      "show": [
+       {
+        "at": "two",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "once",
+        "do": "no"
+       }
+      ]
+     },
+     {
+      "say": "In studies, researchers tested people switching between multiple tasks.",
+      "room": "office",
+      "show": [
+       {
+        "at": "researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "switching",
+        "do": "source",
+        "text": "Rubinstein 2001"
+       }
+      ]
+     },
+     {
+      "say": "A woman solved puzzles while jumping across different windows.",
+      "room": "office",
+      "show": [
+       {
+        "at": "woman",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "puzzles",
+        "do": "prop",
+        "prop": "puzzle_hard"
+       },
+       {
+        "at": "jumping",
+        "do": "mood",
+        "who": "woman",
+        "mood": "shock",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Switching back and forth wasted forty percent of her time.",
+      "room": "office",
+      "show": [
+       {
+        "at": "wasted",
+        "do": "prop",
+        "prop": "clock"
+       },
+       {
+        "at": "forty",
+        "do": "number",
+        "value": "40%",
+        "label": "Time lost to switches"
+       }
+      ]
+     },
+     {
+      "say": "Every switch forces the brain to reboot mental rules.",
+      "room": "office",
+      "show": [
+       {
+        "at": "switch",
+        "do": "mood",
+        "who": "woman",
+        "mood": "think",
+        "pose": "think"
+       },
+       {
+        "at": "reboot",
+        "do": "meter",
+        "label": "Brain effort",
+        "from": 20,
+        "to": 90,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Single-tasking lets your mind stay in deep flow.",
+      "room": "office",
+      "show": [
+       {
+        "at": "Single-tasking",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "mind",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Keep only one browser tab open right now.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Keep",
+        "do": "check",
+        "text": "Use one tab",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Finish your main project before opening another window.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Finish",
+        "do": "check",
+        "text": "Finish task 1",
+        "prop": "trophy"
+       }
+      ]
+     },
+     {
+      "say": "How many tabs do you have open? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Having dozens of open tabs splits your attention and slows your brain down. Research shows that jumping between tasks costs up to 40% of productive time. Try the one-tab rule today to protect your focus.\n\nStudy: Rubinstein, Meyer, & Evans (2001), Journal of Experimental Psychology: Human Perception and Performance.",
+    "tags": [
+     "focus",
+     "productivity",
+     "psychology",
+     "brain",
+     "multitasking",
+     "study tips",
+     "habits",
+     "work tips",
+     "science"
+    ],
+    "pillar": "focus",
+    "topic": "Single-tasking with a 'one tab' rule",
+    "v": 2,
+    "theme": "blue"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 12,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224183900/video.mp4",
+   "duration": 40.2,
+   "thumb_look": "bottom.center.wgr.wave.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224183900/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224183900.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224183900.mp4"
   }
  },
  "used_topics": [
@@ -4073,7 +4276,8 @@
   "myth-myth-the-mozart-effect-makes-babies-smar",
   "love-the-5-to-1-ratio-of-positive-to-negative",
   "memory-spacing-your-study-beats-cramming",
-  "family-naming-a-child-s-feelings-calms-them-aff"
+  "family-naming-a-child-s-feelings-calms-them-aff",
+  "focus-single-tasking-with-a-one-tab-rule"
  ],
  "posted": [
   {
@@ -4309,11 +4513,20 @@
    "at": "2026-12-23T18:55:18.392961+00:00",
    "youtube": "EHu0ZIXKHs4",
    "facebook": "1564912848786293"
+  },
+  {
+   "id": "20261224180432",
+   "topic": "Naming a child's feelings calms them (affect labeling)",
+   "pillar": "family",
+   "title": "Why Naming Feelings Calms Children Faster",
+   "at": "2026-12-24T18:37:43.777202+00:00",
+   "youtube": "LZpRH-VlrHI",
+   "facebook": "1461320825748617"
   }
  ],
  "paused": false,
- "turn": 27,
- "last_pillar": "family",
+ "turn": 28,
+ "last_pillar": "focus",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -4322,9 +4535,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-23T18:55:18.392944+00:00",
+ "last_post_at": "2026-12-24T18:37:43.777180+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "LZpRH-VlrHI",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224180432.jpg",
+   "at": "2026-12-24T18:37:33.367536+00:00",
+   "tries": 0,
+   "title": "Why Naming Feelings Calms Children Faster"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -4370,7 +4591,8 @@
   "top.center.wgr.cheer.r",
   "bottom.left.wrg.wave.n",
   "top.right.gwr.point.n",
-  "top.center.wrg.cheer.l"
+  "top.center.wrg.cheer.l",
+  "bottom.center.wgr.wave.r"
  ],
- "series_n": 11
+ "series_n": 12
 }
