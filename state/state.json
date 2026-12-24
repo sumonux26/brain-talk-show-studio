@@ -4050,7 +4050,7 @@
    }
   },
   "20261224183900": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Single-tasking with a 'one tab' rule",
    "pillar": "focus",
    "created": "2026-12-24T18:39:00.359598+00:00",
@@ -4246,7 +4246,206 @@
    "thumb_look": "bottom.center.wgr.wave.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224183900/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224183900.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224183900.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224183900.mp4",
+   "posted": {
+    "youtube": "a4gqNEXwaLw",
+    "facebook": "1891240035246193"
+   }
+  },
+  "20261224185646": {
+   "stage": "approved",
+   "topic": "Poor sleep makes couples fight more (Gordon & Chen, 2014)",
+   "pillar": "love",
+   "created": "2026-12-24T18:56:46.453112+00:00",
+   "script": {
+    "title": "Why Poor Sleep Causes Relationship Fights",
+    "hook": {
+     "top": "Fighting Again?",
+     "big": "Check Your Sleep!"
+    },
+    "beats": [
+     {
+      "say": "Do you and your partner fight over tiny things?",
+      "room": "none",
+      "show": [
+       {
+        "at": "partner",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "The real hidden trigger is often just poor sleep.",
+      "room": "none",
+      "show": [
+       {
+        "at": "trigger",
+        "do": "source",
+        "text": "Gordon & Chen, 2014"
+       },
+       {
+        "at": "sleep",
+        "do": "sleep"
+       }
+      ]
+     },
+     {
+      "say": "Scientists tracked daily sleep habits in dozens of couples.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "Then, researchers filmed them resolving a tough relationship problem.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "resolving",
+        "do": "mood",
+        "who": "woman",
+        "mood": "angry",
+        "pose": "cross"
+       },
+       {
+        "at": "problem",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "After restless nights, couples had far more hostile arguments.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "hostile",
+        "do": "meter",
+        "label": "Conflict",
+        "from": 25,
+        "to": 80,
+        "real": false
+       },
+       {
+        "at": "arguments",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Partners also struggled to read each other's feelings accurately.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "struggled",
+        "do": "think",
+        "who": "woman",
+        "prop": "puzzle_hard"
+       },
+       {
+        "at": "feelings",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "accurately",
+        "do": "no",
+        "what": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Tired brains lose the energy needed to regulate emotional stress.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "Tired",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "think"
+       },
+       {
+        "at": "energy",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Pause big relationship talks when one of you is exhausted.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Pause",
+        "do": "check",
+        "text": "Pause debates",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Prioritize a solid night of rest before solving tough issues.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Prioritize",
+        "do": "check",
+        "text": "Sleep first",
+        "prop": "bed"
+       }
+      ]
+     },
+     {
+      "say": "Did poor sleep spark your last couple fight? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "below!",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Ever wonder why small disagreements turn into huge couple arguments? Studies show sleepless nights reduce empathy and trigger harsher fights. Study: Gordon & Chen (2014), Social Psychological and Personality Science.",
+    "tags": [
+     "relationships",
+     "couples",
+     "psychology",
+     "sleep",
+     "communication",
+     "love advice",
+     "mental health",
+     "science facts",
+     "relationship tips"
+    ],
+    "pillar": "love",
+    "topic": "Poor sleep makes couples fight more (Gordon & Chen, 2014)",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 13,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224185646/video.mp4",
+   "duration": 43.7,
+   "thumb_look": "bottom.left.wrg.point.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224185646/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224185646.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224185646.mp4"
   }
  },
  "used_topics": [
@@ -4277,7 +4476,8 @@
   "love-the-5-to-1-ratio-of-positive-to-negative",
   "memory-spacing-your-study-beats-cramming",
   "family-naming-a-child-s-feelings-calms-them-aff",
-  "focus-single-tasking-with-a-one-tab-rule"
+  "focus-single-tasking-with-a-one-tab-rule",
+  "love-poor-sleep-makes-couples-fight-more-gord"
  ],
  "posted": [
   {
@@ -4522,11 +4722,20 @@
    "at": "2026-12-24T18:37:43.777202+00:00",
    "youtube": "LZpRH-VlrHI",
    "facebook": "1461320825748617"
+  },
+  {
+   "id": "20261224183900",
+   "topic": "Single-tasking with a 'one tab' rule",
+   "pillar": "focus",
+   "title": "Why Keeping 20 Tabs Open Ruins Focus (And How to Fix It)",
+   "at": "2026-12-24T18:54:55.762537+00:00",
+   "youtube": "a4gqNEXwaLw",
+   "facebook": "1891240035246193"
   }
  ],
  "paused": false,
- "turn": 28,
- "last_pillar": "focus",
+ "turn": 29,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -4535,15 +4744,15 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-24T18:37:43.777180+00:00",
+ "last_post_at": "2026-12-24T18:54:55.762519+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
-   "vid": "LZpRH-VlrHI",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224180432.jpg",
-   "at": "2026-12-24T18:37:33.367536+00:00",
+   "vid": "a4gqNEXwaLw",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224183900.jpg",
+   "at": "2026-12-24T18:54:47.118373+00:00",
    "tries": 0,
-   "title": "Why Naming Feelings Calms Children Faster"
+   "title": "Why Keeping 20 Tabs Open Ruins Focus (And How to Fix It)"
   }
  ],
  "thumb_redo": [
@@ -4592,7 +4801,8 @@
   "bottom.left.wrg.wave.n",
   "top.right.gwr.point.n",
   "top.center.wrg.cheer.l",
-  "bottom.center.wgr.wave.r"
+  "bottom.center.wgr.wave.r",
+  "bottom.left.wrg.point.n"
  ],
- "series_n": 12
+ "series_n": 13
 }
