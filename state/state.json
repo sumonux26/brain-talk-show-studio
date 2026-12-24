@@ -3835,6 +3835,215 @@
     "youtube": "EHu0ZIXKHs4",
     "facebook": "1564912848786293"
    }
+  },
+  "20261224180432": {
+   "stage": "approved",
+   "topic": "Naming a child's feelings calms them (affect labeling)",
+   "pillar": "family",
+   "created": "2026-12-24T18:04:32.052564+00:00",
+   "script": {
+    "title": "Why Naming Feelings Calms Children Faster",
+    "hook": {
+     "top": "Tantrum Trick",
+     "big": "Name The Feeling"
+    },
+    "beats": [
+     {
+      "say": "Why does telling a crying child to calm down usually backfire?",
+      "room": "none",
+      "show": [
+       {
+        "at": "child",
+        "do": "prop",
+        "prop": "storm"
+       },
+       {
+        "at": "backfire",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "Because big emotions need names, not commands.",
+      "room": "none",
+      "show": [
+       {
+        "at": "names",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "commands",
+        "do": "no",
+        "what": "chat"
+       }
+      ]
+     },
+     {
+      "say": "In brain scans, scientists showed people upset, angry faces.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "scans",
+        "do": "source",
+        "text": "Lieberman 2007"
+       },
+       {
+        "at": "faces",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Some simply looked, while others named the emotion they saw.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "looked",
+        "do": "mood",
+        "who": "woman",
+        "mood": "sad",
+        "pose": "hold"
+       },
+       {
+        "at": "named",
+        "do": "say",
+        "who": "woman",
+        "text": "She looks angry"
+       }
+      ]
+     },
+     {
+      "say": "Putting feelings into words quickly quieted deep emotional circuits.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "words",
+        "do": "meter",
+        "label": "Alarm Signal",
+        "from": 80,
+        "to": 25,
+        "real": false
+       },
+       {
+        "at": "quieted",
+        "do": "mood",
+        "who": "woman",
+        "mood": "think",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "The alarm center in their brain cooled down right away.",
+      "room": "home",
+      "show": [
+       {
+        "at": "alarm",
+        "do": "enter",
+        "who": "boy"
+       },
+       {
+        "at": "brain",
+        "do": "mood",
+        "who": "boy",
+        "mood": "angry",
+        "pose": "cross"
+       },
+       {
+        "at": "cooled",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Language centers took control, helping them feel grounded and calm.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Language",
+        "do": "say",
+        "who": "woman",
+        "text": "You feel upset"
+       },
+       {
+        "at": "calm",
+        "do": "mood",
+        "who": "boy",
+        "mood": "happy",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "First, pause and gently name what you see.",
+      "room": "none",
+      "show": [
+       {
+        "at": "name",
+        "do": "check",
+        "text": "Name Feeling",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Try saying: it looks like you feel really frustrated.",
+      "room": "none",
+      "show": [
+       {
+        "at": "saying",
+        "do": "check",
+        "text": "Offer Words",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "How do you handle big feelings at home? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "feelings",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     }
+    ],
+    "description": "Telling a child to calm down rarely works. Neuroscientists found that putting feelings into words directly dampens reactivity in the emotional brain. Study: Lieberman et al., 2007, Psychological Science.",
+    "tags": [
+     "parenting",
+     "psychology",
+     "neuroscience",
+     "emotions",
+     "kids",
+     "tantrums",
+     "family",
+     "brain talk show",
+     "calm down"
+    ],
+    "pillar": "family",
+    "topic": "Naming a child's feelings calms them (affect labeling)",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 11,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224180432/video.mp4",
+   "duration": 41.7,
+   "thumb_look": "top.center.wrg.cheer.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261224180432/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224180432.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224180432.mp4"
   }
  },
  "used_topics": [
@@ -3863,7 +4072,8 @@
   "family-yelling-at-teenagers-backfires-wang-kenn",
   "myth-myth-the-mozart-effect-makes-babies-smar",
   "love-the-5-to-1-ratio-of-positive-to-negative",
-  "memory-spacing-your-study-beats-cramming"
+  "memory-spacing-your-study-beats-cramming",
+  "family-naming-a-child-s-feelings-calms-them-aff"
  ],
  "posted": [
   {
@@ -4102,8 +4312,8 @@
   }
  ],
  "paused": false,
- "turn": 26,
- "last_pillar": "memory",
+ "turn": 27,
+ "last_pillar": "family",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -4159,7 +4369,8 @@
   "top.right.wrg.point.l",
   "top.center.wgr.cheer.r",
   "bottom.left.wrg.wave.n",
-  "top.right.gwr.point.n"
+  "top.right.gwr.point.n",
+  "top.center.wrg.cheer.l"
  ],
- "series_n": 10
+ "series_n": 11
 }
