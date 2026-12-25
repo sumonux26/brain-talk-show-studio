@@ -4450,6 +4450,228 @@
     "youtube": "uF5yY6PZAAI",
     "facebook": "1222912733399872"
    }
+  },
+  "20261225180420": {
+   "stage": "approved",
+   "topic": "New-stuff happiness fades fast (hedonic adaptation)",
+   "pillar": "money",
+   "created": "2026-12-25T18:04:20.852914+00:00",
+   "script": {
+    "title": "Why Buying New Things Never Keeps You Happy (Hedonic Adaptation)",
+    "hook": {
+     "top": "NEW STUFF JOY",
+     "big": "WHY HAPPINESS FADES"
+    },
+    "beats": [
+     {
+      "say": "Why does new stuff stop feeling exciting so quickly?",
+      "room": "none",
+      "show": [
+       {
+        "at": "stuff",
+        "do": "prop",
+        "prop": "bag"
+       },
+       {
+        "at": "exciting",
+        "do": "prop",
+        "prop": "star"
+       }
+      ]
+     },
+     {
+      "say": "Our brains quickly get used to every upgrade.",
+      "room": "none",
+      "show": [
+       {
+        "at": "brains",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "upgrade",
+        "do": "meter",
+        "label": "Thrill",
+        "from": 90,
+        "to": 30,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "In a classic study, scientists tracked lottery winners.",
+      "room": "home",
+      "show": [
+       {
+        "at": "study",
+        "do": "source",
+        "text": "Brickman et al. 1978"
+       },
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "lottery",
+        "do": "prop",
+        "prop": "trophy"
+       }
+      ]
+     },
+     {
+      "say": "A man celebrated winning a fortune in cash.",
+      "room": "home",
+      "show": [
+       {
+        "at": "man",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "celebrated",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "cash",
+        "do": "prop",
+        "prop": "coin"
+       }
+      ]
+     },
+     {
+      "say": "A neighbor kept living an ordinary everyday life.",
+      "room": "home",
+      "show": [
+       {
+        "at": "neighbor",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "everyday",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Soon, both people had the same daily happiness.",
+      "room": "home",
+      "show": [
+       {
+        "at": "same",
+        "do": "equal"
+       },
+       {
+        "at": "happiness",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Psychologists call this adaptation: our brain resets to normal.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "adaptation",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "resets",
+        "do": "meter",
+        "label": "Happiness",
+        "from": 90,
+        "to": 50,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "New things become familiar, so the thrill fades.",
+      "room": "none",
+      "show": [
+       {
+        "at": "familiar",
+        "do": "prop",
+        "prop": "gift"
+       },
+       {
+        "at": "fades",
+        "do": "no",
+        "what": "gift"
+       }
+      ]
+     },
+     {
+      "say": "Pause before buying to test if you really need it.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Pause",
+        "do": "check",
+        "text": "Wait 72 hours",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Spend on shared experiences instead of more objects.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Spend",
+        "do": "check",
+        "text": "Buy memories",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "What purchase lost its thrill fastest? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "thrill",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Ever wonder why unboxing a new gadget feels amazing, but the excitement vanishes days later? Psychologists call this hedonic adaptation, our brain's tendency to return to a baseline happiness level. Study: Brickman, Coates, & Janoff-Bulman, 1978, Journal of Personality and Social Psychology.",
+    "tags": [
+     "psychology",
+     "money brain",
+     "hedonic adaptation",
+     "happiness",
+     "minimalism",
+     "consumerism",
+     "brain science",
+     "spending habits"
+    ],
+    "pillar": "money",
+    "topic": "New-stuff happiness fades fast (hedonic adaptation)",
+    "v": 2,
+    "theme": "green"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 14,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225180420/video.mp4",
+   "duration": 42.0,
+   "thumb_look": "top.right.gwr.wave.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225180420/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225180420.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225180420.mp4"
   }
  },
  "used_topics": [
@@ -4481,7 +4703,8 @@
   "memory-spacing-your-study-beats-cramming",
   "family-naming-a-child-s-feelings-calms-them-aff",
   "focus-single-tasking-with-a-one-tab-rule",
-  "love-poor-sleep-makes-couples-fight-more-gord"
+  "love-poor-sleep-makes-couples-fight-more-gord",
+  "money-new-stuff-happiness-fades-fast-hedonic-a"
  ],
  "posted": [
   {
@@ -4747,8 +4970,8 @@
   }
  ],
  "paused": false,
- "turn": 29,
- "last_pillar": "love",
+ "turn": 30,
+ "last_pillar": "money",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -4807,7 +5030,8 @@
   "top.right.gwr.point.n",
   "top.center.wrg.cheer.l",
   "bottom.center.wgr.wave.r",
-  "bottom.left.wrg.point.n"
+  "bottom.left.wrg.point.n",
+  "top.right.gwr.wave.n"
  ],
- "series_n": 13
+ "series_n": 14
 }
