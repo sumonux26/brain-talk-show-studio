@@ -4914,7 +4914,7 @@
    }
   },
   "20261225182842": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Doomscrolling and anxiety",
    "pillar": "focus",
    "created": "2026-12-25T18:28:42.692964+00:00",
@@ -5141,7 +5141,11 @@
    "thumb_look": "bottom.left.gwr.point.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225182842/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225182842.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225182842.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225182842.mp4",
+   "posted": {
+    "youtube": "k0LD3e9A_No",
+    "facebook": "1739670684174440"
+   }
   }
  },
  "used_topics": [
@@ -5457,6 +5461,15 @@
    "at": "2026-12-25T18:24:58.422258+00:00",
    "youtube": "5P_FU88C9Vc",
    "facebook": "1053857473697546"
+  },
+  {
+   "id": "20261225182842",
+   "topic": "Doomscrolling and anxiety",
+   "pillar": "focus",
+   "title": "Why Doomscrolling Makes You Anxious in 2 Minutes",
+   "at": "2026-12-25T18:35:06.559215+00:00",
+   "youtube": "k0LD3e9A_No",
+   "facebook": "1739670684174440"
   }
  ],
  "paused": false,
@@ -5470,22 +5483,22 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-25T18:24:58.422241+00:00",
+ "last_post_at": "2026-12-25T18:35:06.559198+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
-  {
-   "vid": "zYX3z7FaJvs",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225180420.jpg",
-   "at": "2026-12-25T18:14:34.619109+00:00",
-   "tries": 0,
-   "title": "Why Buying New Things Never Keeps You Happy (Hedonic Adaptat"
-  },
   {
    "vid": "5P_FU88C9Vc",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225181707.jpg",
    "at": "2026-12-25T18:24:36.900339+00:00",
    "tries": 0,
    "title": "Why Doing New Things Together Keeps Couples in Love"
+  },
+  {
+   "vid": "k0LD3e9A_No",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225182842.jpg",
+   "at": "2026-12-25T18:34:58.358618+00:00",
+   "tries": 0,
+   "title": "Why Doomscrolling Makes You Anxious in 2 Minutes"
   }
  ],
  "thumb_redo": [
