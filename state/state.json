@@ -4452,7 +4452,7 @@
    }
   },
   "20261225180420": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "New-stuff happiness fades fast (hedonic adaptation)",
    "pillar": "money",
    "created": "2026-12-25T18:04:20.852914+00:00",
@@ -4671,7 +4671,243 @@
    "thumb_look": "top.right.gwr.wave.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225180420/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225180420.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225180420.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225180420.mp4",
+   "posted": {
+    "youtube": "zYX3z7FaJvs",
+    "facebook": "1898808534743104"
+   }
+  },
+  "20261225181707": {
+   "stage": "approved",
+   "topic": "Doing new, exciting things together brings couples closer (Aron)",
+   "pillar": "love",
+   "created": "2026-12-25T18:17:07.398673+00:00",
+   "script": {
+    "title": "Why Doing New Things Together Keeps Couples in Love",
+    "hook": {
+     "top": "Bored in love?",
+     "big": "Try this together"
+    },
+    "beats": [
+     {
+      "say": "Does your relationship feel a bit repetitive lately?",
+      "room": "none",
+      "show": [
+       {
+        "at": "relationship",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "repetitive",
+        "do": "prop",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Science shows trying new things together brings back closeness.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Science",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "closeness",
+        "do": "prop",
+        "prop": "star"
+       }
+      ]
+     },
+     {
+      "say": "Researcher Arthur Aron invited married couples into a lab.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Arthur",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "lab",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "Some couples did pleasant but normal, familiar tasks.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "couples",
+        "do": "source",
+        "text": "Aron et al. 2000"
+       },
+       {
+        "at": "familiar",
+        "do": "prop",
+        "prop": "puzzle_easy"
+       },
+       {
+        "at": "tasks",
+        "do": "mood",
+        "who": "woman",
+        "mood": "think",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "Others tackled silly, exciting obstacle games together.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "tackled",
+        "do": "prop",
+        "prop": "dumbbell"
+       },
+       {
+        "at": "exciting",
+        "do": "jump",
+        "who": "man"
+       },
+       {
+        "at": "together",
+        "do": "jump",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Couples in the exciting game reported higher relationship happiness.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "higher",
+        "do": "meter",
+        "label": "Closeness",
+        "from": 40,
+        "to": 85,
+        "real": false
+       },
+       {
+        "at": "happiness",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Shared excitement made partners feel closer right away.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "closer",
+        "do": "equal"
+       },
+       {
+        "at": "away",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "New thrills release dopamine, linking excitement to your partner.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "thrills",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "partner",
+        "do": "think",
+        "who": "man",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Swap your quiet movie night for a fun new hobby.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Swap",
+        "do": "check",
+        "text": "Try new hobby",
+        "prop": "puzzle_hard"
+       }
+      ]
+     },
+     {
+      "say": "Cook an unfamiliar recipe or explore a new trail.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Cook",
+        "do": "check",
+        "text": "Cook together",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "What new adventure will you try together? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "adventure",
+        "do": "prop",
+        "prop": "balloon"
+       },
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Routine dates can leave relationships feeling stagnant. Psychology research shows that sharing novel, exciting challenges can rekindle emotional closeness. Study: Aron et al., 2000, Journal of Personality and Social Psychology.",
+    "tags": [
+     "relationships",
+     "love",
+     "couples",
+     "psychology",
+     "dating advice",
+     "marriage tips",
+     "brain science",
+     "closeness",
+     "novelty",
+     "relationship advice"
+    ],
+    "pillar": "love",
+    "topic": "Doing new, exciting things together brings couples closer (Aron)",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 15,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225181707/video.mp4",
+   "duration": 44.7,
+   "thumb_look": "top.center.wrg.shrug.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225181707/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225181707.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225181707.mp4"
   }
  },
  "used_topics": [
@@ -4704,7 +4940,8 @@
   "family-naming-a-child-s-feelings-calms-them-aff",
   "focus-single-tasking-with-a-one-tab-rule",
   "love-poor-sleep-makes-couples-fight-more-gord",
-  "money-new-stuff-happiness-fades-fast-hedonic-a"
+  "money-new-stuff-happiness-fades-fast-hedonic-a",
+  "love-doing-new-exciting-things-together-bring"
  ],
  "posted": [
   {
@@ -4967,11 +5204,20 @@
    "at": "2026-12-24T19:05:01.656865+00:00",
    "youtube": "uF5yY6PZAAI",
    "facebook": "1222912733399872"
+  },
+  {
+   "id": "20261225180420",
+   "topic": "New-stuff happiness fades fast (hedonic adaptation)",
+   "pillar": "money",
+   "title": "Why Buying New Things Never Keeps You Happy (Hedonic Adaptation)",
+   "at": "2026-12-25T18:14:42.001177+00:00",
+   "youtube": "zYX3z7FaJvs",
+   "facebook": "1898808534743104"
   }
  ],
  "paused": false,
- "turn": 30,
- "last_pillar": "money",
+ "turn": 31,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -4980,9 +5226,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-24T19:05:01.656850+00:00",
+ "last_post_at": "2026-12-25T18:14:42.001155+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "zYX3z7FaJvs",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225180420.jpg",
+   "at": "2026-12-25T18:14:34.619109+00:00",
+   "tries": 0,
+   "title": "Why Buying New Things Never Keeps You Happy (Hedonic Adaptat"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -5031,7 +5285,8 @@
   "top.center.wrg.cheer.l",
   "bottom.center.wgr.wave.r",
   "bottom.left.wrg.point.n",
-  "top.right.gwr.wave.n"
+  "top.right.gwr.wave.n",
+  "top.center.wrg.shrug.l"
  ],
- "series_n": 14
+ "series_n": 15
 }
