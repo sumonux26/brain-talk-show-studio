@@ -4678,7 +4678,7 @@
    }
   },
   "20261225181707": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Doing new, exciting things together brings couples closer (Aron)",
    "pillar": "love",
    "created": "2026-12-25T18:17:07.398673+00:00",
@@ -4907,7 +4907,241 @@
    "thumb_look": "top.center.wrg.shrug.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225181707/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225181707.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225181707.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225181707.mp4",
+   "posted": {
+    "youtube": "5P_FU88C9Vc",
+    "facebook": "1053857473697546"
+   }
+  },
+  "20261225182842": {
+   "stage": "approved",
+   "topic": "Doomscrolling and anxiety",
+   "pillar": "focus",
+   "created": "2026-12-25T18:28:42.692964+00:00",
+   "script": {
+    "title": "Why Doomscrolling Makes You Anxious in 2 Minutes",
+    "hook": {
+     "top": "Stop Scrolling",
+     "big": "Why News Hurts"
+    },
+    "beats": [
+     {
+      "say": "Does reading bad news online make you feel anxious?",
+      "room": "none",
+      "show": [
+       {
+        "at": "bad",
+        "do": "prop",
+        "prop": "storm"
+       },
+       {
+        "at": "anxious",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Yes, doomscrolling harms your mood in just two minutes.",
+      "room": "none",
+      "show": [
+       {
+        "at": "harms",
+        "do": "meter",
+        "label": "Worry",
+        "from": 20,
+        "to": 75,
+        "real": false
+       },
+       {
+        "at": "two",
+        "do": "prop",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Researchers tested this with hundreds of smartphone users.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "tested",
+        "do": "source",
+        "text": "Buchanan et al. 2021"
+       },
+       {
+        "at": "smartphone",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "One group scrolled negative headlines on their screen.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "negative",
+        "do": "mood",
+        "who": "woman",
+        "mood": "sad",
+        "pose": "hold"
+       },
+       {
+        "at": "screen",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Another group read cheerful stories instead.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "Another",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "cheerful",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Minutes of doom news caused an immediate drop in happiness.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "doom",
+        "do": "mood",
+        "who": "woman",
+        "mood": "sad",
+        "pose": "cross"
+       },
+       {
+        "at": "drop",
+        "do": "meter",
+        "label": "Happiness",
+        "from": 70,
+        "to": 30,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Our brains naturally scan for threats to survive.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "brains",
+        "do": "mood",
+        "who": "scientist",
+        "mood": "think",
+        "pose": "point"
+       },
+       {
+        "at": "threats",
+        "do": "think",
+        "who": "woman",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Endless feeds trick our minds into feeling constant danger.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "trick",
+        "do": "mood",
+        "who": "woman",
+        "mood": "shock",
+        "pose": "shrug"
+       },
+       {
+        "at": "danger",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Set a daily timer when reading news feeds.",
+      "room": "none",
+      "show": [
+       {
+        "at": "timer",
+        "do": "check",
+        "text": "Set news timer",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Balance your feed with uplifting creators and hobbies.",
+      "room": "none",
+      "show": [
+       {
+        "at": "uplifting",
+        "do": "check",
+        "text": "Add calm feeds",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "How often do you catch yourself doomscrolling? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "doomscrolling",
+        "do": "prop",
+        "prop": "phone"
+       },
+       {
+        "at": "below",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Scrolling through negative headlines can harm your mood within two to four minutes. Discover what happens to your brain and how to protect your peace. Study: Buchanan et al., 2021, PLOS ONE.",
+    "tags": [
+     "doomscrolling",
+     "mental health",
+     "anxiety",
+     "psychology",
+     "screen time",
+     "focus",
+     "habits",
+     "brain facts",
+     "digital wellness",
+     "wellness tips"
+    ],
+    "pillar": "focus",
+    "topic": "Doomscrolling and anxiety",
+    "v": 2,
+    "theme": "blue"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 16,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225182842/video.mp4",
+   "duration": 42.2,
+   "thumb_look": "bottom.left.gwr.point.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261225182842/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225182842.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225182842.mp4"
   }
  },
  "used_topics": [
@@ -4941,7 +5175,8 @@
   "focus-single-tasking-with-a-one-tab-rule",
   "love-poor-sleep-makes-couples-fight-more-gord",
   "money-new-stuff-happiness-fades-fast-hedonic-a",
-  "love-doing-new-exciting-things-together-bring"
+  "love-doing-new-exciting-things-together-bring",
+  "focus-doomscrolling-and-anxiety"
  ],
  "posted": [
   {
@@ -5213,11 +5448,20 @@
    "at": "2026-12-25T18:14:42.001177+00:00",
    "youtube": "zYX3z7FaJvs",
    "facebook": "1898808534743104"
+  },
+  {
+   "id": "20261225181707",
+   "topic": "Doing new, exciting things together brings couples closer (Aron)",
+   "pillar": "love",
+   "title": "Why Doing New Things Together Keeps Couples in Love",
+   "at": "2026-12-25T18:24:58.422258+00:00",
+   "youtube": "5P_FU88C9Vc",
+   "facebook": "1053857473697546"
   }
  ],
  "paused": false,
- "turn": 31,
- "last_pillar": "love",
+ "turn": 32,
+ "last_pillar": "focus",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -5226,7 +5470,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-25T18:14:42.001155+00:00",
+ "last_post_at": "2026-12-25T18:24:58.422241+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -5235,6 +5479,13 @@
    "at": "2026-12-25T18:14:34.619109+00:00",
    "tries": 0,
    "title": "Why Buying New Things Never Keeps You Happy (Hedonic Adaptat"
+  },
+  {
+   "vid": "5P_FU88C9Vc",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225181707.jpg",
+   "at": "2026-12-25T18:24:36.900339+00:00",
+   "tries": 0,
+   "title": "Why Doing New Things Together Keeps Couples in Love"
   }
  ],
  "thumb_redo": [
@@ -5286,7 +5537,8 @@
   "bottom.center.wgr.wave.r",
   "bottom.left.wrg.point.n",
   "top.right.gwr.wave.n",
-  "top.center.wrg.shrug.l"
+  "top.center.wrg.shrug.l",
+  "bottom.left.gwr.point.l"
  ],
- "series_n": 15
+ "series_n": 16
 }
