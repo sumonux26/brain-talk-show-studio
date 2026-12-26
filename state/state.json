@@ -5556,7 +5556,7 @@
    }
   },
   "20261226184325": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The sunk cost trap",
    "pillar": "money",
    "created": "2026-12-26T18:43:25.847593+00:00",
@@ -5748,7 +5748,215 @@
    "thumb_look": "top.center.wgr.shrug.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226184325/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226184325.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226184325.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226184325.mp4",
+   "posted": {
+    "youtube": "aMfXJo7agWA",
+    "facebook": "1781903853519657"
+   }
+  },
+  "20261226185700": {
+   "stage": "approved",
+   "topic": "Hungry people get angrier at their partner (Bushman, 2014)",
+   "pillar": "love",
+   "created": "2026-12-26T18:57:00.514650+00:00",
+   "script": {
+    "title": "Why Hunger Makes You Fight With Your Partner",
+    "hook": {
+     "top": "Angry at Love?",
+     "big": "Check Your Hunger"
+    },
+    "beats": [
+     {
+      "say": "Do you get upset with your partner out of nowhere?",
+      "room": "none",
+      "show": [
+       {
+        "at": "partner",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "In many couples, anger actually starts with an empty stomach.",
+      "room": "none",
+      "show": [
+       {
+        "at": "anger",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Scientists tracked over one hundred married couples for three weeks.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "couples",
+        "do": "source",
+        "text": "Bushman et al. 2014"
+       }
+      ]
+     },
+     {
+      "say": "Each night, spouses tested their own blood sugar before bed.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "Each",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "spouses",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "bed",
+        "do": "prop",
+        "prop": "moon"
+       }
+      ]
+     },
+     {
+      "say": "Then they could secretly stick pins into a doll representing their partner.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "stick",
+        "do": "mood",
+        "who": "woman",
+        "mood": "angry",
+        "pose": "hold"
+       },
+       {
+        "at": "partner",
+        "do": "mood",
+        "who": "man",
+        "mood": "shock",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "People with lower sugar levels stuck twice as many pins.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "sugar",
+        "do": "meter",
+        "label": "Blood Sugar",
+        "from": 80,
+        "to": 20,
+        "real": false
+       },
+       {
+        "at": "twice",
+        "do": "meter",
+        "label": "Pins Stuck",
+        "from": 20,
+        "to": 80,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "When brain energy drops, our self-control center struggles to calm irritation.",
+      "room": "home",
+      "show": [
+       {
+        "at": "When",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "brain",
+        "do": "think",
+        "who": "man",
+        "prop": "bulb"
+       },
+       {
+        "at": "struggles",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "think"
+       }
+      ]
+     },
+     {
+      "say": "Before tough talks, have a healthy snack together.",
+      "room": "none",
+      "show": [
+       {
+        "at": "talks",
+        "do": "check",
+        "text": "Eat a snack",
+        "prop": "cupcake"
+       }
+      ]
+     },
+     {
+      "say": "Notice your body before blaming your partner.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Notice",
+        "do": "check",
+        "text": "Check hunger",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Have you ever argued just because you were hungry? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "argued",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     }
+    ],
+    "description": "Find out why low blood sugar can trigger arguments between couples. Learn simple ways to keep relationship peace before dinner. Study: Bushman et al., 2014, PNAS.",
+    "tags": [
+     "psychology",
+     "couples",
+     "relationships",
+     "hangry",
+     "science",
+     "brain facts",
+     "communication",
+     "health",
+     "love"
+    ],
+    "pillar": "love",
+    "topic": "Hungry people get angrier at their partner (Bushman, 2014)",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 19,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226185700/video.mp4",
+   "duration": 42.6,
+   "thumb_look": "bottom.left.gwr.point.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226185700/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226185700.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226185700.mp4"
   }
  },
  "used_topics": [
@@ -5785,7 +5993,8 @@
   "love-doing-new-exciting-things-together-bring",
   "focus-doomscrolling-and-anxiety",
   "family-kids-copy-what-you-do-not-what-you-say",
-  "money-the-sunk-cost-trap"
+  "money-the-sunk-cost-trap",
+  "love-hungry-people-get-angrier-at-their-partn"
  ],
  "posted": [
   {
@@ -6093,11 +6302,20 @@
    "at": "2026-12-26T18:42:19.466008+00:00",
    "youtube": "SEz_0M2TYZA",
    "facebook": "2397477101011129"
+  },
+  {
+   "id": "20261226184325",
+   "topic": "The sunk cost trap",
+   "pillar": "money",
+   "title": "Why You Can't Stop Finishing Things You Hate",
+   "at": "2026-12-26T18:55:36.416561+00:00",
+   "youtube": "aMfXJo7agWA",
+   "facebook": "1781903853519657"
   }
  ],
  "paused": false,
- "turn": 34,
- "last_pillar": "money",
+ "turn": 35,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -6106,7 +6324,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-26T18:42:19.465989+00:00",
+ "last_post_at": "2026-12-26T18:55:36.416546+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -6115,6 +6333,13 @@
    "at": "2026-12-26T18:42:12.430657+00:00",
    "tries": 0,
    "title": "22 Psychology Facts About You and the People You Love | Brai"
+  },
+  {
+   "vid": "aMfXJo7agWA",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226184325.jpg",
+   "at": "2026-12-26T18:55:28.212201+00:00",
+   "tries": 0,
+   "title": "Why You Can't Stop Finishing Things You Hate"
   }
  ],
  "thumb_redo": [
@@ -6169,9 +6394,10 @@
   "top.center.wrg.shrug.l",
   "bottom.left.gwr.point.l",
   "bottom.right.wrg.cheer.n",
-  "top.center.wgr.shrug.r"
+  "top.center.wgr.shrug.r",
+  "bottom.left.gwr.point.r"
  ],
- "series_n": 18,
+ "series_n": 19,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
