@@ -5148,7 +5148,7 @@
    }
   },
   "20261226180441": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Kids copy what you do, not what you say",
    "pillar": "family",
    "created": "2026-12-26T18:04:41.350672+00:00",
@@ -5383,10 +5383,14 @@
    "thumb_look": "bottom.right.wrg.cheer.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226180441/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226180441.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226180441.mp4",
+   "posted": {
+    "youtube": "FDoJgsLG764",
+    "facebook": "2596043814195260"
+   }
   },
   "20261226180441W": {
-   "stage": "make",
+   "stage": "approved",
    "weekly": true,
    "fmt": "long",
    "week": 1,
@@ -5528,8 +5532,24 @@
     }
    ],
    "script": {
-    "title": "Week 1"
-   }
+    "title": "22 Psychology Facts About You and the People You Love | Brain Talk Show Week 1",
+    "description": "This week's Brain Facts in one video. Watch them all and tell us which one surprised you most!\n\n1. Why a 20-Minute Pause Can Save Your Relationship\n2. Why Multitasking Is a Myth and How to Truly Focus\n3. Why Comparing Kids Backfires (And What to Do Instead)\n4. Why Yawning Is Contagious (And What It Means)\n5. How You React to Good News Predicts Your Relationship's Future\n6. How a Quick Nature Walk Calms Overthinking\n7. Brain Fact #1: Why Family Dinners Protect Kids' Mental Health\n8. Brain Fact #2: Why Short Breaks Instantly Restore Your Focus\n9. Brain Fact #3: Why Shared Experiences Keep Couples Happier Than Gifts\n10. Brain Fact #4: Why Words Get Stuck on the Tip of Your Tongue\n11. Brain Fact #5: Why You Should Listen First and Fix Later\n12. Brain Fact #6: Why Your Phone Drains Your Brain Even When Turned Off\n13. Brain Fact #7: Why Yelling at Teenagers Backfires\n14. Brain Fact #8: Does Mozart Really Make Babies Smarter? Brain Myth Debunked\n15. Brain Fact #9: The 5 to 1 Rule That Protects Happy Couples\n16. Brain Fact #10: Why Spacing Beats Cramming for Exams\n17. Brain Fact #11: Why Naming Feelings Calms Children Faster\n18. Brain Fact #12: Why Keeping 20 Tabs Open Ruins Focus (And How to Fix It)\n19. Brain Fact #13: Why Poor Sleep Causes Relationship Fights\n20. Brain Fact #14: Why Buying New Things Never Keeps You Happy (Hedonic Adaptation)\n21. Brain Fact #15: Why Doing New Things Together Keeps Couples in Love\n22. Brain Fact #16: Why Doomscrolling Makes You Anxious in 2 Minutes\n\nA new Brain Fact every day: subscribe so you don't miss one.\n\n#psychology #brain #relationships #parenting",
+    "tags": [
+     "psychology",
+     "brain facts",
+     "relationships",
+     "parenting",
+     "self improvement",
+     "psychology facts",
+     "brain talk show",
+     "compilation"
+    ]
+   },
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226180441W/video.mp4",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226180441W/thumb.png",
+   "duration": 937.5,
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441W.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226180441W.mp4"
   }
  },
  "used_topics": [
@@ -5855,6 +5875,15 @@
    "at": "2026-12-25T18:35:06.559215+00:00",
    "youtube": "k0LD3e9A_No",
    "facebook": "1739670684174440"
+  },
+  {
+   "id": "20261226180441",
+   "topic": "Kids copy what you do, not what you say",
+   "pillar": "family",
+   "title": "Why Kids Copy What You Do, Not What You Say",
+   "at": "2026-12-26T18:14:40.611648+00:00",
+   "youtube": "FDoJgsLG764",
+   "facebook": "2596043814195260"
   }
  ],
  "paused": false,
@@ -5868,9 +5897,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-25T18:35:06.559198+00:00",
+ "last_post_at": "2026-12-26T18:14:40.611631+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "FDoJgsLG764",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441.jpg",
+   "at": "2026-12-26T18:14:31.019294+00:00",
+   "tries": 0,
+   "title": "Why Kids Copy What You Do, Not What You Say"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
