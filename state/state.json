@@ -5390,7 +5390,7 @@
    }
   },
   "20261226180441W": {
-   "stage": "approved",
+   "stage": "done",
    "weekly": true,
    "fmt": "long",
    "week": 1,
@@ -5549,7 +5549,206 @@
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226180441W/thumb.png",
    "duration": 937.5,
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441W.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226180441W.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226180441W.mp4",
+   "posted": {
+    "youtube": "SEz_0M2TYZA",
+    "facebook": "2397477101011129"
+   }
+  },
+  "20261226184325": {
+   "stage": "approved",
+   "topic": "The sunk cost trap",
+   "pillar": "money",
+   "created": "2026-12-26T18:43:25.847593+00:00",
+   "script": {
+    "title": "Why You Can't Stop Finishing Things You Hate",
+    "hook": {
+     "top": "THE MONEY TRAP",
+     "big": "WHY WE WASTE TIME"
+    },
+    "beats": [
+     {
+      "say": "Ever finish a bad movie just because you paid?",
+      "room": "none",
+      "show": [
+       {
+        "at": "paid",
+        "do": "prop",
+        "prop": "coin"
+       }
+      ]
+     },
+     {
+      "say": "Your brain hates waste, so it steals your time.",
+      "room": "none",
+      "show": [
+       {
+        "at": "waste",
+        "do": "prop",
+        "prop": "coin"
+       },
+       {
+        "at": "time",
+        "do": "prop",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "In a study, a researcher offered a man two trips.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "study",
+        "do": "source",
+        "text": "Arkes & Blumer 1985"
+       },
+       {
+        "at": "researcher",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "man",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "One cost more, but the cheaper trip was more fun.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "cost",
+        "do": "prop",
+        "prop": "coin"
+       },
+       {
+        "at": "fun",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "He could pick only one for the weekend.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "pick",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "think"
+       },
+       {
+        "at": "weekend",
+        "do": "prop",
+        "prop": "calendar"
+       }
+      ]
+     },
+     {
+      "say": "Fifty-four percent picked the worse trip because it cost more.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "54%",
+        "label": "Chose the worse trip"
+       },
+       {
+        "at": "worse",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "The cash was gone, but brains hate admitting loss.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "cash",
+        "do": "no",
+        "what": "coin"
+       },
+       {
+        "at": "loss",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "cross"
+       }
+      ]
+     },
+     {
+      "say": "Ask if you would choose this today for free.",
+      "room": "none",
+      "show": [
+       {
+        "at": "free",
+        "do": "check",
+        "text": "Ignore cost",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Walk away, because your time is worth more.",
+      "room": "none",
+      "show": [
+       {
+        "at": "time",
+        "do": "check",
+        "text": "Save your time",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "What did you finish just because you paid? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "When you pay for something bad, your brain pushes you to stick with it just to avoid feeling wasteful. In reality, staying only costs you precious time. Study: Arkes & Blumer (1985), Organizational Behavior and Human Decision Processes.",
+    "tags": [
+     "psychology",
+     "sunk cost fallacy",
+     "money habits",
+     "decision making",
+     "brain science",
+     "productivity tips",
+     "behavioral economics",
+     "mental traps",
+     "smart choices"
+    ],
+    "pillar": "money",
+    "topic": "The sunk cost trap",
+    "v": 2,
+    "theme": "green"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 18,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226184325/video.mp4",
+   "duration": 34.8,
+   "thumb_look": "top.center.wgr.shrug.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226184325/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226184325.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226184325.mp4"
   }
  },
  "used_topics": [
@@ -5585,7 +5784,8 @@
   "money-new-stuff-happiness-fades-fast-hedonic-a",
   "love-doing-new-exciting-things-together-bring",
   "focus-doomscrolling-and-anxiety",
-  "family-kids-copy-what-you-do-not-what-you-say"
+  "family-kids-copy-what-you-do-not-what-you-say",
+  "money-the-sunk-cost-trap"
  ],
  "posted": [
   {
@@ -5884,11 +6084,20 @@
    "at": "2026-12-26T18:14:40.611648+00:00",
    "youtube": "FDoJgsLG764",
    "facebook": "2596043814195260"
+  },
+  {
+   "id": "20261226180441W",
+   "topic": "Week 1",
+   "pillar": "weekly",
+   "title": "22 Psychology Facts About You and the People You Love | Brain Talk Show Week 1",
+   "at": "2026-12-26T18:42:19.466008+00:00",
+   "youtube": "SEz_0M2TYZA",
+   "facebook": "2397477101011129"
   }
  ],
  "paused": false,
- "turn": 33,
- "last_pillar": "family",
+ "turn": 34,
+ "last_pillar": "money",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -5897,15 +6106,15 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-26T18:14:40.611631+00:00",
+ "last_post_at": "2026-12-26T18:42:19.465989+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
-   "vid": "FDoJgsLG764",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441.jpg",
-   "at": "2026-12-26T18:14:31.019294+00:00",
+   "vid": "SEz_0M2TYZA",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441W.jpg",
+   "at": "2026-12-26T18:42:12.430657+00:00",
    "tries": 0,
-   "title": "Why Kids Copy What You Do, Not What You Say"
+   "title": "22 Psychology Facts About You and the People You Love | Brai"
   }
  ],
  "thumb_redo": [
@@ -5959,9 +6168,10 @@
   "top.right.gwr.wave.n",
   "top.center.wrg.shrug.l",
   "bottom.left.gwr.point.l",
-  "bottom.right.wrg.cheer.n"
+  "bottom.right.wrg.cheer.n",
+  "top.center.wgr.shrug.r"
  ],
- "series_n": 17,
+ "series_n": 18,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
