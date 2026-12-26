@@ -5755,7 +5755,7 @@
    }
   },
   "20261226185700": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Hungry people get angrier at their partner (Bushman, 2014)",
    "pillar": "love",
    "created": "2026-12-26T18:57:00.514650+00:00",
@@ -5956,7 +5956,11 @@
    "thumb_look": "bottom.left.gwr.point.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226185700/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226185700.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226185700.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226185700.mp4",
+   "posted": {
+    "youtube": "6eDt0GP7x24",
+    "facebook": "4692111644407465"
+   }
   }
  },
  "used_topics": [
@@ -6311,6 +6315,15 @@
    "at": "2026-12-26T18:55:36.416561+00:00",
    "youtube": "aMfXJo7agWA",
    "facebook": "1781903853519657"
+  },
+  {
+   "id": "20261226185700",
+   "topic": "Hungry people get angrier at their partner (Bushman, 2014)",
+   "pillar": "love",
+   "title": "Why Hunger Makes You Fight With Your Partner",
+   "at": "2026-12-26T19:05:23.269355+00:00",
+   "youtube": "6eDt0GP7x24",
+   "facebook": "4692111644407465"
   }
  ],
  "paused": false,
@@ -6324,22 +6337,22 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-26T18:55:36.416546+00:00",
+ "last_post_at": "2026-12-26T19:05:23.269339+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
-  {
-   "vid": "SEz_0M2TYZA",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441W.jpg",
-   "at": "2026-12-26T18:42:12.430657+00:00",
-   "tries": 0,
-   "title": "22 Psychology Facts About You and the People You Love | Brai"
-  },
   {
    "vid": "aMfXJo7agWA",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226184325.jpg",
    "at": "2026-12-26T18:55:28.212201+00:00",
    "tries": 0,
    "title": "Why You Can't Stop Finishing Things You Hate"
+  },
+  {
+   "vid": "6eDt0GP7x24",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226185700.jpg",
+   "at": "2026-12-26T19:05:11.774607+00:00",
+   "tries": 0,
+   "title": "Why Hunger Makes You Fight With Your Partner"
   }
  ],
  "thumb_redo": [
