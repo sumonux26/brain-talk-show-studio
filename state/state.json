@@ -5146,6 +5146,390 @@
     "youtube": "k0LD3e9A_No",
     "facebook": "1739670684174440"
    }
+  },
+  "20261226180441": {
+   "stage": "approved",
+   "topic": "Kids copy what you do, not what you say",
+   "pillar": "family",
+   "created": "2026-12-26T18:04:41.350672+00:00",
+   "script": {
+    "title": "Why Kids Copy What You Do, Not What You Say",
+    "hook": {
+     "top": "Why Kids Copy",
+     "big": "Actions Beat Words"
+    },
+    "beats": [
+     {
+      "say": "Why do kids ignore advice but copy bad habits?",
+      "room": "none",
+      "show": [
+       {
+        "at": "advice",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "habits",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Their brains learn from actions, not spoken words.",
+      "room": "none",
+      "show": [
+       {
+        "at": "actions",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "words",
+        "do": "no",
+        "what": "chat"
+       }
+      ]
+     },
+     {
+      "say": "In classic studies, researchers gave children shiny coins.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Bryan & Walbek, 1970"
+       },
+       {
+        "at": "coins",
+        "do": "prop",
+        "prop": "coin"
+       }
+      ]
+     },
+     {
+      "say": "A woman told a boy to share coins.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "woman",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "boy",
+        "do": "enter",
+        "who": "boy"
+       },
+       {
+        "at": "told",
+        "do": "say",
+        "who": "woman",
+        "text": "Share your coins!"
+       }
+      ]
+     },
+     {
+      "say": "Then, she kept all her own coins.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "kept",
+        "do": "mood",
+        "who": "woman",
+        "mood": "sad",
+        "pose": "hold"
+       },
+       {
+        "at": "coins",
+        "do": "no",
+        "what": "coin"
+       }
+      ]
+     },
+     {
+      "say": "The boy copied her actions, ignoring her words.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "boy",
+        "do": "mood",
+        "who": "boy",
+        "mood": "think",
+        "pose": "cross"
+       },
+       {
+        "at": "actions",
+        "do": "equal"
+       },
+       {
+        "at": "words",
+        "do": "no",
+        "what": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Kids only shared when an adult shared first.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "shared",
+        "do": "mood",
+        "who": "boy",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "first",
+        "do": "yes",
+        "what": "coin"
+       }
+      ]
+     },
+     {
+      "say": "Growing brains mirror real actions, not sermons.",
+      "room": "home",
+      "show": [
+       {
+        "at": "brains",
+        "do": "enter",
+        "who": "girl"
+       },
+       {
+        "at": "mirror",
+        "do": "think",
+        "who": "girl",
+        "prop": "heart"
+       },
+       {
+        "at": "sermons",
+        "do": "no",
+        "what": "chat"
+       }
+      ]
+     },
+     {
+      "say": "First, show the exact habits you expect.",
+      "room": "none",
+      "show": [
+       {
+        "at": "show",
+        "do": "check",
+        "text": "Model habits",
+        "prop": "book"
+       },
+       {
+        "at": "expect",
+        "do": "prop",
+        "prop": "star"
+       }
+      ]
+     },
+     {
+      "say": "Put your phone down before asking for focus.",
+      "room": "none",
+      "show": [
+       {
+        "at": "phone",
+        "do": "check",
+        "text": "Lead by action",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "What habit did your child copy? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "habit",
+        "do": "prop",
+        "prop": "cupcake"
+       },
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Children learn much more from what you do than what you say. Classic experiments show that modeling behavior shapes habits far faster than verbal lectures. Study: Bryan & Walbek, 1970, Child Development.",
+    "tags": [
+     "parenting",
+     "psychology",
+     "childdevelopment",
+     "parentingtips",
+     "habits",
+     "brainscience",
+     "family",
+     "education"
+    ],
+    "pillar": "family",
+    "topic": "Kids copy what you do, not what you say",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 17,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226180441/video.mp4",
+   "duration": 38.7,
+   "thumb_look": "bottom.right.wrg.cheer.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261226180441/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261226180441.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261226180441.mp4"
+  },
+  "20261226180441W": {
+   "stage": "make",
+   "weekly": true,
+   "fmt": "long",
+   "week": 1,
+   "topic": "Week 1",
+   "pillar": "weekly",
+   "created": "2026-12-26T18:04:41.355180+00:00",
+   "shorts": [
+    {
+     "title": "Why a 20-Minute Pause Can Save Your Relationship",
+     "series_n": null,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219180456.mp4",
+     "thumb_url": null
+    },
+    {
+     "title": "Why Multitasking Is a Myth and How to Truly Focus",
+     "series_n": null,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219181434.mp4",
+     "thumb_url": null
+    },
+    {
+     "title": "Why Comparing Kids Backfires (And What to Do Instead)",
+     "series_n": null,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261219182502.mp4",
+     "thumb_url": null
+    },
+    {
+     "title": "Why Yawning Is Contagious (And What It Means)",
+     "series_n": null,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220180440.mp4",
+     "thumb_url": null
+    },
+    {
+     "title": "How You React to Good News Predicts Your Relationship's Future",
+     "series_n": null,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220181432.mp4",
+     "thumb_url": null
+    },
+    {
+     "title": "How a Quick Nature Walk Calms Overthinking",
+     "series_n": null,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261220182447.mp4",
+     "thumb_url": null
+    },
+    {
+     "title": "Why Family Dinners Protect Kids' Mental Health",
+     "series_n": 1,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221063945.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221063945.png"
+    },
+    {
+     "title": "Why Short Breaks Instantly Restore Your Focus",
+     "series_n": 2,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221180426.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221180426.png"
+    },
+    {
+     "title": "Why Shared Experiences Keep Couples Happier Than Gifts",
+     "series_n": 3,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221181649.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221181649.png"
+    },
+    {
+     "title": "Why Words Get Stuck on the Tip of Your Tongue",
+     "series_n": 4,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261221182623.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261221182623.png"
+    },
+    {
+     "title": "Why You Should Listen First and Fix Later",
+     "series_n": 5,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222180438.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222180438.png"
+    },
+    {
+     "title": "Why Your Phone Drains Your Brain Even When Turned Off",
+     "series_n": 6,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222181621.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222181621.png"
+    },
+    {
+     "title": "Why Yelling at Teenagers Backfires",
+     "series_n": 7,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261222182928.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261222182928.png"
+    },
+    {
+     "title": "Does Mozart Really Make Babies Smarter? Brain Myth Debunked",
+     "series_n": 8,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223180435.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223180435.png"
+    },
+    {
+     "title": "The 5 to 1 Rule That Protects Happy Couples",
+     "series_n": 9,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223181742.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223181742.png"
+    },
+    {
+     "title": "Why Spacing Beats Cramming for Exams",
+     "series_n": 10,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261223184648.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261223184648.png"
+    },
+    {
+     "title": "Why Naming Feelings Calms Children Faster",
+     "series_n": 11,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224180432.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224180432.png"
+    },
+    {
+     "title": "Why Keeping 20 Tabs Open Ruins Focus (And How to Fix It)",
+     "series_n": 12,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224183900.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224183900.png"
+    },
+    {
+     "title": "Why Poor Sleep Causes Relationship Fights",
+     "series_n": 13,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261224185646.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261224185646.png"
+    },
+    {
+     "title": "Why Buying New Things Never Keeps You Happy (Hedonic Adaptation)",
+     "series_n": 14,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225180420.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225180420.png"
+    },
+    {
+     "title": "Why Doing New Things Together Keeps Couples in Love",
+     "series_n": 15,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225181707.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225181707.png"
+    },
+    {
+     "title": "Why Doomscrolling Makes You Anxious in 2 Minutes",
+     "series_n": 16,
+     "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261225182842.mp4",
+     "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261225182842.png"
+    }
+   ],
+   "script": {
+    "title": "Week 1"
+   }
   }
  },
  "used_topics": [
@@ -5180,7 +5564,8 @@
   "love-poor-sleep-makes-couples-fight-more-gord",
   "money-new-stuff-happiness-fades-fast-hedonic-a",
   "love-doing-new-exciting-things-together-bring",
-  "focus-doomscrolling-and-anxiety"
+  "focus-doomscrolling-and-anxiety",
+  "family-kids-copy-what-you-do-not-what-you-say"
  ],
  "posted": [
   {
@@ -5473,8 +5858,8 @@
   }
  ],
  "paused": false,
- "turn": 32,
- "last_pillar": "focus",
+ "turn": 33,
+ "last_pillar": "family",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -5536,7 +5921,10 @@
   "bottom.left.wrg.point.n",
   "top.right.gwr.wave.n",
   "top.center.wrg.shrug.l",
-  "bottom.left.gwr.point.l"
+  "bottom.left.gwr.point.l",
+  "bottom.right.wrg.cheer.n"
  ],
- "series_n": 16
+ "series_n": 17,
+ "week_n": 1,
+ "last_weekly_day": "2026-12-27"
 }
