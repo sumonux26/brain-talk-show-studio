@@ -5961,6 +5961,197 @@
     "youtube": "6eDt0GP7x24",
     "facebook": "4692111644407465"
    }
+  },
+  "20261227180430": {
+   "stage": "approved",
+   "topic": "Caffeine late in the day hurts your sleep (Drake, 2013)",
+   "pillar": "habits",
+   "created": "2026-12-27T18:04:30.457270+00:00",
+   "script": {
+    "title": "Why Afternoon Coffee Ruins Your Sleep (Drake 2013)",
+    "hook": {
+     "top": "Late Coffee",
+     "big": "Ruins Your Sleep?"
+    },
+    "beats": [
+     {
+      "say": "Does your afternoon coffee secretly ruin your sleep tonight?",
+      "room": "none",
+      "show": [
+       {
+        "at": "coffee",
+        "do": "prop",
+        "prop": "cup"
+       },
+       {
+        "at": "sleep",
+        "do": "prop",
+        "prop": "moon"
+       }
+      ]
+     },
+     {
+      "say": "In studies, late caffeine can steal over an hour of rest.",
+      "room": "none",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Drake et al. 2013"
+       },
+       {
+        "at": "steal",
+        "do": "prop",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Scientists gave healthy adults caffeine six hours before bedtime.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "adults",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "caffeine",
+        "do": "prop",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "Then, each person tried to sleep normally in bed.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "person",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "sleep",
+        "do": "prop",
+        "prop": "bed"
+       }
+      ]
+     },
+     {
+      "say": "Even six hours later, they lost over one hour of sleep.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "lost",
+        "do": "number",
+        "value": "-1 hr",
+        "label": "Sleep lost"
+       },
+       {
+        "at": "sleep",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Caffeine blocks your natural sleep signals for many hours.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "Caffeine",
+        "do": "prop",
+        "prop": "cup"
+       },
+       {
+        "at": "sleep",
+        "do": "no",
+        "what": "moon"
+       }
+      ]
+     },
+     {
+      "say": "Your brain stays awake even when you feel tired.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "awake",
+        "do": "mood",
+        "who": "man",
+        "mood": "shock",
+        "pose": "think"
+       }
+      ]
+     },
+     {
+      "say": "Cut off caffeine six hours before your bedtime.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Cut",
+        "do": "check",
+        "text": "Stop 6h early",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Switch to water or herbal tea later today.",
+      "room": "none",
+      "show": [
+       {
+        "at": "water",
+        "do": "check",
+        "text": "Drink water",
+        "prop": "water"
+       }
+      ]
+     },
+     {
+      "say": "When do you drink your last cup? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "cup",
+        "do": "prop",
+        "prop": "cup"
+       }
+      ]
+     }
+    ],
+    "description": "Having caffeine late in the day can quietly disrupt your sleep quality. Research shows having coffee even six hours before bed can reduce total sleep time by over an hour. Study: Drake et al., 2013, Journal of Clinical Sleep Medicine.",
+    "tags": [
+     "caffeine",
+     "coffee",
+     "sleep",
+     "habits",
+     "wellness",
+     "health",
+     "brain",
+     "science",
+     "productivity"
+    ],
+    "pillar": "habits",
+    "topic": "Caffeine late in the day hurts your sleep (Drake, 2013)",
+    "v": 2,
+    "theme": "lilac"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 20,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227180430/video.mp4",
+   "duration": 39.2,
+   "thumb_look": "top.right.wrg.point.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227180430/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227180430.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227180430.mp4"
   }
  },
  "used_topics": [
@@ -5998,7 +6189,8 @@
   "focus-doomscrolling-and-anxiety",
   "family-kids-copy-what-you-do-not-what-you-say",
   "money-the-sunk-cost-trap",
-  "love-hungry-people-get-angrier-at-their-partn"
+  "love-hungry-people-get-angrier-at-their-partn",
+  "habits-caffeine-late-in-the-day-hurts-your-slee"
  ],
  "posted": [
   {
@@ -6327,8 +6519,8 @@
   }
  ],
  "paused": false,
- "turn": 35,
- "last_pillar": "love",
+ "turn": 36,
+ "last_pillar": "habits",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -6393,9 +6585,10 @@
   "bottom.left.gwr.point.l",
   "bottom.right.wrg.cheer.n",
   "top.center.wgr.shrug.r",
-  "bottom.left.gwr.point.r"
+  "bottom.left.gwr.point.r",
+  "top.right.wrg.point.n"
  ],
- "series_n": 19,
+ "series_n": 20,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
