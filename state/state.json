@@ -6158,7 +6158,7 @@
    }
   },
   "20261227184007": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Small acts of kindness boost your own happiness",
    "pillar": "people",
    "created": "2026-12-27T18:40:07.920819+00:00",
@@ -6341,7 +6341,237 @@
    "thumb_look": "top.left.wgr.cheer.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227184007/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227184007.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227184007.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227184007.mp4",
+   "posted": {
+    "youtube": "5mrP022Osaw",
+    "facebook": "1922230332444598"
+   }
+  },
+  "20261227185916": {
+   "stage": "approved",
+   "topic": "If-then plans make habits stick (implementation intentions)",
+   "pillar": "habits",
+   "created": "2026-12-27T18:59:16.983842+00:00",
+   "script": {
+    "title": "How If-Then Plans Help You Stick to New Habits",
+    "hook": {
+     "top": "STICK TO HABITS",
+     "big": "USE IF-THEN PLANS"
+    },
+    "beats": [
+     {
+      "say": "Why do most new habits fail so quickly?",
+      "room": "none",
+      "show": [
+       {
+        "at": "habits",
+        "do": "prop",
+        "prop": "dumbbell"
+       },
+       {
+        "at": "quickly",
+        "do": "no",
+        "what": "dumbbell"
+       }
+      ]
+     },
+     {
+      "say": "Your brain needs a specific trigger to act.",
+      "room": "none",
+      "show": [
+       {
+        "at": "trigger",
+        "do": "prop",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Scientists asked adults to build a regular exercise habit.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "adults",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "habit",
+        "do": "source",
+        "text": "Milne et al. 2002"
+       }
+      ]
+     },
+     {
+      "say": "One group just set a basic goal to work out.",
+      "room": "home",
+      "show": [
+       {
+        "at": "group",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "goal",
+        "do": "think",
+        "who": "man",
+        "prop": "dumbbell"
+       }
+      ]
+     },
+     {
+      "say": "The second group made an IF-THEN plan with time and place.",
+      "room": "home",
+      "show": [
+       {
+        "at": "second",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "plan",
+        "do": "think",
+        "who": "woman",
+        "prop": "calendar"
+       },
+       {
+        "at": "place",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "point"
+       }
+      ]
+     },
+     {
+      "say": "In studies, ninety-one percent with a plan succeeded.",
+      "room": "home",
+      "show": [
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "91%",
+        "label": "exercised with plan"
+       },
+       {
+        "at": "succeeded",
+        "do": "jump",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "The basic goal group only reached thirty-nine percent.",
+      "room": "home",
+      "show": [
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "39%",
+        "label": "exercised without plan"
+       },
+       {
+        "at": "group",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "The cue prompts action automatically, saving your willpower.",
+      "room": "park",
+      "show": [
+       {
+        "at": "cue",
+        "do": "enter",
+        "who": "girl"
+       },
+       {
+        "at": "automatically",
+        "do": "jump",
+        "who": "girl"
+       },
+       {
+        "at": "willpower",
+        "do": "mood",
+        "who": "girl",
+        "mood": "proud",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Today, set a clear time and place.",
+      "room": "none",
+      "show": [
+       {
+        "at": "time",
+        "do": "check",
+        "text": "Set time",
+        "prop": "clock"
+       }
+      ]
+     },
+     {
+      "say": "Say: IF it is five PM, THEN I exercise.",
+      "room": "none",
+      "show": [
+       {
+        "at": "exercise",
+        "do": "check",
+        "text": "If-Then plan",
+        "prop": "dumbbell"
+       }
+      ]
+     },
+     {
+      "say": "What habit will you build today? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "habit",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "below",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Learn how implementation intentions can help you build long-lasting habits effortlessly. Specifying when and where you will act triggers your brain to follow through automatically. Study: Milne, Orbell, & Sheeran, 2002, British Journal of Health Psychology.",
+    "tags": [
+     "habits",
+     "discipline",
+     "psychology",
+     "if then plans",
+     "productivity",
+     "behavior change",
+     "brain science",
+     "self improvement"
+    ],
+    "pillar": "habits",
+    "topic": "If-then plans make habits stick (implementation intentions)",
+    "v": 2,
+    "theme": "lilac"
+   },
+   "script_model": "gemini-3.6-flash",
+   "series_n": 22,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227185916/video.mp4",
+   "duration": 40.1,
+   "thumb_look": "bottom.center.wrg.wave.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227185916/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227185916.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227185916.mp4"
   }
  },
  "used_topics": [
@@ -6381,7 +6611,8 @@
   "money-the-sunk-cost-trap",
   "love-hungry-people-get-angrier-at-their-partn",
   "habits-caffeine-late-in-the-day-hurts-your-slee",
-  "people-small-acts-of-kindness-boost-your-own-ha"
+  "people-small-acts-of-kindness-boost-your-own-ha",
+  "habits-if-then-plans-make-habits-stick-implemen"
  ],
  "posted": [
   {
@@ -6716,11 +6947,20 @@
    "at": "2026-12-27T18:34:58.268829+00:00",
    "youtube": "WG-RIFWlVk4",
    "facebook": "1478852630893486"
+  },
+  {
+   "id": "20261227184007",
+   "topic": "Small acts of kindness boost your own happiness",
+   "pillar": "people",
+   "title": "Why Small Acts of Kindness Boost Your Own Happiness",
+   "at": "2026-12-27T18:56:21.594207+00:00",
+   "youtube": "5mrP022Osaw",
+   "facebook": "1922230332444598"
   }
  ],
  "paused": false,
- "turn": 37,
- "last_pillar": "people",
+ "turn": 38,
+ "last_pillar": "habits",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -6729,15 +6969,15 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-27T18:34:58.268811+00:00",
+ "last_post_at": "2026-12-27T18:56:21.594191+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
-   "vid": "WG-RIFWlVk4",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227180430.jpg",
-   "at": "2026-12-27T18:34:48.048265+00:00",
+   "vid": "5mrP022Osaw",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227184007.jpg",
+   "at": "2026-12-27T18:56:13.035946+00:00",
    "tries": 0,
-   "title": "Why Afternoon Coffee Ruins Your Sleep (Drake 2013)"
+   "title": "Why Small Acts of Kindness Boost Your Own Happiness"
   }
  ],
  "thumb_redo": [
@@ -6795,9 +7035,10 @@
   "top.center.wgr.shrug.r",
   "bottom.left.gwr.point.r",
   "top.right.wrg.point.n",
-  "top.left.wgr.cheer.l"
+  "top.left.wgr.cheer.l",
+  "bottom.center.wrg.wave.l"
  ],
- "series_n": 21,
+ "series_n": 22,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
