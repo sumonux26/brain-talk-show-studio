@@ -5963,7 +5963,7 @@
    }
   },
   "20261227180430": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Caffeine late in the day hurts your sleep (Drake, 2013)",
    "pillar": "habits",
    "created": "2026-12-27T18:04:30.457270+00:00",
@@ -6151,7 +6151,197 @@
    "thumb_look": "top.right.wrg.point.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227180430/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227180430.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227180430.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227180430.mp4",
+   "posted": {
+    "youtube": "WG-RIFWlVk4",
+    "facebook": "1478852630893486"
+   }
+  },
+  "20261227184007": {
+   "stage": "approved",
+   "topic": "Small acts of kindness boost your own happiness",
+   "pillar": "people",
+   "created": "2026-12-27T18:40:07.920819+00:00",
+   "script": {
+    "title": "Why Small Acts of Kindness Boost Your Own Happiness",
+    "hook": {
+     "top": "Boost Happiness",
+     "big": "Kindness To Others"
+    },
+    "beats": [
+     {
+      "say": "Does helping others make you happier than treating yourself?",
+      "room": "none",
+      "show": [
+       {
+        "at": "others",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "yourself",
+        "do": "prop",
+        "prop": "gift"
+       }
+      ]
+     },
+     {
+      "say": "Yes, small acts of kindness boost your daily mood.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Yes",
+        "do": "yes"
+       }
+      ]
+     },
+     {
+      "say": "In studies, scientists tracked people doing simple kind acts.",
+      "room": "park",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Nelson et al. 2016"
+       },
+       {
+        "at": "people",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "One woman bought coffee for a tired coworker.",
+      "room": "park",
+      "show": [
+       {
+        "at": "coworker",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "coffee",
+        "do": "prop",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "Another person shared a helpful note with a friend.",
+      "room": "park",
+      "show": [
+       {
+        "at": "person",
+        "do": "enter",
+        "who": "teen"
+       },
+       {
+        "at": "friend",
+        "do": "mood",
+        "who": "teen",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Those doing kind acts showed higher daily happiness.",
+      "room": "park",
+      "show": [
+       {
+        "at": "happiness",
+        "do": "meter",
+        "label": "Happiness",
+        "from": 30,
+        "to": 80,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Treating oneself gave no lasting mood boost.",
+      "room": "park",
+      "show": [
+       {
+        "at": "no",
+        "do": "no"
+       }
+      ]
+     },
+     {
+      "say": "Kindness creates connection and sparks positive emotions.",
+      "room": "park",
+      "show": [
+       {
+        "at": "emotions",
+        "do": "think",
+        "who": "woman",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Text a warm thank-you to a friend.",
+      "room": "none",
+      "show": [
+       {
+        "at": "thank-you",
+        "do": "check",
+        "text": "Send a text",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Hold a door for a stranger today.",
+      "room": "none",
+      "show": [
+       {
+        "at": "door",
+        "do": "check",
+        "text": "Hold a door",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "What kind act will you do today? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "star"
+       }
+      ]
+     }
+    ],
+    "description": "Doing small favors for other people increases your own positive emotions more than self-care habits. Learn how everyday kindness improves your mood according to psychology research. Study: Nelson et al., 2016, Psychological Science.",
+    "tags": [
+     "psychology",
+     "brain talk show",
+     "kindness",
+     "happiness",
+     "mental health",
+     "wellbeing",
+     "science facts",
+     "social skills",
+     "self improvement"
+    ],
+    "pillar": "people",
+    "topic": "Small acts of kindness boost your own happiness",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.6-flash",
+   "series_n": 21,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227184007/video.mp4",
+   "duration": 39.8,
+   "thumb_look": "top.left.wgr.cheer.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261227184007/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227184007.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261227184007.mp4"
   }
  },
  "used_topics": [
@@ -6190,7 +6380,8 @@
   "family-kids-copy-what-you-do-not-what-you-say",
   "money-the-sunk-cost-trap",
   "love-hungry-people-get-angrier-at-their-partn",
-  "habits-caffeine-late-in-the-day-hurts-your-slee"
+  "habits-caffeine-late-in-the-day-hurts-your-slee",
+  "people-small-acts-of-kindness-boost-your-own-ha"
  ],
  "posted": [
   {
@@ -6516,11 +6707,20 @@
    "at": "2026-12-26T19:05:23.269355+00:00",
    "youtube": "6eDt0GP7x24",
    "facebook": "4692111644407465"
+  },
+  {
+   "id": "20261227180430",
+   "topic": "Caffeine late in the day hurts your sleep (Drake, 2013)",
+   "pillar": "habits",
+   "title": "Why Afternoon Coffee Ruins Your Sleep (Drake 2013)",
+   "at": "2026-12-27T18:34:58.268829+00:00",
+   "youtube": "WG-RIFWlVk4",
+   "facebook": "1478852630893486"
   }
  ],
  "paused": false,
- "turn": 36,
- "last_pillar": "habits",
+ "turn": 37,
+ "last_pillar": "people",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -6529,9 +6729,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-26T19:05:23.269339+00:00",
+ "last_post_at": "2026-12-27T18:34:58.268811+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "WG-RIFWlVk4",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261227180430.jpg",
+   "at": "2026-12-27T18:34:48.048265+00:00",
+   "tries": 0,
+   "title": "Why Afternoon Coffee Ruins Your Sleep (Drake 2013)"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -6586,9 +6794,10 @@
   "bottom.right.wrg.cheer.n",
   "top.center.wgr.shrug.r",
   "bottom.left.gwr.point.r",
-  "top.right.wrg.point.n"
+  "top.right.wrg.point.n",
+  "top.left.wgr.cheer.l"
  ],
- "series_n": 20,
+ "series_n": 21,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
