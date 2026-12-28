@@ -6578,7 +6578,7 @@
    }
   },
   "20261228180448": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Holding your partner's hand calms the brain's threat response (Coan, 2006)",
    "pillar": "love",
    "created": "2026-12-28T18:04:48.721069+00:00",
@@ -6787,7 +6787,203 @@
    "thumb_look": "bottom.right.gwr.shrug.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228180448/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228180448.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228180448.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228180448.mp4",
+   "posted": {
+    "youtube": "jej_inTq0iQ",
+    "facebook": "1183252594160994"
+   }
+  },
+  "20261228182023": {
+   "stage": "approved",
+   "topic": "Paying by card hurts less than cash, so you spend more",
+   "pillar": "money",
+   "created": "2026-12-28T18:20:23.031751+00:00",
+   "script": {
+    "title": "Why Credit Cards Make You Spend More Money",
+    "hook": {
+     "top": "WHY CARDS MAKE",
+     "big": "YOU SPEND MORE?"
+    },
+    "beats": [
+     {
+      "say": "Do you spend much more money when paying with cards?",
+      "room": "none",
+      "show": [
+       {
+        "at": "money",
+        "do": "prop",
+        "prop": "card"
+       }
+      ]
+     },
+     {
+      "say": "In studies, digital payments tend to reduce spending pain.",
+      "room": "none",
+      "show": [
+       {
+        "at": "pain",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "Scientists tested this by auctioning tickets to buyers.",
+      "room": "office",
+      "show": [
+       {
+        "at": "Scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "buyers",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "One group used cash, while another group used cards.",
+      "room": "office",
+      "show": [
+       {
+        "at": "cash",
+        "do": "think",
+        "who": "man",
+        "prop": "coin"
+       },
+       {
+        "at": "cards",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "cards",
+        "do": "think",
+        "who": "woman",
+        "prop": "card"
+       }
+      ]
+     },
+     {
+      "say": "Card buyers offered up to double the cash price!",
+      "room": "office",
+      "show": [
+       {
+        "at": "Card",
+        "do": "source",
+        "text": "Prelec & Simester 2001"
+       },
+       {
+        "at": "double",
+        "do": "number",
+        "value": "100%",
+        "label": "higher bids with card"
+       }
+      ]
+     },
+     {
+      "say": "Handing over physical cash triggers an instant loss feeling.",
+      "room": "office",
+      "show": [
+       {
+        "at": "cash",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "hold"
+       },
+       {
+        "at": "loss",
+        "do": "meter",
+        "label": "Pain level",
+        "from": 20,
+        "to": 80,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Cards delay that sting, so buying feels too easy.",
+      "room": "office",
+      "show": [
+       {
+        "at": "Cards",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "easy",
+        "do": "think",
+        "who": "woman",
+        "prop": "bag"
+       }
+      ]
+     },
+     {
+      "say": "Set instant phone notifications for every card purchase.",
+      "room": "none",
+      "show": [
+       {
+        "at": "notifications",
+        "do": "check",
+        "text": "Turn on alerts",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Use physical cash when shopping for daily extra items.",
+      "room": "none",
+      "show": [
+       {
+        "at": "cash",
+        "do": "check",
+        "text": "Pay with cash",
+        "prop": "coin"
+       }
+      ]
+     },
+     {
+      "say": "Do you spend more with cash or cards? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "cards",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Ever wonder why swiping a card makes buying things so effortless? Research shows that abstract digital payments remove the psychological pain of spending. Learn how to curb impulse spending with simple habits.\n\nStudy: Prelec & Simester (2001), Marketing Letters.",
+    "tags": [
+     "brain talk show",
+     "psychology",
+     "money tips",
+     "spending habits",
+     "credit cards",
+     "personal finance",
+     "behavioral economics",
+     "brain facts",
+     "mindset"
+    ],
+    "pillar": "money",
+    "topic": "Paying by card hurts less than cash, so you spend more",
+    "v": 2,
+    "theme": "green"
+   },
+   "script_model": "gemini-3.6-flash",
+   "series_n": 24,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228182023/video.mp4",
+   "duration": 39.5,
+   "thumb_look": "top.left.wgr.shrug.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228182023/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228182023.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228182023.mp4"
   }
  },
  "used_topics": [
@@ -6829,7 +7025,8 @@
   "habits-caffeine-late-in-the-day-hurts-your-slee",
   "people-small-acts-of-kindness-boost-your-own-ha",
   "habits-if-then-plans-make-habits-stick-implemen",
-  "love-holding-your-partner-s-hand-calms-the-br"
+  "love-holding-your-partner-s-hand-calms-the-br",
+  "money-paying-by-card-hurts-less-than-cash-so-y"
  ],
  "posted": [
   {
@@ -7182,11 +7379,20 @@
    "at": "2026-12-27T19:04:35.282403+00:00",
    "youtube": "YmIfKcyV4gE",
    "facebook": "1896053651710279"
+  },
+  {
+   "id": "20261228180448",
+   "topic": "Holding your partner's hand calms the brain's threat response (Coan, 2006)",
+   "pillar": "love",
+   "title": "Why Holding Hands Instantly Calms Your Brain",
+   "at": "2026-12-28T18:15:09.399587+00:00",
+   "youtube": "jej_inTq0iQ",
+   "facebook": "1183252594160994"
   }
  ],
  "paused": false,
- "turn": 39,
- "last_pillar": "love",
+ "turn": 40,
+ "last_pillar": "money",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -7195,9 +7401,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-27T19:04:35.282382+00:00",
+ "last_post_at": "2026-12-28T18:15:09.399567+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "jej_inTq0iQ",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228180448.jpg",
+   "at": "2026-12-28T18:14:49.922694+00:00",
+   "tries": 0,
+   "title": "Why Holding Hands Instantly Calms Your Brain"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -7255,9 +7469,10 @@
   "top.right.wrg.point.n",
   "top.left.wgr.cheer.l",
   "bottom.center.wrg.wave.l",
-  "bottom.right.gwr.shrug.r"
+  "bottom.right.gwr.shrug.r",
+  "top.left.wgr.shrug.n"
  ],
- "series_n": 23,
+ "series_n": 24,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
