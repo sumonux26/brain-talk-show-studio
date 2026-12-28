@@ -6576,6 +6576,218 @@
     "youtube": "YmIfKcyV4gE",
     "facebook": "1896053651710279"
    }
+  },
+  "20261228180448": {
+   "stage": "approved",
+   "topic": "Holding your partner's hand calms the brain's threat response (Coan, 2006)",
+   "pillar": "love",
+   "created": "2026-12-28T18:04:48.721069+00:00",
+   "script": {
+    "title": "Why Holding Hands Instantly Calms Your Brain",
+    "hook": {
+     "top": "Hold My Hand",
+     "big": "Calm Your Brain"
+    },
+    "beats": [
+     {
+      "say": "Can holding someone's hand actually calm your brain down?",
+      "room": "none",
+      "show": [
+       {
+        "at": "hand",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Yes, especially when you hold someone you love.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Yes,",
+        "do": "yes"
+       },
+       {
+        "at": "love.",
+        "do": "prop",
+        "prop": "ring"
+       }
+      ]
+     },
+     {
+      "say": "In a study, scientists put married women into brain scanners.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "study,",
+        "do": "source",
+        "text": "Coan et al. 2006"
+       },
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "women",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "They faced a mild shock while lying alone.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "shock",
+        "do": "prop",
+        "prop": "storm"
+       },
+       {
+        "at": "alone.",
+        "do": "mood",
+        "who": "woman",
+        "mood": "shock",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Then, their husbands held their hands during the test.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "husbands",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "hands",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "hold"
+       }
+      ]
+     },
+     {
+      "say": "Brain scans showed threat responses dropped right away.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "threat",
+        "do": "meter",
+        "label": "Threat Level",
+        "from": 80,
+        "to": 30,
+        "real": false
+       },
+       {
+        "at": "dropped",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Stronger marriages showed the biggest drop in fear.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "marriages",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "drop",
+        "do": "meter",
+        "label": "Fear",
+        "from": 70,
+        "to": 15,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Your brain sees your partner as a safe shelter.",
+      "room": "none",
+      "show": [
+       {
+        "at": "partner",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "shelter.",
+        "do": "prop",
+        "prop": "house"
+       }
+      ]
+     },
+     {
+      "say": "Hold hands when you feel nervous or stressed.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Hold",
+        "do": "check",
+        "text": "Hold hands",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Reach out before hard talks to stay calm.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Reach",
+        "do": "check",
+        "text": "Stay close",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Whose hand calms you down? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "hand",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     }
+    ],
+    "description": "Holding your partner's hand does more than feel sweet—it directly calms your brain's alarm system. Studies show touching a loved one helps share emotional stress when facing threat. Study: Coan, Schaefer, & Davidson (2006), Psychological Science.",
+    "tags": [
+     "psychology",
+     "relationships",
+     "couples",
+     "love",
+     "brain science",
+     "mental health",
+     "stress relief",
+     "marriage tips"
+    ],
+    "pillar": "love",
+    "topic": "Holding your partner's hand calms the brain's threat response (Coan, 2006)",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 23,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228180448/video.mp4",
+   "duration": 38.9,
+   "thumb_look": "bottom.right.gwr.shrug.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228180448/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228180448.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228180448.mp4"
   }
  },
  "used_topics": [
@@ -6616,7 +6828,8 @@
   "love-hungry-people-get-angrier-at-their-partn",
   "habits-caffeine-late-in-the-day-hurts-your-slee",
   "people-small-acts-of-kindness-boost-your-own-ha",
-  "habits-if-then-plans-make-habits-stick-implemen"
+  "habits-if-then-plans-make-habits-stick-implemen",
+  "love-holding-your-partner-s-hand-calms-the-br"
  ],
  "posted": [
   {
@@ -6972,8 +7185,8 @@
   }
  ],
  "paused": false,
- "turn": 38,
- "last_pillar": "habits",
+ "turn": 39,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -7041,9 +7254,10 @@
   "bottom.left.gwr.point.r",
   "top.right.wrg.point.n",
   "top.left.wgr.cheer.l",
-  "bottom.center.wrg.wave.l"
+  "bottom.center.wrg.wave.l",
+  "bottom.right.gwr.shrug.r"
  ],
- "series_n": 22,
+ "series_n": 23,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
