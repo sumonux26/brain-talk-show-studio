@@ -6794,7 +6794,7 @@
    }
   },
   "20261228182023": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Paying by card hurts less than cash, so you spend more",
    "pillar": "money",
    "created": "2026-12-28T18:20:23.031751+00:00",
@@ -6983,7 +6983,217 @@
    "thumb_look": "top.left.wgr.shrug.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228182023/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228182023.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228182023.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228182023.mp4",
+   "posted": {
+    "youtube": "o9RowkhQp98",
+    "facebook": "1970534884305673"
+   }
+  },
+  "20261228184629": {
+   "stage": "approved",
+   "topic": "Turning toward your partner's small 'bids' for attention (Gottman)",
+   "pillar": "love",
+   "created": "2026-12-28T18:46:29.726301+00:00",
+   "script": {
+    "title": "The 9-Second Habit That Predicts If Couples Stay Together",
+    "hook": {
+     "top": "WILL LOVE LAST?",
+     "big": "THE 86% SECRET"
+    },
+    "beats": [
+     {
+      "say": "What predicts if a couple will stay together?",
+      "room": "none",
+      "show": [
+       {
+        "at": "stay",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "It often comes down to tiny moments called bids.",
+      "room": "none",
+      "show": [
+       {
+        "at": "bids",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Dr. John Gottman studied newlyweds in a lab.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Gottman",
+        "do": "source",
+        "text": "Driver & Gottman 2004"
+       },
+       {
+        "at": "lab",
+        "do": "enter",
+        "who": "scientist"
+       }
+      ]
+     },
+     {
+      "say": "One partner pointed out a simple bird outside.",
+      "room": "home",
+      "show": [
+       {
+        "at": "partner",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "pointed",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "outside",
+        "do": "say",
+        "who": "woman",
+        "text": "Look at that bird!"
+       }
+      ]
+     },
+     {
+      "say": "The other could look up, or ignore them completely.",
+      "room": "home",
+      "show": [
+       {
+        "at": "look",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "wave"
+       },
+       {
+        "at": "ignore",
+        "do": "mood",
+        "who": "man",
+        "mood": "sad",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Happy couples had turned toward bids eighty-six percent of the time.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Happy",
+        "do": "equal"
+       },
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "86%",
+        "label": "stayed together"
+       }
+      ]
+     },
+     {
+      "say": "Couples who split up only did thirty-three percent.",
+      "room": "home",
+      "show": [
+       {
+        "at": "split",
+        "do": "prop",
+        "prop": "broken_heart"
+       },
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "33%",
+        "label": "divorced later"
+       }
+      ]
+     },
+     {
+      "say": "Small daily connections create deep emotional safety.",
+      "room": "home",
+      "show": [
+       {
+        "at": "connections",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "safety",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Look up whenever your partner speaks to you.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Look",
+        "do": "check",
+        "text": "Put phone down",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Reply warmly to their tiny bids for attention.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Reply",
+        "do": "check",
+        "text": "Turn to them",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Do you turn toward your partner? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Small moments of attention make or break lasting relationships. Renowned psychologist Dr. John Gottman discovered that turning toward your partner's everyday bids predicts relationship longevity. Study: Driver, J. L., & Gottman, J. M. (2004). Daily Marital Interactions and the Predictability of Divorce. Family Process.",
+    "tags": [
+     "relationships",
+     "love",
+     "psychology",
+     "gottman",
+     "couples",
+     "dating advice",
+     "marriage",
+     "communication",
+     "science",
+     "mental health"
+    ],
+    "pillar": "love",
+    "topic": "Turning toward your partner's small 'bids' for attention (Gottman)",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 25,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228184629/video.mp4",
+   "duration": 40.4,
+   "thumb_look": "top.right.wrg.wave.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261228184629/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228184629.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261228184629.mp4"
   }
  },
  "used_topics": [
@@ -7026,7 +7236,8 @@
   "people-small-acts-of-kindness-boost-your-own-ha",
   "habits-if-then-plans-make-habits-stick-implemen",
   "love-holding-your-partner-s-hand-calms-the-br",
-  "money-paying-by-card-hurts-less-than-cash-so-y"
+  "money-paying-by-card-hurts-less-than-cash-so-y",
+  "love-turning-toward-your-partner-s-small-bids"
  ],
  "posted": [
   {
@@ -7388,11 +7599,20 @@
    "at": "2026-12-28T18:15:09.399587+00:00",
    "youtube": "jej_inTq0iQ",
    "facebook": "1183252594160994"
+  },
+  {
+   "id": "20261228182023",
+   "topic": "Paying by card hurts less than cash, so you spend more",
+   "pillar": "money",
+   "title": "Why Credit Cards Make You Spend More Money",
+   "at": "2026-12-28T18:44:48.863912+00:00",
+   "youtube": "o9RowkhQp98",
+   "facebook": "1970534884305673"
   }
  ],
  "paused": false,
- "turn": 40,
- "last_pillar": "money",
+ "turn": 41,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -7401,15 +7621,15 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-28T18:15:09.399567+00:00",
+ "last_post_at": "2026-12-28T18:44:48.863894+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
-   "vid": "jej_inTq0iQ",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228180448.jpg",
-   "at": "2026-12-28T18:14:49.922694+00:00",
+   "vid": "o9RowkhQp98",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261228182023.jpg",
+   "at": "2026-12-28T18:44:36.010208+00:00",
    "tries": 0,
-   "title": "Why Holding Hands Instantly Calms Your Brain"
+   "title": "Why Credit Cards Make You Spend More Money"
   }
  ],
  "thumb_redo": [
@@ -7470,9 +7690,10 @@
   "top.left.wgr.cheer.l",
   "bottom.center.wrg.wave.l",
   "bottom.right.gwr.shrug.r",
-  "top.left.wgr.shrug.n"
+  "top.left.wgr.shrug.n",
+  "top.right.wrg.wave.l"
  ],
- "series_n": 24,
+ "series_n": 25,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
