@@ -7198,6 +7198,210 @@
     "youtube": "DTL33g5gXFQ",
     "facebook": "1182348694414894"
    }
+  },
+  "20261229180504": {
+   "stage": "approved",
+   "topic": "Self-compassion beats self-criticism for motivation",
+   "pillar": "stress",
+   "created": "2026-12-29T18:05:04.744578+00:00",
+   "script": {
+    "title": "Why Being Kind to Yourself Boosts Motivation More Than Guilt",
+    "hook": {
+     "top": "Stop harsh guilt",
+     "big": "Be kind to succeed"
+    },
+    "beats": [
+     {
+      "say": "Do you criticize yourself to stay motivated?",
+      "room": "none",
+      "show": [
+       {
+        "at": "criticize",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "In studies, kindness actually helps you bounce back faster.",
+      "room": "none",
+      "show": [
+       {
+        "at": "kindness",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "In a study teens took a hard test and failed.",
+      "room": "school",
+      "show": [
+       {
+        "at": "study",
+        "do": "source",
+        "text": "Breines & Chen 2012"
+       },
+       {
+        "at": "teens",
+        "do": "enter",
+        "who": "teen"
+       },
+       {
+        "at": "failed",
+        "do": "mood",
+        "who": "teen",
+        "mood": "sad",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "One group was told to treat themselves with kindness.",
+      "room": "school",
+      "show": [
+       {
+        "at": "treat",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "kindness",
+        "do": "mood",
+        "who": "teen",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Those kind students studied much longer for a retest.",
+      "room": "school",
+      "show": [
+       {
+        "at": "studied",
+        "do": "prop",
+        "prop": "book"
+       },
+       {
+        "at": "longer",
+        "do": "meter",
+        "label": "Study time",
+        "from": 30,
+        "to": 80,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Harsh blame did not help, it just caused stress.",
+      "room": "school",
+      "show": [
+       {
+        "at": "blame",
+        "do": "no",
+        "what": "teen"
+       },
+       {
+        "at": "stress",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Shame makes the brain fear failure and give up.",
+      "room": "school",
+      "show": [
+       {
+        "at": "Shame",
+        "do": "prop",
+        "prop": "broken_heart"
+       },
+       {
+        "at": "failure",
+        "do": "think",
+        "who": "teen",
+        "prop": "test"
+       }
+      ]
+     },
+     {
+      "say": "Compassion creates emotional safety so you can try again.",
+      "room": "school",
+      "show": [
+       {
+        "at": "safety",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "again",
+        "do": "jump",
+        "who": "teen"
+       }
+      ]
+     },
+     {
+      "say": "Today, talk to yourself like a good friend.",
+      "room": "none",
+      "show": [
+       {
+        "at": "friend",
+        "do": "check",
+        "text": "Be your friend",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Focus on what you learned, not your flaws.",
+      "room": "none",
+      "show": [
+       {
+        "at": "learned",
+        "do": "check",
+        "text": "Learn, no flaw",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Are you too hard on yourself? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "hard",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Learn why self-compassion motivates you far better than harsh self-criticism. Studies show supportive thinking helps you bounce back from failure much faster. Study: Breines & Chen, 2012, Personality and Social Psychology Bulletin.",
+    "tags": [
+     "self-compassion",
+     "motivation",
+     "stress relief",
+     "psychology",
+     "mental health",
+     "growth mindset",
+     "personal growth",
+     "productivity tips"
+    ],
+    "pillar": "stress",
+    "topic": "Self-compassion beats self-criticism for motivation",
+    "v": 2,
+    "theme": "lilac"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 26,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229180504/video.mp4",
+   "duration": 39.1,
+   "thumb_look": "bottom.center.gwr.shrug.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229180504/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229180504.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229180504.mp4"
   }
  },
  "used_topics": [
@@ -7241,7 +7445,8 @@
   "habits-if-then-plans-make-habits-stick-implemen",
   "love-holding-your-partner-s-hand-calms-the-br",
   "money-paying-by-card-hurts-less-than-cash-so-y",
-  "love-turning-toward-your-partner-s-small-bids"
+  "love-turning-toward-your-partner-s-small-bids",
+  "stress-self-compassion-beats-self-criticism-for"
  ],
  "posted": [
   {
@@ -7624,8 +7829,8 @@
   }
  ],
  "paused": false,
- "turn": 41,
- "last_pillar": "love",
+ "turn": 42,
+ "last_pillar": "stress",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -7696,9 +7901,10 @@
   "bottom.center.wrg.wave.l",
   "bottom.right.gwr.shrug.r",
   "top.left.wgr.shrug.n",
-  "top.right.wrg.wave.l"
+  "top.right.wrg.wave.l",
+  "bottom.center.gwr.shrug.l"
  ],
- "series_n": 25,
+ "series_n": 26,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
