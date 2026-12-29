@@ -7408,7 +7408,7 @@
    }
   },
   "20261229181549": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Reaching out to an old friend means more to them than you think (Liu, 2022)",
    "pillar": "people",
    "created": "2026-12-29T18:15:49.644797+00:00",
@@ -7600,7 +7600,219 @@
    "thumb_look": "bottom.right.wgr.point.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229181549/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229181549.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229181549.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229181549.mp4",
+   "posted": {
+    "youtube": "kCtOyZQnsDk",
+    "facebook": "2273917843560672"
+   }
+  },
+  "20261229182724": {
+   "stage": "approved",
+   "topic": "Myth: we only use 10% of our brain",
+   "pillar": "myth",
+   "created": "2026-12-29T18:27:24.717256+00:00",
+   "script": {
+    "title": "Do We Only Use 10% of Our Brain? The Real Science",
+    "hook": {
+     "top": "THE 10% MYTH",
+     "big": "DO WE USE IT ALL?"
+    },
+    "beats": [
+     {
+      "say": "Do we really only use ten percent of our brain?",
+      "room": "none",
+      "show": [
+       {
+        "at": "percent",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "brain",
+        "do": "no",
+        "what": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "No, research shows you use almost all of it.",
+      "room": "none",
+      "show": [
+       {
+        "at": "research",
+        "do": "source",
+        "text": "Raichle 2006"
+       },
+       {
+        "at": "all",
+        "do": "yes"
+       }
+      ]
+     },
+     {
+      "say": "In lab scans, scientists tracked people doing simple daily tasks.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "people",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "tasks",
+        "do": "prop",
+        "prop": "puzzle_easy"
+       }
+      ]
+     },
+     {
+      "say": "A researcher measured brain activity even while people rested quietly.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "researcher",
+        "do": "mood",
+        "who": "scientist",
+        "mood": "think",
+        "pose": "think"
+       },
+       {
+        "at": "people",
+        "do": "mood",
+        "who": "man",
+        "mood": "idle",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "Brain imaging proved that nearly every region is constantly active.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "imaging",
+        "do": "look",
+        "who": "man"
+       },
+       {
+        "at": "active",
+        "do": "meter",
+        "label": "Brain Active",
+        "from": 10,
+        "to": 100,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Your brain uses twenty percent of your daily energy.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "twenty",
+        "do": "number",
+        "value": "20%",
+        "label": "Total Body Energy"
+       },
+       {
+        "at": "energy",
+        "do": "mood",
+        "who": "man",
+        "mood": "proud",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Even during sleep, brain cells keep working to store memories.",
+      "room": "bedroom",
+      "show": [
+       {
+        "at": "Even",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "sleep",
+        "do": "sleep"
+       },
+       {
+        "at": "memories",
+        "do": "prop",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Support your whole brain with steady nightly sleep.",
+      "room": "none",
+      "show": [
+       {
+        "at": "nightly",
+        "do": "check",
+        "text": "Restful sleep",
+        "prop": "bed"
+       }
+      ]
+     },
+     {
+      "say": "Keep it sharp by learning new challenging skills.",
+      "room": "none",
+      "show": [
+       {
+        "at": "challenging",
+        "do": "check",
+        "text": "Learn daily",
+        "prop": "puzzle_hard"
+       }
+      ]
+     },
+     {
+      "say": "Did you believe the ten percent myth before? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "myth",
+        "do": "prop",
+        "prop": "chat"
+       },
+       {
+        "at": "below",
+        "do": "party"
+       }
+      ]
+     }
+    ],
+    "description": "Think we only use a fraction of our brain power? Brain imaging shows nearly all of our brain is active throughout the day and night. Study: Raichle (2006), Science.",
+    "tags": [
+     "brain",
+     "neuroscience",
+     "myths",
+     "facts",
+     "psychology",
+     "science",
+     "learning",
+     "animation",
+     "health"
+    ],
+    "pillar": "myth",
+    "topic": "Myth: we only use 10% of our brain",
+    "v": 2,
+    "theme": "yellow"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 28,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229182724/video.mp4",
+   "duration": 41.0,
+   "thumb_look": "top.left.wgr.cheer.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229182724/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229182724.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229182724.mp4"
   }
  },
  "used_topics": [
@@ -7646,7 +7858,8 @@
   "money-paying-by-card-hurts-less-than-cash-so-y",
   "love-turning-toward-your-partner-s-small-bids",
   "stress-self-compassion-beats-self-criticism-for",
-  "people-reaching-out-to-an-old-friend-means-more"
+  "people-reaching-out-to-an-old-friend-means-more",
+  "myth-myth-we-only-use-10-of-our-brain"
  ],
  "posted": [
   {
@@ -8035,11 +8248,20 @@
    "at": "2026-12-29T18:15:02.410228+00:00",
    "youtube": "juEP9KT1sd0",
    "facebook": "2147880422582036"
+  },
+  {
+   "id": "20261229181549",
+   "topic": "Reaching out to an old friend means more to them than you think (Liu, 2022)",
+   "pillar": "people",
+   "title": "Why Reaching Out to an Old Friend Means So Much",
+   "at": "2026-12-29T18:25:00.942306+00:00",
+   "youtube": "kCtOyZQnsDk",
+   "facebook": "2273917843560672"
   }
  ],
  "paused": false,
- "turn": 43,
- "last_pillar": "people",
+ "turn": 44,
+ "last_pillar": "myth",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -8048,7 +8270,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-29T18:15:02.410213+00:00",
+ "last_post_at": "2026-12-29T18:25:00.942293+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -8057,6 +8279,13 @@
    "at": "2026-12-29T18:14:50.276090+00:00",
    "tries": 0,
    "title": "Why Being Kind to Yourself Boosts Motivation More Than Guilt"
+  },
+  {
+   "vid": "kCtOyZQnsDk",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229181549.jpg",
+   "at": "2026-12-29T18:24:37.319935+00:00",
+   "tries": 0,
+   "title": "Why Reaching Out to an Old Friend Means So Much"
   }
  ],
  "thumb_redo": [
@@ -8120,9 +8349,10 @@
   "top.left.wgr.shrug.n",
   "top.right.wrg.wave.l",
   "bottom.center.gwr.shrug.l",
-  "bottom.right.wgr.point.r"
+  "bottom.right.wgr.point.r",
+  "top.left.wgr.cheer.n"
  ],
- "series_n": 27,
+ "series_n": 28,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
