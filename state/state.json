@@ -7607,7 +7607,7 @@
    }
   },
   "20261229182724": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Myth: we only use 10% of our brain",
    "pillar": "myth",
    "created": "2026-12-29T18:27:24.717256+00:00",
@@ -7812,7 +7812,11 @@
    "thumb_look": "top.left.wgr.cheer.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229182724/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229182724.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229182724.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229182724.mp4",
+   "posted": {
+    "youtube": "blwzxvBTr0I",
+    "facebook": "2031669171075817"
+   }
   }
  },
  "used_topics": [
@@ -8257,6 +8261,15 @@
    "at": "2026-12-29T18:25:00.942306+00:00",
    "youtube": "kCtOyZQnsDk",
    "facebook": "2273917843560672"
+  },
+  {
+   "id": "20261229182724",
+   "topic": "Myth: we only use 10% of our brain",
+   "pillar": "myth",
+   "title": "Do We Only Use 10% of Our Brain? The Real Science",
+   "at": "2026-12-29T18:34:45.868963+00:00",
+   "youtube": "blwzxvBTr0I",
+   "facebook": "2031669171075817"
   }
  ],
  "paused": false,
@@ -8270,22 +8283,22 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-29T18:25:00.942293+00:00",
+ "last_post_at": "2026-12-29T18:34:45.868951+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
-  {
-   "vid": "juEP9KT1sd0",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229180504.jpg",
-   "at": "2026-12-29T18:14:50.276090+00:00",
-   "tries": 0,
-   "title": "Why Being Kind to Yourself Boosts Motivation More Than Guilt"
-  },
   {
    "vid": "kCtOyZQnsDk",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229181549.jpg",
    "at": "2026-12-29T18:24:37.319935+00:00",
    "tries": 0,
    "title": "Why Reaching Out to an Old Friend Means So Much"
+  },
+  {
+   "vid": "blwzxvBTr0I",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229182724.jpg",
+   "at": "2026-12-29T18:34:32.172988+00:00",
+   "tries": 0,
+   "title": "Do We Only Use 10% of Our Brain? The Real Science"
   }
  ],
  "thumb_redo": [
