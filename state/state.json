@@ -7200,7 +7200,7 @@
    }
   },
   "20261229180504": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Self-compassion beats self-criticism for motivation",
    "pillar": "stress",
    "created": "2026-12-29T18:05:04.744578+00:00",
@@ -7401,7 +7401,206 @@
    "thumb_look": "bottom.center.gwr.shrug.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229180504/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229180504.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229180504.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229180504.mp4",
+   "posted": {
+    "youtube": "juEP9KT1sd0",
+    "facebook": "2147880422582036"
+   }
+  },
+  "20261229181549": {
+   "stage": "approved",
+   "topic": "Reaching out to an old friend means more to them than you think (Liu, 2022)",
+   "pillar": "people",
+   "created": "2026-12-29T18:15:49.644797+00:00",
+   "script": {
+    "title": "Why Reaching Out to an Old Friend Means So Much",
+    "hook": {
+     "top": "TEXT AN OLD",
+     "big": "FRIEND TODAY?"
+    },
+    "beats": [
+     {
+      "say": "Do you hesitate before texting an old friend?",
+      "room": "none",
+      "show": [
+       {
+        "at": "texting",
+        "do": "prop",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "You really should send that message.",
+      "room": "none",
+      "show": [
+       {
+        "at": "send",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Researchers studied thousands of people sending surprise notes.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "source",
+        "text": "Liu et al. 2022"
+       },
+       {
+        "at": "people",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "One person sent a quick hello to someone they knew.",
+      "room": "home",
+      "show": [
+       {
+        "at": "sent",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "hold"
+       },
+       {
+        "at": "hello",
+        "do": "think",
+        "who": "man",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Both sides rated how much that small gesture meant.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Both",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "rated",
+        "do": "mood",
+        "who": "woman",
+        "mood": "think",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Senders assumed their reach-out was only mildly nice.",
+      "room": "home",
+      "show": [
+       {
+        "at": "assumed",
+        "do": "meter",
+        "label": "Warmth",
+        "from": 30,
+        "to": 80,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "In reality, the receivers appreciated it far more.",
+      "room": "home",
+      "show": [
+       {
+        "at": "appreciated",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "more",
+        "do": "jump",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "We fear being awkward, but friends simply feel valued.",
+      "room": "home",
+      "show": [
+       {
+        "at": "awkward",
+        "do": "mood",
+        "who": "man",
+        "mood": "proud",
+        "pose": "wave"
+       },
+       {
+        "at": "valued",
+        "do": "equal"
+       }
+      ]
+     },
+     {
+      "say": "Pick an old friend you have not seen.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Pick",
+        "do": "check",
+        "text": "Pick a friend",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Send a short message saying hello.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Send",
+        "do": "check",
+        "text": "Say hello",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Who will you text right now? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "text",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     }
+    ],
+    "description": "We often worry that reaching out after months or years will feel awkward. Research shows that old friends appreciate your surprise check-in far more than you expect. Study: Liu, P. J., Rim, S., Min, L., & Min, K. E. (2022). Journal of Personality and Social Psychology.",
+    "tags": [
+     "friendship",
+     "psychology",
+     "social connection",
+     "science",
+     "relationships",
+     "habits",
+     "wellness",
+     "mental health"
+    ],
+    "pillar": "people",
+    "topic": "Reaching out to an old friend means more to them than you think (Liu, 2022)",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 27,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229181549/video.mp4",
+   "duration": 38.0,
+   "thumb_look": "bottom.right.wgr.point.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261229181549/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229181549.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261229181549.mp4"
   }
  },
  "used_topics": [
@@ -7446,7 +7645,8 @@
   "love-holding-your-partner-s-hand-calms-the-br",
   "money-paying-by-card-hurts-less-than-cash-so-y",
   "love-turning-toward-your-partner-s-small-bids",
-  "stress-self-compassion-beats-self-criticism-for"
+  "stress-self-compassion-beats-self-criticism-for",
+  "people-reaching-out-to-an-old-friend-means-more"
  ],
  "posted": [
   {
@@ -7826,11 +8026,20 @@
    "at": "2026-12-28T19:37:28.604939+00:00",
    "youtube": "DTL33g5gXFQ",
    "facebook": "1182348694414894"
+  },
+  {
+   "id": "20261229180504",
+   "topic": "Self-compassion beats self-criticism for motivation",
+   "pillar": "stress",
+   "title": "Why Being Kind to Yourself Boosts Motivation More Than Guilt",
+   "at": "2026-12-29T18:15:02.410228+00:00",
+   "youtube": "juEP9KT1sd0",
+   "facebook": "2147880422582036"
   }
  ],
  "paused": false,
- "turn": 42,
- "last_pillar": "stress",
+ "turn": 43,
+ "last_pillar": "people",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -7839,9 +8048,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-28T19:37:28.604925+00:00",
+ "last_post_at": "2026-12-29T18:15:02.410213+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "juEP9KT1sd0",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261229180504.jpg",
+   "at": "2026-12-29T18:14:50.276090+00:00",
+   "tries": 0,
+   "title": "Why Being Kind to Yourself Boosts Motivation More Than Guilt"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -7902,9 +8119,10 @@
   "bottom.right.gwr.shrug.r",
   "top.left.wgr.shrug.n",
   "top.right.wrg.wave.l",
-  "bottom.center.gwr.shrug.l"
+  "bottom.center.gwr.shrug.l",
+  "bottom.right.wgr.point.r"
  ],
- "series_n": 26,
+ "series_n": 27,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
