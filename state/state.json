@@ -8046,7 +8046,7 @@
    }
   },
   "20261230183526": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Test yourself instead of rereading (retrieval practice)",
    "pillar": "memory",
    "created": "2026-12-30T18:35:26.887766+00:00",
@@ -8238,7 +8238,207 @@
    "thumb_look": "top.center.gwr.wave.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230183526/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230183526.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230183526.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230183526.mp4",
+   "posted": {
+    "youtube": "phctTusUxEk",
+    "facebook": "1123844180712358"
+   }
+  },
+  "20261230184627": {
+   "stage": "approved",
+   "topic": "The pratfall effect: small mistakes can make competent people more likeable",
+   "pillar": "people",
+   "created": "2026-12-30T18:46:27.855812+00:00",
+   "script": {
+    "title": "Why Tiny Mistakes Make You More Likeable",
+    "hook": {
+     "top": "Spilled coffee?",
+     "big": "People like you more"
+    },
+    "beats": [
+     {
+      "say": "Ever worry that a small blunder ruins your reputation?",
+      "room": "none",
+      "show": [
+       {
+        "at": "blunder",
+        "do": "prop",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "In studies, tiny slip-ups can actually make you more likeable.",
+      "room": "none",
+      "show": [
+       {
+        "at": "likeable",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Researchers had listeners rate contestants answering tough quiz questions.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "contestants",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "rate",
+        "do": "source",
+        "text": "Aronson et al. 1966"
+       }
+      ]
+     },
+     {
+      "say": "One top student answered almost every difficult question correctly.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "student",
+        "do": "mood",
+        "who": "man",
+        "mood": "proud",
+        "pose": "cheer"
+       },
+       {
+        "at": "correctly",
+        "do": "prop",
+        "prop": "trophy"
+       }
+      ]
+     },
+     {
+      "say": "Then, he clumsily spilled coffee all over his new suit.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "spilled",
+        "do": "prop",
+        "prop": "cup"
+       },
+       {
+        "at": "suit",
+        "do": "mood",
+        "who": "man",
+        "mood": "shock",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Listeners liked him even better after the messy spill.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "liked",
+        "do": "meter",
+        "label": "Likeability",
+        "from": 60,
+        "to": 85,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Psychologists call this charming reaction the pratfall effect.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "pratfall",
+        "do": "mood",
+        "who": "scientist",
+        "mood": "happy",
+        "pose": "point"
+       }
+      ]
+     },
+     {
+      "say": "Flaws remind others that you are warm and human.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Flaws",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "human",
+        "do": "yes",
+        "what": "heart"
+       }
+      ]
+     },
+     {
+      "say": "So show your skills with quiet confidence.",
+      "room": "none",
+      "show": [
+       {
+        "at": "skills",
+        "do": "check",
+        "text": "Own your skill",
+        "prop": "star"
+       }
+      ]
+     },
+     {
+      "say": "And laugh warmly when little accidents happen.",
+      "room": "none",
+      "show": [
+       {
+        "at": "laugh",
+        "do": "check",
+        "text": "Laugh it off",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "What silly mistake did you make today? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "mistake",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Small blunders can make capable people seem more relatable and approachable. Learn how the pratfall effect works in daily life.\n\nStudy: Aronson, Willerman, & Floyd (1966), Psychonomic Science.",
+    "tags": [
+     "pratfall effect",
+     "psychology",
+     "social skills",
+     "likeability",
+     "confidence",
+     "science",
+     "communication",
+     "mindset",
+     "self improvement"
+    ],
+    "pillar": "people",
+    "topic": "The pratfall effect: small mistakes can make competent people more likeable",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 31,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230184627/video.mp4",
+   "duration": 45.0,
+   "thumb_look": "top.right.wrg.cheer.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230184627/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230184627.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230184627.mp4"
   }
  },
  "used_topics": [
@@ -8287,7 +8487,8 @@
   "people-reaching-out-to-an-old-friend-means-more",
   "myth-myth-we-only-use-10-of-our-brain",
   "love-small-daily-kindness-beats-big-rare-gest",
-  "memory-test-yourself-instead-of-rereading-retri"
+  "memory-test-yourself-instead-of-rereading-retri",
+  "people-the-pratfall-effect-small-mistakes-can-m"
  ],
  "posted": [
   {
@@ -8703,11 +8904,20 @@
    "at": "2026-12-30T18:34:48.147988+00:00",
    "youtube": "N4J0XQX2Z24",
    "facebook": "1978268270206476"
+  },
+  {
+   "id": "20261230183526",
+   "topic": "Test yourself instead of rereading (retrieval practice)",
+   "pillar": "memory",
+   "title": "Stop Rereading Notes: The Study Hack That Actually Works",
+   "at": "2026-12-30T18:44:50.448126+00:00",
+   "youtube": "phctTusUxEk",
+   "facebook": "1123844180712358"
   }
  ],
  "paused": false,
- "turn": 46,
- "last_pillar": "memory",
+ "turn": 47,
+ "last_pillar": "people",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -8716,7 +8926,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-30T18:34:48.147972+00:00",
+ "last_post_at": "2026-12-30T18:44:50.448112+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -8725,6 +8935,13 @@
    "at": "2026-12-30T18:34:34.618887+00:00",
    "tries": 0,
    "title": "Why Small Daily Gestures Beat Big Romantic Trips"
+  },
+  {
+   "vid": "phctTusUxEk",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230183526.jpg",
+   "at": "2026-12-30T18:44:42.028151+00:00",
+   "tries": 0,
+   "title": "Stop Rereading Notes: The Study Hack That Actually Works"
   }
  ],
  "thumb_redo": [
@@ -8791,9 +9008,10 @@
   "bottom.right.wgr.point.r",
   "top.left.wgr.cheer.n",
   "bottom.center.wrg.shrug.n",
-  "top.center.gwr.wave.r"
+  "top.center.gwr.wave.r",
+  "top.right.wrg.cheer.l"
  ],
- "series_n": 30,
+ "series_n": 31,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
