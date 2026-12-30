@@ -7819,7 +7819,7 @@
    }
   },
   "20261230180437": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Small daily kindness beats big rare gestures",
    "pillar": "love",
    "created": "2026-12-30T18:04:37.654240+00:00",
@@ -8039,7 +8039,206 @@
    "thumb_look": "bottom.center.wrg.shrug.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230180437/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230180437.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230180437.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230180437.mp4",
+   "posted": {
+    "youtube": "N4J0XQX2Z24",
+    "facebook": "1978268270206476"
+   }
+  },
+  "20261230183526": {
+   "stage": "approved",
+   "topic": "Test yourself instead of rereading (retrieval practice)",
+   "pillar": "memory",
+   "created": "2026-12-30T18:35:26.887766+00:00",
+   "script": {
+    "title": "Stop Rereading Notes: The Study Hack That Actually Works",
+    "hook": {
+     "top": "STUDY SMARTER",
+     "big": "STOP REREADING"
+    },
+    "beats": [
+     {
+      "say": "Do you reread your notes before big tests?",
+      "room": "none",
+      "show": [
+       {
+        "at": "notes",
+        "do": "prop",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Testing yourself works much better than rereading.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Testing",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "rereading",
+        "do": "no",
+        "what": "book"
+       }
+      ]
+     },
+     {
+      "say": "In studies, students learned new text two different ways.",
+      "room": "school",
+      "show": [
+       {
+        "at": "In",
+        "do": "source",
+        "text": "Roediger & Karpicke 2006"
+       },
+       {
+        "at": "students",
+        "do": "enter",
+        "who": "girl"
+       }
+      ]
+     },
+     {
+      "say": "One group reread the pages four times.",
+      "room": "school",
+      "show": [
+       {
+        "at": "reread",
+        "do": "think",
+        "who": "girl",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Another group read once, then took practice tests.",
+      "room": "school",
+      "show": [
+       {
+        "at": "Another",
+        "do": "enter",
+        "who": "boy"
+       },
+       {
+        "at": "tests",
+        "do": "prop",
+        "prop": "test"
+       }
+      ]
+     },
+     {
+      "say": "One week later, the quizzed group remembered far more.",
+      "room": "school",
+      "show": [
+       {
+        "at": "remembered",
+        "do": "number",
+        "value": "61%",
+        "label": "1-week recall (quizzed)"
+       },
+       {
+        "at": "more",
+        "do": "mood",
+        "who": "boy",
+        "mood": "happy",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "The rereaders forgot most facts, scoring much lower.",
+      "room": "school",
+      "show": [
+       {
+        "at": "forgot",
+        "do": "mood",
+        "who": "girl",
+        "mood": "sad",
+        "pose": "shrug"
+       },
+       {
+        "at": "lower",
+        "do": "number",
+        "value": "40%",
+        "label": "1-week recall (reread)"
+       }
+      ]
+     },
+     {
+      "say": "Pulling facts from memory strengthens your brain connections.",
+      "room": "none",
+      "show": [
+       {
+        "at": "strengthens",
+        "do": "prop",
+        "prop": "dumbbell"
+       }
+      ]
+     },
+     {
+      "say": "Close your book and write down what you remember.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Close",
+        "do": "check",
+        "text": "Hide notes",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Use simple flashcards to test your knowledge often.",
+      "room": "none",
+      "show": [
+       {
+        "at": "flashcards",
+        "do": "check",
+        "text": "Quiz yourself",
+        "prop": "card"
+       }
+      ]
+     },
+     {
+      "say": "How do you study for tests? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Rereading your textbook feels easy, but practicing recall builds long-term memory. Testing yourself helps you remember much more over time. Study: Roediger & Karpicke, 2006, Psychological Science",
+    "tags": [
+     "study tips",
+     "retrieval practice",
+     "memory hacks",
+     "learning",
+     "brain science",
+     "psychology",
+     "exam prep",
+     "active recall",
+     "flashcards",
+     "student advice"
+    ],
+    "pillar": "memory",
+    "topic": "Test yourself instead of rereading (retrieval practice)",
+    "v": 2,
+    "theme": "blue"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 30,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230183526/video.mp4",
+   "duration": 38.9,
+   "thumb_look": "top.center.gwr.wave.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230183526/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230183526.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230183526.mp4"
   }
  },
  "used_topics": [
@@ -8087,7 +8286,8 @@
   "stress-self-compassion-beats-self-criticism-for",
   "people-reaching-out-to-an-old-friend-means-more",
   "myth-myth-we-only-use-10-of-our-brain",
-  "love-small-daily-kindness-beats-big-rare-gest"
+  "love-small-daily-kindness-beats-big-rare-gest",
+  "memory-test-yourself-instead-of-rereading-retri"
  ],
  "posted": [
   {
@@ -8494,11 +8694,20 @@
    "at": "2026-12-29T18:34:45.868963+00:00",
    "youtube": "blwzxvBTr0I",
    "facebook": "2031669171075817"
+  },
+  {
+   "id": "20261230180437",
+   "topic": "Small daily kindness beats big rare gestures",
+   "pillar": "love",
+   "title": "Why Small Daily Gestures Beat Big Romantic Trips",
+   "at": "2026-12-30T18:34:48.147988+00:00",
+   "youtube": "N4J0XQX2Z24",
+   "facebook": "1978268270206476"
   }
  ],
  "paused": false,
- "turn": 45,
- "last_pillar": "love",
+ "turn": 46,
+ "last_pillar": "memory",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -8507,9 +8716,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-29T18:34:45.868951+00:00",
+ "last_post_at": "2026-12-30T18:34:48.147972+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "N4J0XQX2Z24",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230180437.jpg",
+   "at": "2026-12-30T18:34:34.618887+00:00",
+   "tries": 0,
+   "title": "Why Small Daily Gestures Beat Big Romantic Trips"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -8573,9 +8790,10 @@
   "bottom.center.gwr.shrug.l",
   "bottom.right.wgr.point.r",
   "top.left.wgr.cheer.n",
-  "bottom.center.wrg.shrug.n"
+  "bottom.center.wrg.shrug.n",
+  "top.center.gwr.wave.r"
  ],
- "series_n": 29,
+ "series_n": 30,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
