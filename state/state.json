@@ -8245,7 +8245,7 @@
    }
   },
   "20261230184627": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The pratfall effect: small mistakes can make competent people more likeable",
    "pillar": "people",
    "created": "2026-12-30T18:46:27.855812+00:00",
@@ -8438,7 +8438,11 @@
    "thumb_look": "top.right.wrg.cheer.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230184627/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230184627.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230184627.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230184627.mp4",
+   "posted": {
+    "youtube": "FbefclA4sB8",
+    "facebook": "1680722477428120"
+   }
   }
  },
  "used_topics": [
@@ -8913,6 +8917,15 @@
    "at": "2026-12-30T18:44:50.448126+00:00",
    "youtube": "phctTusUxEk",
    "facebook": "1123844180712358"
+  },
+  {
+   "id": "20261230184627",
+   "topic": "The pratfall effect: small mistakes can make competent people more likeable",
+   "pillar": "people",
+   "title": "Why Tiny Mistakes Make You More Likeable",
+   "at": "2026-12-30T18:54:54.606764+00:00",
+   "youtube": "FbefclA4sB8",
+   "facebook": "1680722477428120"
   }
  ],
  "paused": false,
@@ -8926,22 +8939,22 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-30T18:44:50.448112+00:00",
+ "last_post_at": "2026-12-30T18:54:54.606748+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
-  {
-   "vid": "N4J0XQX2Z24",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230180437.jpg",
-   "at": "2026-12-30T18:34:34.618887+00:00",
-   "tries": 0,
-   "title": "Why Small Daily Gestures Beat Big Romantic Trips"
-  },
   {
    "vid": "phctTusUxEk",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230183526.jpg",
    "at": "2026-12-30T18:44:42.028151+00:00",
    "tries": 0,
    "title": "Stop Rereading Notes: The Study Hack That Actually Works"
+  },
+  {
+   "vid": "FbefclA4sB8",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230184627.jpg",
+   "at": "2026-12-30T18:54:40.561749+00:00",
+   "tries": 0,
+   "title": "Why Tiny Mistakes Make You More Likeable"
   }
  ],
  "thumb_redo": [
