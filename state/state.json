@@ -7817,6 +7817,229 @@
     "youtube": "blwzxvBTr0I",
     "facebook": "2031669171075817"
    }
+  },
+  "20261230180437": {
+   "stage": "approved",
+   "topic": "Small daily kindness beats big rare gestures",
+   "pillar": "love",
+   "created": "2026-12-30T18:04:37.654240+00:00",
+   "script": {
+    "title": "Why Small Daily Gestures Beat Big Romantic Trips",
+    "hook": {
+     "top": "Big Romance Trap",
+     "big": "Daily Kindness Wins"
+    },
+    "beats": [
+     {
+      "say": "Do expensive gifts keep romance alive?",
+      "room": "none",
+      "show": [
+       {
+        "at": "gifts",
+        "do": "prop",
+        "prop": "gift"
+       },
+       {
+        "at": "alive",
+        "do": "no",
+        "what": "gift"
+       }
+      ]
+     },
+     {
+      "say": "Science says tiny daily habits matter much more.",
+      "room": "none",
+      "show": [
+       {
+        "at": "habits",
+        "do": "prop",
+        "prop": "cup"
+       },
+       {
+        "at": "more",
+        "do": "yes",
+        "what": "cup"
+       }
+      ]
+     },
+     {
+      "say": "Researchers watched married couples in an apartment lab.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "source",
+        "text": "Driver & Gottman 2004"
+       },
+       {
+        "at": "married",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Partners made small bids for attention every day.",
+      "room": "home",
+      "show": [
+       {
+        "at": "bids",
+        "do": "say",
+        "who": "man",
+        "text": "Look at this!"
+       },
+       {
+        "at": "attention",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Happy pairs turned toward each other consistently.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Happy",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "wave"
+       },
+       {
+        "at": "consistently",
+        "do": "jump",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Couples who stayed together answered connection bids eighty-six percent of the time.",
+      "room": "home",
+      "show": [
+       {
+        "at": "eighty-six",
+        "do": "number",
+        "value": "86%",
+        "label": "bids turned toward"
+       }
+      ]
+     },
+     {
+      "say": "Couples who split only answered thirty-three percent.",
+      "room": "home",
+      "show": [
+       {
+        "at": "thirty-three",
+        "do": "meter",
+        "label": "split bids",
+        "from": 86,
+        "to": 33,
+        "real": true
+       }
+      ]
+     },
+     {
+      "say": "Grand vacations fade, but daily kindness builds trust.",
+      "room": "home",
+      "show": [
+       {
+        "at": "kindness",
+        "do": "prop",
+        "prop": "heart"
+       },
+       {
+        "at": "trust",
+        "do": "mood",
+        "who": "man",
+        "mood": "proud",
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "say": "Reliable attention makes partners feel truly safe.",
+      "room": "home",
+      "show": [
+       {
+        "at": "feel",
+        "do": "leave",
+        "who": "man"
+       },
+       {
+        "at": "safe",
+        "do": "leave",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "Put your phone away when they speak.",
+      "room": "none",
+      "show": [
+       {
+        "at": "phone",
+        "do": "check",
+        "text": "put phone down",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "Bring them a warm drink tomorrow morning.",
+      "room": "none",
+      "show": [
+       {
+        "at": "drink",
+        "do": "check",
+        "text": "make warm tea",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "What small gesture made you smile today? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "smile",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     }
+    ],
+    "description": "Grand romantic gestures grab attention, but research shows small daily habits predict relationship success. Turning toward tiny bids for connection builds long-term security and trust. Study: Driver & Gottman, 2004, Journal of Family Psychology.",
+    "tags": [
+     "relationships",
+     "psychology",
+     "couples",
+     "dating advice",
+     "marriage",
+     "gottman",
+     "love tips",
+     "science",
+     "communication",
+     "habits"
+    ],
+    "pillar": "love",
+    "topic": "Small daily kindness beats big rare gestures",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 29,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230180437/video.mp4",
+   "duration": 44.7,
+   "thumb_look": "bottom.center.wrg.shrug.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261230180437/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261230180437.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261230180437.mp4"
   }
  },
  "used_topics": [
@@ -7863,7 +8086,8 @@
   "love-turning-toward-your-partner-s-small-bids",
   "stress-self-compassion-beats-self-criticism-for",
   "people-reaching-out-to-an-old-friend-means-more",
-  "myth-myth-we-only-use-10-of-our-brain"
+  "myth-myth-we-only-use-10-of-our-brain",
+  "love-small-daily-kindness-beats-big-rare-gest"
  ],
  "posted": [
   {
@@ -8273,8 +8497,8 @@
   }
  ],
  "paused": false,
- "turn": 44,
- "last_pillar": "myth",
+ "turn": 45,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -8348,9 +8572,10 @@
   "top.right.wrg.wave.l",
   "bottom.center.gwr.shrug.l",
   "bottom.right.wgr.point.r",
-  "top.left.wgr.cheer.n"
+  "top.left.wgr.cheer.n",
+  "bottom.center.wrg.shrug.n"
  ],
- "series_n": 28,
+ "series_n": 29,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
