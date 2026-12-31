@@ -8445,7 +8445,7 @@
    }
   },
   "20261231180424": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Out of sight, out of mind: design your environment",
    "pillar": "habits",
    "created": "2026-12-31T18:04:24.305704+00:00",
@@ -8641,7 +8641,216 @@
    "thumb_look": "bottom.left.wgr.cheer.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231180424/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231180424.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231180424.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231180424.mp4",
+   "posted": {
+    "youtube": "oYXAbRgRffU",
+    "facebook": "2187660415184460"
+   }
+  },
+  "20261231181632": {
+   "stage": "approved",
+   "topic": "'I feel' instead of 'You always' in arguments",
+   "pillar": "love",
+   "created": "2026-12-31T18:16:32.576523+00:00",
+   "script": {
+    "title": "Stop Saying You Always in Fights (Do This Instead)",
+    "hook": {
+     "top": "Arguing Better",
+     "big": "Say THIS Instead"
+    },
+    "beats": [
+     {
+      "say": "Why does saying you always instantly ruin an argument?",
+      "room": "none",
+      "show": [
+       {
+        "at": "Why",
+        "do": "prop",
+        "prop": "storm"
+       },
+       {
+        "at": "ruin",
+        "do": "prop",
+        "prop": "broken_heart"
+       }
+      ]
+     },
+     {
+      "say": "Blame triggers defense, but softened words keep love safe.",
+      "room": "none",
+      "show": [
+       {
+        "at": "defense",
+        "do": "prop",
+        "prop": "broken_heart"
+       },
+       {
+        "at": "love",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Researchers tracked married couples discussing heated everyday problems.",
+      "room": "home",
+      "show": [
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "discussing",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "Some partners attacked, blaming each other with harsh words.",
+      "room": "home",
+      "show": [
+       {
+        "at": "attacked",
+        "do": "mood",
+        "who": "woman",
+        "mood": "angry",
+        "pose": "point"
+       },
+       {
+        "at": "blaming",
+        "do": "say",
+        "who": "woman",
+        "text": "You always lag!"
+       },
+       {
+        "at": "words",
+        "do": "mood",
+        "who": "man",
+        "mood": "shock",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Other couples began gently, using calm I statements instead.",
+      "room": "home",
+      "show": [
+       {
+        "at": "gently",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "hold"
+       },
+       {
+        "at": "statements",
+        "do": "say",
+        "who": "man",
+        "text": "I feel stressed"
+       }
+      ]
+     },
+     {
+      "say": "The first minutes predicted the outcome ninety-six percent of times.",
+      "room": "home",
+      "show": [
+       {
+        "at": "predicted",
+        "do": "source",
+        "text": "Carrere & Gottman, 1999"
+       },
+       {
+        "at": "percent",
+        "do": "number",
+        "value": "96%",
+        "label": "First 3 min predicts end"
+       }
+      ]
+     },
+     {
+      "say": "You always feels like an attack, while I feel invites connection.",
+      "room": "home",
+      "show": [
+       {
+        "at": "attack",
+        "do": "mood",
+        "who": "man",
+        "mood": "angry",
+        "pose": "cross"
+       },
+       {
+        "at": "connection",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Start your sentence with your own feeling today.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Start",
+        "do": "check",
+        "text": "Say I feel",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Describe the specific problem without ever using always.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Describe",
+        "do": "check",
+        "text": "Drop always",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Which phrase helps your relationship most? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "phrase",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     }
+    ],
+    "description": "Learn why the words you choose in the first minutes of an argument decide everything. Shifting from accusatory statements to softened feelings keeps conversations productive and calm. Study: Carrère & Gottman (1999), Journal of Family Psychology.",
+    "tags": [
+     "relationships",
+     "couples",
+     "communication",
+     "psychology",
+     "love advice",
+     "conflict resolution",
+     "dating tips",
+     "marriage advice",
+     "gottman",
+     "brain talk"
+    ],
+    "pillar": "love",
+    "topic": "'I feel' instead of 'You always' in arguments",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 33,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231181632/video.mp4",
+   "duration": 43.2,
+   "thumb_look": "top.left.gwr.wave.r",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231181632/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231181632.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231181632.mp4"
   }
  },
  "used_topics": [
@@ -8692,7 +8901,8 @@
   "love-small-daily-kindness-beats-big-rare-gest",
   "memory-test-yourself-instead-of-rereading-retri",
   "people-the-pratfall-effect-small-mistakes-can-m",
-  "habits-out-of-sight-out-of-mind-design-your-env"
+  "habits-out-of-sight-out-of-mind-design-your-env",
+  "love-i-feel-instead-of-you-always-in-argumen"
  ],
  "posted": [
   {
@@ -9126,11 +9336,20 @@
    "at": "2026-12-30T18:54:54.606764+00:00",
    "youtube": "FbefclA4sB8",
    "facebook": "1680722477428120"
+  },
+  {
+   "id": "20261231180424",
+   "topic": "Out of sight, out of mind: design your environment",
+   "pillar": "habits",
+   "title": "How to Build Habits Without Willpower (Backed by Science)",
+   "at": "2026-12-31T18:15:03.086505+00:00",
+   "youtube": "oYXAbRgRffU",
+   "facebook": "2187660415184460"
   }
  ],
  "paused": false,
- "turn": 48,
- "last_pillar": "habits",
+ "turn": 49,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -9139,9 +9358,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-30T18:54:54.606748+00:00",
+ "last_post_at": "2026-12-31T18:15:03.086487+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "oYXAbRgRffU",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231180424.jpg",
+   "at": "2026-12-31T18:14:53.322976+00:00",
+   "tries": 0,
+   "title": "How to Build Habits Without Willpower (Backed by Science)"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -9208,9 +9435,10 @@
   "bottom.center.wrg.shrug.n",
   "top.center.gwr.wave.r",
   "top.right.wrg.cheer.l",
-  "bottom.left.wgr.cheer.n"
+  "bottom.left.wgr.cheer.n",
+  "top.left.gwr.wave.r"
  ],
- "series_n": 32,
+ "series_n": 33,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
