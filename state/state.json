@@ -8648,7 +8648,7 @@
    }
   },
   "20261231181632": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "'I feel' instead of 'You always' in arguments",
    "pillar": "love",
    "created": "2026-12-31T18:16:32.576523+00:00",
@@ -8850,7 +8850,208 @@
    "thumb_look": "top.left.gwr.wave.r",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231181632/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231181632.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231181632.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231181632.mp4",
+   "posted": {
+    "youtube": "O-NcxpEw2TA",
+    "facebook": "1214584324483751"
+   }
+  },
+  "20261231182718": {
+   "stage": "approved",
+   "topic": "Myth: learning styles (visual, auditory)",
+   "pillar": "myth",
+   "created": "2026-12-31T18:27:18.943345+00:00",
+   "script": {
+    "title": "Are You Really a Visual Learner? The Brain Myth Debunked",
+    "hook": {
+     "top": "LEARNING STYLES",
+     "big": "ARE THEY A MYTH?"
+    },
+    "beats": [
+     {
+      "say": "Are you really a visual learner or an auditory learner?",
+      "room": "none",
+      "show": [
+       {
+        "at": "visual",
+        "do": "prop",
+        "prop": "book"
+       },
+       {
+        "at": "learner?",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Science shows learning styles are actually a complete myth.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Science",
+        "do": "source",
+        "text": "Rogowsky et al. 2015"
+       },
+       {
+        "at": "myth.",
+        "do": "no",
+        "what": "book"
+       }
+      ]
+     },
+     {
+      "say": "Researchers tested adults who claimed to learn best by listening or reading.",
+      "room": "school",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "adults",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "reading.",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "Half listened to an audiobook, while the others read text.",
+      "room": "school",
+      "show": [
+       {
+        "at": "audiobook,",
+        "do": "think",
+        "who": "woman",
+        "prop": "phone"
+       },
+       {
+        "at": "text.",
+        "do": "think",
+        "who": "man",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Everyone took the exact same comprehension test afterwards.",
+      "room": "school",
+      "show": [
+       {
+        "at": "test",
+        "do": "prop",
+        "prop": "test"
+       },
+       {
+        "at": "afterwards.",
+        "do": "mood",
+        "who": "scientist",
+        "mood": "think",
+        "pose": "think"
+       }
+      ]
+     },
+     {
+      "say": "Listening learners scored no better on audio than on reading.",
+      "room": "school",
+      "show": [
+       {
+        "at": "scored",
+        "do": "equal"
+       },
+       {
+        "at": "reading.",
+        "do": "mood",
+        "who": "woman",
+        "mood": "shock",
+        "pose": "shrug"
+       }
+      ]
+     },
+     {
+      "say": "Our brains store meaning and ideas, not just raw sensory input.",
+      "room": "school",
+      "show": [
+       {
+        "at": "ideas,",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "input.",
+        "do": "mood",
+        "who": "man",
+        "mood": "think",
+        "pose": "point"
+       }
+      ]
+     },
+     {
+      "say": "Mix words with pictures to help your brain connect ideas.",
+      "room": "none",
+      "show": [
+       {
+        "at": "pictures",
+        "do": "check",
+        "text": "Combine senses",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Test your memory actively instead of sticking to one style.",
+      "room": "none",
+      "show": [
+       {
+        "at": "actively",
+        "do": "check",
+        "text": "Practice tests",
+        "prop": "test"
+       }
+      ]
+     },
+     {
+      "say": "Which style did you always believe you had? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Do you learn better by listening or seeing? Scientific tests show learning styles don't boost test scores. Learn how your brain actually absorbs information best. Study: Rogowsky, Calhoun, & Tallal, 2015, Journal of Educational Psychology.",
+    "tags": [
+     "brain myths",
+     "learning styles",
+     "psychology",
+     "neuroscience",
+     "study tips",
+     "education",
+     "memory",
+     "science facts"
+    ],
+    "pillar": "myth",
+    "topic": "Myth: learning styles (visual, auditory)",
+    "v": 2,
+    "theme": "yellow"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 34,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231182718/video.mp4",
+   "duration": 43.6,
+   "thumb_look": "top.right.wgr.point.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231182718/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231182718.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231182718.mp4"
   }
  },
  "used_topics": [
@@ -8902,7 +9103,8 @@
   "memory-test-yourself-instead-of-rereading-retri",
   "people-the-pratfall-effect-small-mistakes-can-m",
   "habits-out-of-sight-out-of-mind-design-your-env",
-  "love-i-feel-instead-of-you-always-in-argumen"
+  "love-i-feel-instead-of-you-always-in-argumen",
+  "myth-myth-learning-styles-visual-auditory"
  ],
  "posted": [
   {
@@ -9345,11 +9547,20 @@
    "at": "2026-12-31T18:15:03.086505+00:00",
    "youtube": "oYXAbRgRffU",
    "facebook": "2187660415184460"
+  },
+  {
+   "id": "20261231181632",
+   "topic": "'I feel' instead of 'You always' in arguments",
+   "pillar": "love",
+   "title": "Stop Saying You Always in Fights (Do This Instead)",
+   "at": "2026-12-31T18:25:00.047810+00:00",
+   "youtube": "O-NcxpEw2TA",
+   "facebook": "1214584324483751"
   }
  ],
  "paused": false,
- "turn": 49,
- "last_pillar": "love",
+ "turn": 50,
+ "last_pillar": "myth",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -9358,7 +9569,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-31T18:15:03.086487+00:00",
+ "last_post_at": "2026-12-31T18:25:00.047791+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -9367,6 +9578,13 @@
    "at": "2026-12-31T18:14:53.322976+00:00",
    "tries": 0,
    "title": "How to Build Habits Without Willpower (Backed by Science)"
+  },
+  {
+   "vid": "O-NcxpEw2TA",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231181632.jpg",
+   "at": "2026-12-31T18:24:35.722345+00:00",
+   "tries": 0,
+   "title": "Stop Saying You Always in Fights (Do This Instead)"
   }
  ],
  "thumb_redo": [
@@ -9436,9 +9654,10 @@
   "top.center.gwr.wave.r",
   "top.right.wrg.cheer.l",
   "bottom.left.wgr.cheer.n",
-  "top.left.gwr.wave.r"
+  "top.left.gwr.wave.r",
+  "top.right.wgr.point.l"
  ],
- "series_n": 33,
+ "series_n": 34,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
