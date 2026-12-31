@@ -8857,7 +8857,7 @@
    }
   },
   "20261231182718": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Myth: learning styles (visual, auditory)",
    "pillar": "myth",
    "created": "2026-12-31T18:27:18.943345+00:00",
@@ -9051,7 +9051,11 @@
    "thumb_look": "top.right.wgr.point.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231182718/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231182718.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231182718.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231182718.mp4",
+   "posted": {
+    "youtube": "Vm1Udchdjws",
+    "facebook": "30382802768076672"
+   }
   }
  },
  "used_topics": [
@@ -9556,6 +9560,15 @@
    "at": "2026-12-31T18:25:00.047810+00:00",
    "youtube": "O-NcxpEw2TA",
    "facebook": "1214584324483751"
+  },
+  {
+   "id": "20261231182718",
+   "topic": "Myth: learning styles (visual, auditory)",
+   "pillar": "myth",
+   "title": "Are You Really a Visual Learner? The Brain Myth Debunked",
+   "at": "2026-12-31T18:35:00.314906+00:00",
+   "youtube": "Vm1Udchdjws",
+   "facebook": "30382802768076672"
   }
  ],
  "paused": false,
@@ -9569,22 +9582,22 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-31T18:25:00.047791+00:00",
+ "last_post_at": "2026-12-31T18:35:00.314883+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
-  {
-   "vid": "oYXAbRgRffU",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231180424.jpg",
-   "at": "2026-12-31T18:14:53.322976+00:00",
-   "tries": 0,
-   "title": "How to Build Habits Without Willpower (Backed by Science)"
-  },
   {
    "vid": "O-NcxpEw2TA",
    "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231181632.jpg",
    "at": "2026-12-31T18:24:35.722345+00:00",
    "tries": 0,
    "title": "Stop Saying You Always in Fights (Do This Instead)"
+  },
+  {
+   "vid": "Vm1Udchdjws",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231182718.jpg",
+   "at": "2026-12-31T18:34:31.618679+00:00",
+   "tries": 0,
+   "title": "Are You Really a Visual Learner? The Brain Myth Debunked"
   }
  ],
  "thumb_redo": [
