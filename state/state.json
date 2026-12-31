@@ -8443,6 +8443,205 @@
     "youtube": "FbefclA4sB8",
     "facebook": "1680722477428120"
    }
+  },
+  "20261231180424": {
+   "stage": "approved",
+   "topic": "Out of sight, out of mind: design your environment",
+   "pillar": "habits",
+   "created": "2026-12-31T18:04:24.305704+00:00",
+   "script": {
+    "title": "How to Build Habits Without Willpower (Backed by Science)",
+    "hook": {
+     "top": "Stop relying on",
+     "big": "PURE WILLPOWER"
+    },
+    "beats": [
+     {
+      "say": "Is willpower really the key to good habits?",
+      "room": "none",
+      "show": [
+       {
+        "at": "willpower",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "In studies, your environment matters much more.",
+      "room": "none",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Thorndike et al. 2012"
+       }
+      ]
+     },
+     {
+      "say": "Researchers wanted hospital visitors to drink more water.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "Researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "water",
+        "do": "prop",
+        "prop": "water"
+       }
+      ]
+     },
+     {
+      "say": "They placed bottled water beside every food station.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "They",
+        "do": "mood",
+        "who": "scientist",
+        "mood": "happy",
+        "pose": "point"
+       }
+      ]
+     },
+     {
+      "say": "A hungry woman walked in and grabbed one.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "woman",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "grabbed",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "hold"
+       }
+      ]
+     },
+     {
+      "say": "Water sales jumped twenty-six percent with no signs.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "twenty-six",
+        "do": "number",
+        "value": "+25.8%",
+        "label": "water sales"
+       }
+      ]
+     },
+     {
+      "say": "Soda purchases dropped over eleven percent.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "Soda",
+        "do": "prop",
+        "prop": "soda"
+       },
+       {
+        "at": "eleven",
+        "do": "number",
+        "value": "-11.4%",
+        "label": "soda sales"
+       }
+      ]
+     },
+     {
+      "say": "Your brain naturally picks whatever cue is visible.",
+      "room": "kitchen",
+      "show": [
+       {
+        "at": "cue",
+        "do": "think",
+        "who": "woman",
+        "prop": "cupcake"
+       }
+      ]
+     },
+     {
+      "say": "Visible cues guide your daily choices without effort.",
+      "room": "none",
+      "show": [
+       {
+        "at": "cues",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "effort",
+        "do": "yes",
+        "what": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "Leave healthy food and good books in sight.",
+      "room": "none",
+      "show": [
+       {
+        "at": "books",
+        "do": "check",
+        "text": "Keep cues near",
+        "prop": "book"
+       }
+      ]
+     },
+     {
+      "say": "Tuck phones and sugary treats inside closed drawers.",
+      "room": "none",
+      "show": [
+       {
+        "at": "phones",
+        "do": "check",
+        "text": "Hide bad cues",
+        "prop": "phone"
+       }
+      ]
+     },
+     {
+      "say": "What cue will you hide today? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Struggling with discipline? Science shows redesigning your surroundings changes behavior faster than raw willpower. Study: Thorndike et al., 2012, American Journal of Public Health.",
+    "tags": [
+     "habits",
+     "discipline",
+     "productivity",
+     "psychology",
+     "choice architecture",
+     "behavior change",
+     "focus",
+     "self improvement"
+    ],
+    "pillar": "habits",
+    "topic": "Out of sight, out of mind: design your environment",
+    "v": 2,
+    "theme": "lilac"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 32,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231180424/video.mp4",
+   "duration": 43.5,
+   "thumb_look": "bottom.left.wgr.cheer.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20261231180424/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20261231180424.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20261231180424.mp4"
   }
  },
  "used_topics": [
@@ -8492,7 +8691,8 @@
   "myth-myth-we-only-use-10-of-our-brain",
   "love-small-daily-kindness-beats-big-rare-gest",
   "memory-test-yourself-instead-of-rereading-retri",
-  "people-the-pratfall-effect-small-mistakes-can-m"
+  "people-the-pratfall-effect-small-mistakes-can-m",
+  "habits-out-of-sight-out-of-mind-design-your-env"
  ],
  "posted": [
   {
@@ -8929,8 +9129,8 @@
   }
  ],
  "paused": false,
- "turn": 47,
- "last_pillar": "people",
+ "turn": 48,
+ "last_pillar": "habits",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -9007,9 +9207,10 @@
   "top.left.wgr.cheer.n",
   "bottom.center.wrg.shrug.n",
   "top.center.gwr.wave.r",
-  "top.right.wrg.cheer.l"
+  "top.right.wrg.cheer.l",
+  "bottom.left.wgr.cheer.n"
  ],
- "series_n": 31,
+ "series_n": 32,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
