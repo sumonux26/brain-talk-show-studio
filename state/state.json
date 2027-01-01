@@ -9056,6 +9056,225 @@
     "youtube": "Vm1Udchdjws",
     "facebook": "30382802768076672"
    }
+  },
+  "20270101180441": {
+   "stage": "approved",
+   "topic": "Couples who remember laughing together feel closer (Bazzini, 2007)",
+   "pillar": "love",
+   "created": "2027-01-01T18:04:41.066379+00:00",
+   "script": {
+    "title": "A Simple Trick to Feel Closer to Your Partner",
+    "hook": {
+     "top": "Couples Secret",
+     "big": "Laugh Together"
+    },
+    "beats": [
+     {
+      "say": "Want to feel closer to your partner right now?",
+      "room": "none",
+      "show": [
+       {
+        "at": "closer",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "The secret is remembering an old shared laugh.",
+      "room": "none",
+      "show": [
+       {
+        "at": "secret",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "In a study scientists invited couples into a lab.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "study",
+        "do": "source",
+        "text": "Bazzini et al. 2007"
+       },
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "couples",
+        "do": "enter",
+        "who": "woman"
+       }
+      ]
+     },
+     {
+      "say": "One group recalled times they laughed hard together.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "One",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "laughed",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "cheer"
+       },
+       {
+        "at": "together.",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "wave"
+       }
+      ]
+     },
+     {
+      "say": "Another group remembered happy events without laughter.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "happy",
+        "do": "think",
+        "who": "man",
+        "prop": "star"
+       },
+       {
+        "at": "without",
+        "do": "no",
+        "what": "star"
+       }
+      ]
+     },
+     {
+      "say": "Partners who remembered laughing together felt much more connected.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "laughing",
+        "do": "equal"
+       },
+       {
+        "at": "connected.",
+        "do": "meter",
+        "label": "Closeness",
+        "from": 40,
+        "to": 85,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "Shared humor creates a safe special bond between partners.",
+      "room": "home",
+      "show": [
+       {
+        "at": "Shared",
+        "do": "enter",
+        "who": "woman"
+       },
+       {
+        "at": "creates",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "bond",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "It reminds your brain why you chose them.",
+      "room": "home",
+      "show": [
+       {
+        "at": "brain",
+        "do": "mood",
+        "who": "woman",
+        "mood": "happy",
+        "pose": "hold"
+       },
+       {
+        "at": "chose",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "point"
+       }
+      ]
+     },
+     {
+      "say": "Today bring up a silly memory you shared.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Today",
+        "do": "check",
+        "text": "Recall humor",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Retell the funny story together over dinner.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Retell",
+        "do": "check",
+        "text": "Laugh together",
+        "prop": "cup"
+       }
+      ]
+     },
+     {
+      "say": "What shared memory makes you laugh? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "laugh?",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Looking back at moments of shared laughter can significantly increase relationship closeness and satisfaction. Relive silly memories together to reconnect. Study: Bazzini, Stack, Martincin, & Davis, 2007, Personal Relationships.",
+    "tags": [
+     "relationships",
+     "couples",
+     "love advice",
+     "psychology",
+     "science of love",
+     "dating advice",
+     "bonding",
+     "brain talk show",
+     "couple goals",
+     "relationship tips"
+    ],
+    "pillar": "love",
+    "topic": "Couples who remember laughing together feel closer (Bazzini, 2007)",
+    "v": 2,
+    "theme": "pink"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 35,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101180441/video.mp4",
+   "duration": 39.0,
+   "thumb_look": "bottom.center.wrg.point.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101180441/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101180441.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101180441.mp4"
   }
  },
  "used_topics": [
@@ -9108,7 +9327,8 @@
   "people-the-pratfall-effect-small-mistakes-can-m",
   "habits-out-of-sight-out-of-mind-design-your-env",
   "love-i-feel-instead-of-you-always-in-argumen",
-  "myth-myth-learning-styles-visual-auditory"
+  "myth-myth-learning-styles-visual-auditory",
+  "love-couples-who-remember-laughing-together-f"
  ],
  "posted": [
   {
@@ -9572,8 +9792,8 @@
   }
  ],
  "paused": false,
- "turn": 50,
- "last_pillar": "myth",
+ "turn": 51,
+ "last_pillar": "love",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -9653,9 +9873,10 @@
   "top.right.wrg.cheer.l",
   "bottom.left.wgr.cheer.n",
   "top.left.gwr.wave.r",
-  "top.right.wgr.point.l"
+  "top.right.wgr.point.l",
+  "bottom.center.wrg.point.n"
  ],
- "series_n": 34,
+ "series_n": 35,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
