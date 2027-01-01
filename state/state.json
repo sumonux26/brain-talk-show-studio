@@ -9058,7 +9058,7 @@
    }
   },
   "20270101180441": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Couples who remember laughing together feel closer (Bazzini, 2007)",
    "pillar": "love",
    "created": "2027-01-01T18:04:41.066379+00:00",
@@ -9274,7 +9274,194 @@
    "thumb_look": "bottom.center.wrg.point.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101180441/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101180441.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101180441.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101180441.mp4",
+   "posted": {
+    "youtube": "EM6fmuMgUjg",
+    "facebook": "4107671196208641"
+   }
+  },
+  "20270101181842": {
+   "stage": "approved",
+   "topic": "Name it to tame it: labeling emotions lowers their intensity",
+   "pillar": "stress",
+   "created": "2027-01-01T18:18:42.553750+00:00",
+   "script": {
+    "title": "Why Naming Your Emotion Instantly Calms Your Brain",
+    "hook": {
+     "top": "Stressed out?",
+     "big": "Name It to Tame It"
+    },
+    "beats": [
+     {
+      "say": "Can saying one word calm your sudden anger?",
+      "room": "none",
+      "show": [
+       {
+        "at": "anger",
+        "do": "prop",
+        "prop": "storm"
+       }
+      ]
+     },
+     {
+      "say": "Yes, naming how you feel quickly tames the emotion.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Yes",
+        "do": "yes"
+       },
+       {
+        "at": "naming",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "In brain scans, scientists showed people angry faces.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "scientists",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "people",
+        "do": "enter",
+        "who": "man"
+       },
+       {
+        "at": "angry",
+        "do": "mood",
+        "who": "man",
+        "mood": "angry",
+        "pose": "cross"
+       }
+      ]
+     },
+     {
+      "say": "Next, participants matched each face with an emotional word.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "matched",
+        "do": "source",
+        "text": "Lieberman 2007"
+       },
+       {
+        "at": "word",
+        "do": "say",
+        "who": "man",
+        "text": "Angry!"
+       }
+      ]
+     },
+     {
+      "say": "Putting feelings into words cooled the brain alarm center.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "cooled",
+        "do": "meter",
+        "label": "Alarm center",
+        "from": 80,
+        "to": 30,
+        "real": false
+       }
+      ]
+     },
+     {
+      "say": "The thinking brain took charge and calmed the stress.",
+      "room": "lab",
+      "show": [
+       {
+        "at": "thinking",
+        "do": "prop",
+        "prop": "bulb"
+       },
+       {
+        "at": "calmed",
+        "do": "mood",
+        "who": "man",
+        "mood": "happy",
+        "pose": "idle"
+       }
+      ]
+     },
+     {
+      "say": "Psychologists call this simple switch affect labeling.",
+      "room": "none",
+      "show": [
+       {
+        "at": "switch",
+        "do": "prop",
+        "prop": "puzzle_easy"
+       }
+      ]
+     },
+     {
+      "say": "When tension spikes, pause and state your exact feeling.",
+      "room": "none",
+      "show": [
+       {
+        "at": "feeling",
+        "do": "check",
+        "text": "Name feeling",
+        "prop": "chat"
+       }
+      ]
+     },
+     {
+      "say": "Silently say I feel worried or I feel annoyed.",
+      "room": "none",
+      "show": [
+       {
+        "at": "annoyed",
+        "do": "check",
+        "text": "Cool brain",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "What emotion is hardest for you to name? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "name",
+        "do": "prop",
+        "prop": "heart"
+       }
+      ]
+     }
+    ],
+    "description": "Putting your feelings into simple words helps quiet your brain's emotional center. Brain scans reveal that labeling emotions activates the thinking brain and reduces distress. Study: Lieberman et al., 2007, Psychological Science.",
+    "tags": [
+     "psychology",
+     "emotions",
+     "mental health",
+     "stress relief",
+     "brain hacks",
+     "mindfulness",
+     "neuroscience",
+     "emotional intelligence",
+     "self care"
+    ],
+    "pillar": "stress",
+    "topic": "Name it to tame it: labeling emotions lowers their intensity",
+    "v": 2,
+    "theme": "lilac"
+   },
+   "script_model": "gemini-3.8-flash",
+   "series_n": 36,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101181842/video.mp4",
+   "duration": 38.5,
+   "thumb_look": "top.left.gwr.cheer.n",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101181842/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101181842.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101181842.mp4"
   }
  },
  "used_topics": [
@@ -9328,7 +9515,8 @@
   "habits-out-of-sight-out-of-mind-design-your-env",
   "love-i-feel-instead-of-you-always-in-argumen",
   "myth-myth-learning-styles-visual-auditory",
-  "love-couples-who-remember-laughing-together-f"
+  "love-couples-who-remember-laughing-together-f",
+  "stress-name-it-to-tame-it-labeling-emotions-low"
  ],
  "posted": [
   {
@@ -9789,11 +9977,20 @@
    "at": "2026-12-31T18:35:00.314906+00:00",
    "youtube": "Vm1Udchdjws",
    "facebook": "30382802768076672"
+  },
+  {
+   "id": "20270101180441",
+   "topic": "Couples who remember laughing together feel closer (Bazzini, 2007)",
+   "pillar": "love",
+   "title": "A Simple Trick to Feel Closer to Your Partner",
+   "at": "2027-01-01T18:15:15.530976+00:00",
+   "youtube": "EM6fmuMgUjg",
+   "facebook": "4107671196208641"
   }
  ],
  "paused": false,
- "turn": 51,
- "last_pillar": "love",
+ "turn": 52,
+ "last_pillar": "stress",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -9802,9 +9999,17 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2026-12-31T18:35:00.314883+00:00",
+ "last_post_at": "2027-01-01T18:15:15.530955+00:00",
  "fb_resched_done": true,
- "thumb_todo": [],
+ "thumb_todo": [
+  {
+   "vid": "EM6fmuMgUjg",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101180441.jpg",
+   "at": "2027-01-01T18:15:06.007813+00:00",
+   "tries": 0,
+   "title": "A Simple Trick to Feel Closer to Your Partner"
+  }
+ ],
  "thumb_redo": [
   "rJXDk0-X6aE",
   "JdGCpjxq5VQ",
@@ -9874,9 +10079,10 @@
   "bottom.left.wgr.cheer.n",
   "top.left.gwr.wave.r",
   "top.right.wgr.point.l",
-  "bottom.center.wrg.point.n"
+  "bottom.center.wrg.point.n",
+  "top.left.gwr.cheer.n"
  ],
- "series_n": 35,
+ "series_n": 36,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
