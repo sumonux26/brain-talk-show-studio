@@ -9281,7 +9281,7 @@
    }
   },
   "20270101181842": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Name it to tame it: labeling emotions lowers their intensity",
    "pillar": "stress",
    "created": "2027-01-01T18:18:42.553750+00:00",
@@ -9461,7 +9461,211 @@
    "thumb_look": "top.left.gwr.cheer.n",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101181842/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101181842.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101181842.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101181842.mp4",
+   "posted": {
+    "youtube": "hIDkeo7lIDM",
+    "facebook": "1495395806094124"
+   }
+  },
+  "20270101183451": {
+   "stage": "approved",
+   "topic": "The spotlight effect: people notice your mistakes far less than you think",
+   "pillar": "people",
+   "created": "2027-01-01T18:34:51.896269+00:00",
+   "script": {
+    "title": "Why Nobody Noticed Your Embarrassing Mistake",
+    "hook": {
+     "top": "FEEL EMBARRASSED",
+     "big": "NOBODY NOTICED IT"
+    },
+    "beats": [
+     {
+      "say": "Ever feel like everyone notices your tiny mistakes?",
+      "room": "none",
+      "show": [
+       {
+        "at": "notices",
+        "do": "prop",
+        "prop": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "In reality, people notice far less than you think.",
+      "room": "none",
+      "show": [
+       {
+        "at": "less",
+        "do": "no",
+        "what": "bulb"
+       }
+      ]
+     },
+     {
+      "say": "In studies, researchers put a student in an embarrassing shirt.",
+      "room": "school",
+      "show": [
+       {
+        "at": "studies",
+        "do": "source",
+        "text": "Gilovich et al. 2000"
+       },
+       {
+        "at": "researchers",
+        "do": "enter",
+        "who": "scientist"
+       },
+       {
+        "at": "student",
+        "do": "enter",
+        "who": "teen"
+       }
+      ]
+     },
+     {
+      "say": "He walked into a busy room full of strangers.",
+      "room": "school",
+      "show": [
+       {
+        "at": "walked",
+        "do": "mood",
+        "who": "teen",
+        "mood": "shock",
+        "pose": "shrug"
+       },
+       {
+        "at": "strangers",
+        "do": "enter",
+        "who": "man"
+       }
+      ]
+     },
+     {
+      "say": "The student guessed half the room would notice.",
+      "room": "school",
+      "show": [
+       {
+        "at": "guessed",
+        "do": "think",
+        "who": "teen",
+        "prop": "card"
+       },
+       {
+        "at": "half",
+        "do": "number",
+        "value": "50%",
+        "label": "Predicted notice"
+       }
+      ]
+     },
+     {
+      "say": "In truth, only twenty-three percent actually noticed.",
+      "room": "school",
+      "show": [
+       {
+        "at": "twenty-three",
+        "do": "number",
+        "value": "23%",
+        "label": "Actual notice"
+       },
+       {
+        "at": "noticed",
+        "do": "meter",
+        "label": "Notice rate",
+        "from": 50,
+        "to": 23,
+        "real": true
+       }
+      ]
+     },
+     {
+      "say": "This bias is known as the spotlight effect.",
+      "room": "school",
+      "show": [
+       {
+        "at": "spotlight",
+        "do": "look",
+        "who": "teen"
+       }
+      ]
+     },
+     {
+      "say": "People focus on themselves, not on your small missteps.",
+      "room": "school",
+      "show": [
+       {
+        "at": "themselves",
+        "do": "think",
+        "who": "man",
+        "prop": "phone"
+       },
+       {
+        "at": "missteps",
+        "do": "leave",
+        "who": "teen"
+       }
+      ]
+     },
+     {
+      "say": "Remember that small blunders fade away quickly.",
+      "room": "none",
+      "show": [
+       {
+        "at": "Remember",
+        "do": "check",
+        "text": "Ignore slips",
+        "prop": "heart"
+       }
+      ]
+     },
+     {
+      "say": "Focus on your goals instead of worrying.",
+      "room": "none",
+      "show": [
+       {
+        "at": "goals",
+        "do": "check",
+        "text": "Focus forward",
+        "prop": "trophy"
+       }
+      ]
+     },
+     {
+      "say": "What tiny mistake did you overthink? Comment below!",
+      "room": "none",
+      "show": [
+       {
+        "at": "Comment",
+        "do": "prop",
+        "prop": "chat"
+       }
+      ]
+     }
+    ],
+    "description": "Do you constantly worry that everyone saw your awkward mistake? Science shows we vastly overestimate how much attention people pay to us. Study: Gilovich, Medvec, & Savitsky, 2000, Journal of Personality and Social Psychology.",
+    "tags": [
+     "psychology",
+     "spotlight effect",
+     "social anxiety",
+     "brain talk show",
+     "self confidence",
+     "mindset",
+     "human behavior",
+     "science facts"
+    ],
+    "pillar": "people",
+    "topic": "The spotlight effect: people notice your mistakes far less than you think",
+    "v": 2,
+    "theme": "peach"
+   },
+   "script_model": "gemini-3.6-flash",
+   "series_n": 37,
+   "video": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101183451/video.mp4",
+   "duration": 39.6,
+   "thumb_look": "bottom.left.wgr.wave.l",
+   "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101183451/thumb.png",
+   "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101183451.png",
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101183451.mp4"
   }
  },
  "used_topics": [
@@ -9516,7 +9720,8 @@
   "love-i-feel-instead-of-you-always-in-argumen",
   "myth-myth-learning-styles-visual-auditory",
   "love-couples-who-remember-laughing-together-f",
-  "stress-name-it-to-tame-it-labeling-emotions-low"
+  "stress-name-it-to-tame-it-labeling-emotions-low",
+  "people-the-spotlight-effect-people-notice-your"
  ],
  "posted": [
   {
@@ -9986,11 +10191,20 @@
    "at": "2027-01-01T18:15:15.530976+00:00",
    "youtube": "EM6fmuMgUjg",
    "facebook": "4107671196208641"
+  },
+  {
+   "id": "20270101181842",
+   "topic": "Name it to tame it: labeling emotions lowers their intensity",
+   "pillar": "stress",
+   "title": "Why Naming Your Emotion Instantly Calms Your Brain",
+   "at": "2027-01-01T18:33:13.348971+00:00",
+   "youtube": "hIDkeo7lIDM",
+   "facebook": "1495395806094124"
   }
  ],
  "paused": false,
- "turn": 52,
- "last_pillar": "stress",
+ "turn": 53,
+ "last_pillar": "people",
  "slots_done": [
   "2026-12-17T14",
   "2026-12-17T19",
@@ -9999,15 +10213,15 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2027-01-01T18:15:15.530955+00:00",
+ "last_post_at": "2027-01-01T18:33:13.348952+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
-   "vid": "EM6fmuMgUjg",
-   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101180441.jpg",
-   "at": "2027-01-01T18:15:06.007813+00:00",
+   "vid": "hIDkeo7lIDM",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101181842.jpg",
+   "at": "2027-01-01T18:32:43.098867+00:00",
    "tries": 0,
-   "title": "A Simple Trick to Feel Closer to Your Partner"
+   "title": "Why Naming Your Emotion Instantly Calms Your Brain"
   }
  ],
  "thumb_redo": [
@@ -10080,9 +10294,10 @@
   "top.left.gwr.wave.r",
   "top.right.wgr.point.l",
   "bottom.center.wrg.point.n",
-  "top.left.gwr.cheer.n"
+  "top.left.gwr.cheer.n",
+  "bottom.left.wgr.wave.l"
  ],
- "series_n": 36,
+ "series_n": 37,
  "week_n": 1,
  "last_weekly_day": "2026-12-27"
 }
