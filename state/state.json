@@ -9468,7 +9468,7 @@
    }
   },
   "20270101183451": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "The spotlight effect: people notice your mistakes far less than you think",
    "pillar": "people",
    "created": "2027-01-01T18:34:51.896269+00:00",
@@ -9665,7 +9665,11 @@
    "thumb_look": "bottom.left.wgr.wave.l",
    "thumb": "/home/runner/work/brain-talk-show-studio/brain-talk-show-studio/studio/../work/20270101183451/thumb.png",
    "thumb_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101183451.png",
-   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101183451.mp4"
+   "video_url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/v_20270101183451.mp4",
+   "posted": {
+    "youtube": "N63hoIeaPHk",
+    "facebook": "30954695920786199"
+   }
   }
  },
  "used_topics": [
@@ -10200,6 +10204,15 @@
    "at": "2027-01-01T18:33:13.348971+00:00",
    "youtube": "hIDkeo7lIDM",
    "facebook": "1495395806094124"
+  },
+  {
+   "id": "20270101183451",
+   "topic": "The spotlight effect: people notice your mistakes far less than you think",
+   "pillar": "people",
+   "title": "Why Nobody Noticed Your Embarrassing Mistake",
+   "at": "2027-01-01T18:44:46.494239+00:00",
+   "youtube": "N63hoIeaPHk",
+   "facebook": "30954695920786199"
   }
  ],
  "paused": false,
@@ -10213,7 +10226,7 @@
   "2026-12-18T19",
   "2026-12-18T23"
  ],
- "last_post_at": "2027-01-01T18:33:13.348952+00:00",
+ "last_post_at": "2027-01-01T18:44:46.494222+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -10222,6 +10235,13 @@
    "at": "2027-01-01T18:32:43.098867+00:00",
    "tries": 0,
    "title": "Why Naming Your Emotion Instantly Calms Your Brain"
+  },
+  {
+   "vid": "N63hoIeaPHk",
+   "url": "https://github.com/sumonux26/brain-talk-show-studio/releases/download/media/th_20270101183451.jpg",
+   "at": "2027-01-01T18:44:24.437225+00:00",
+   "tries": 0,
+   "title": "Why Nobody Noticed Your Embarrassing Mistake"
   }
  ],
  "thumb_redo": [
